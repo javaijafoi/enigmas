@@ -2,7 +2,7 @@
 
 Jogo de cartas de **enigmas de pensamento lateral** no navegador. No ar em **https://enigmas.javaijafoi.dev**.
 
-A frente da carta conta uma situação estranha; o verso guarda a explicação. Quem conduz o jogo responde só sim ou não. histórias originais, clássicas da internet e da literatura em 4 baralhos: **Breu** (sombrio), **Órbita** (ficção científica), **Lenda** (fantasia) e **Brinca** (infantil). Nenhum texto, nome ou arte vem de outro jogo.
+A frente da carta conta uma situação estranha; o verso guarda a explicação. Quem conduz o jogo responde só sim ou não. 72 histórias em 4 baralhos: **Breu** (pesado), **Mistério** (adulto leve), **Fantástico** (ficção científica, fantasia e sobrenatural) e **Brinca** (infantil). São clássicas da internet recontadas com palavras próprias, adaptadas de contos e originais; nenhum texto, nome ou arte vem de outro jogo.
 
 ## Recursos
 - Cada história tem um **número de 4 dígitos fixo** (`fonte/numeros.json`, gerado uma vez e nunca alterado) e um link curto `/NNNN`, por exemplo `/3333`; o jogo tem uma caixa para abrir uma carta pelo número.
@@ -12,7 +12,7 @@ A frente da carta conta uma situação estranha; o verso guarda a explicação. 
 - Explicação e dicas do mestre só aparecem quando pedidas.
 - **Nota (1 a 5) e comentário** em cada história, anônimos.
 - **Envio de histórias** por formulário (vão para uma fila de moderação).
-- Cada enigma e cada baralho tem página estática própria (só a frente, sem spoiler) para busca; `sitemap.xml` e `llms.txt` são gerados.
+- Cada enigma e cada baralho tem página estática própria (só a frente, sem spoiler) para busca; `sitemap.xml`, `robots.txt`, `llms.txt` e `llms-full.txt` (todas as frentes, sem versos) são gerados, com JSON-LD, migalhas e links entre cartas do mesmo baralho.
 - Identidade Pico: paleta Pico 16, Atkinson Hyperlegible no texto, Press Start 2P só em títulos (múltiplos de 8 px), fontes servidas pelo próprio site, ícones pixel em escala inteira.
 
 ## Estrutura
