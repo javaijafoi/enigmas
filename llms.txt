@@ -1,0 +1,64 @@
+# Pico Enigmas
+
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 43 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+
+Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
+
+## Como usar
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/): escolha um baralho, sorteie uma carta, mostre a frente em tela cheia e guarde o verso.
+- [Como jogar](https://enigmas.javaijafoi.dev/como-jogar/): regras em quatro passos.
+
+## Baralhos
+- [Breu (Sombrio)](https://enigmas.javaijafoi.dev/baralho/breu/): Mistérios sombrios do dia a dia: mortes estranhas, crimes e coincidências de arrepiar. Para adolescentes e adultos.
+- [Órbita (Ficção científica)](https://enigmas.javaijafoi.dev/baralho/orbita/): Naves, robôs, tempo esticado e tecnologia que dá errado do jeito mais estranho. Enigmas de ficção científica.
+- [Lenda (Fantasia)](https://enigmas.javaijafoi.dev/baralho/lenda/): Dragões, reis, magos e rios dos mortos. Enigmas de fantasia medieval com um fio de lógica por trás da magia.
+- [Brinca (Infantil)](https://enigmas.javaijafoi.dev/baralho/brinca/): Enigmas leves e engraçados, sem sustos, para jogar com crianças (e adultos que gostam de pensar).
+
+## Enigmas (só a situação, sem a explicação)
+- [Afogado na areia](https://enigmas.javaijafoi.dev/enigma/afogado-na-areia/)
+- [Cinco batidas](https://enigmas.javaijafoi.dev/enigma/cinco-batidas/)
+- [Flores sem nome](https://enigmas.javaijafoi.dev/enigma/flores-sem-nome/)
+- [O álibi da chuva](https://enigmas.javaijafoi.dev/enigma/o-alibi-da-chuva/)
+- [Conta zerada](https://enigmas.javaijafoi.dev/enigma/conta-zerada/)
+- [Pilha nova](https://enigmas.javaijafoi.dev/enigma/pilha-nova/)
+- [Teclas cansadas](https://enigmas.javaijafoi.dev/enigma/teclas-cansadas/)
+- [Atrás da orelha](https://enigmas.javaijafoi.dev/enigma/atras-da-orelha/)
+- [Tem algum médico?](https://enigmas.javaijafoi.dev/enigma/tem-algum-medico/)
+- [O sino sozinho](https://enigmas.javaijafoi.dev/enigma/o-sino-sozinho/)
+- [Silêncio de relógio](https://enigmas.javaijafoi.dev/enigma/silencio-de-relogio/)
+- [Café para dois](https://enigmas.javaijafoi.dev/enigma/cafe-para-dois/)
+- [Mais novo que a filha](https://enigmas.javaijafoi.dev/enigma/mais-novo-que-a-filha/)
+- [A porta que não abriu](https://enigmas.javaijafoi.dev/enigma/a-porta-que-nao-abriu/)
+- [Cópia concluída](https://enigmas.javaijafoi.dev/enigma/copia-concluida/)
+- [Dez noites sem sol](https://enigmas.javaijafoi.dev/enigma/dez-noites-sem-sol/)
+- [Luz atrasada](https://enigmas.javaijafoi.dev/enigma/luz-atrasada/)
+- [Backup antigo](https://enigmas.javaijafoi.dev/enigma/backup-antigo/)
+- [Seis meses caindo](https://enigmas.javaijafoi.dev/enigma/seis-meses-caindo/)
+- [A conta do ar](https://enigmas.javaijafoi.dev/enigma/a-conta-do-ar/)
+- [Hora do jantar](https://enigmas.javaijafoi.dev/enigma/hora-do-jantar/)
+- [Zero](https://enigmas.javaijafoi.dev/enigma/zero/)
+- [O cavaleiro a pé](https://enigmas.javaijafoi.dev/enigma/o-cavaleiro-a-pe/)
+- [A moeda devolvida](https://enigmas.javaijafoi.dev/enigma/a-moeda-devolvida/)
+- [A coroa que ouvia](https://enigmas.javaijafoi.dev/enigma/a-coroa-que-ouvia/)
+- [Fogo agradecido](https://enigmas.javaijafoi.dev/enigma/fogo-agradecido/)
+- [O ovo do templo](https://enigmas.javaijafoi.dev/enigma/o-ovo-do-templo/)
+- [O tiro errado](https://enigmas.javaijafoi.dev/enigma/o-tiro-errado/)
+- [O reflexo](https://enigmas.javaijafoi.dev/enigma/o-reflexo/)
+- [Pergaminho em branco](https://enigmas.javaijafoi.dev/enigma/pergaminho-em-branco/)
+- [A vila que não existe](https://enigmas.javaijafoi.dev/enigma/a-vila-que-nao-existe/)
+- [O pintor e o chão](https://enigmas.javaijafoi.dev/enigma/o-pintor-e-o-chao/)
+- [Surpresa!](https://enigmas.javaijafoi.dev/enigma/surpresa/)
+- [Dez anos aos quarenta](https://enigmas.javaijafoi.dev/enigma/dez-anos-aos-quarenta/)
+- [Nota dez em branco](https://enigmas.javaijafoi.dev/enigma/nota-dez-em-branco/)
+- [A luz que faltou](https://enigmas.javaijafoi.dev/enigma/a-luz-que-faltou/)
+- [O papagaio fofoqueiro](https://enigmas.javaijafoi.dev/enigma/o-papagaio-fofoqueiro/)
+- [O monstro do armário](https://enigmas.javaijafoi.dev/enigma/o-monstro-do-armario/)
+- [Escorregou de propósito](https://enigmas.javaijafoi.dev/enigma/escorregou-de-proposito/)
+- [O pedido](https://enigmas.javaijafoi.dev/enigma/o-pedido/)
+- [Sem luz na floresta](https://enigmas.javaijafoi.dev/enigma/sem-luz-na-floresta/)
+- [Sem sombra](https://enigmas.javaijafoi.dev/enigma/sem-sombra/)
+- [A rede vazia](https://enigmas.javaijafoi.dev/enigma/a-rede-vazia/)
+
+## Links
+- [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
+- [Portfólio do autor](https://javaijafoi.dev): outros projetos.

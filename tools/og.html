@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:P;src:url(../fonts/ps2p.woff2)}@font-face{font-family:A;font-weight:700;src:url(../fonts/atkinson-700.woff2)}
+body{margin:0;width:1200px;height:630px;background:#0e1230;color:#f4ecd8;font:700 32px A;position:relative;overflow:hidden;
+background-image:linear-gradient(45deg,#1b2152 25%,transparent 25%,transparent 75%,#1b2152 75%),linear-gradient(45deg,#1b2152 25%,transparent 25%,transparent 75%,#1b2152 75%);background-size:32px 32px;background-position:0 0,16px 16px}
+h1{font:64px/1.3 P;color:#ffc233;margin:0;position:absolute;left:64px;top:72px}
+p{position:absolute;left:64px;top:288px;width:520px;margin:0;line-height:1.4}
+.c{position:absolute;top:96px;width:144px;height:208px;border:8px solid var(--d);background:#1b2152;box-shadow:12px 12px 0 var(--f)}
+.c svg{position:absolute;left:24px;top:56px;color:var(--d)}
+</style><h1>PICO<br>ENIGMAS</h1><p>Cartas de pensamento lateral. A frente conta, o verso explica.</p>
+<div id=r></div>
+<script type=module>
+import {svgIcone} from '../icones.js';
+const d=[['#e5484d','#7a1f2e','caveira',640,64],['#8ea2ff','#2d3a8c','lua',800,136],['#2fbf71','#145c3a','chave',960,72],['#ffc233','#ff8a3d','estrela',1040,260]];
+document.getElementById('r').innerHTML=d.map(([c,f,i,x,y],k)=>`<div class=c style="--d:${c};--f:${f};left:${x}px;top:${y+ (k>1?200:0)*0}px">${svgIcone(i,9,'currentColor')}</div>`).join('');
+document.body.dataset.ok=1;
+</script>
