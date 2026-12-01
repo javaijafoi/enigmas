@@ -690,6 +690,46 @@
       "source": "/7616/",
       "destination": "/enigma/o-sinal-na-lua/",
       "permanent": false
+    },
+    {
+      "source": "/2659",
+      "destination": "/enigma/a-carta-roubada/",
+      "permanent": false
+    },
+    {
+      "source": "/2659/",
+      "destination": "/enigma/a-carta-roubada/",
+      "permanent": false
+    },
+    {
+      "source": "/3289",
+      "destination": "/enigma/o-coracao-que-bate/",
+      "permanent": false
+    },
+    {
+      "source": "/3289/",
+      "destination": "/enigma/o-coracao-que-bate/",
+      "permanent": false
+    },
+    {
+      "source": "/5132",
+      "destination": "/enigma/o-miado-na-parede/",
+      "permanent": false
+    },
+    {
+      "source": "/5132/",
+      "destination": "/enigma/o-miado-na-parede/",
+      "permanent": false
+    },
+    {
+      "source": "/2259",
+      "destination": "/enigma/a-casa-tomada/",
+      "permanent": false
+    },
+    {
+      "source": "/2259/",
+      "destination": "/enigma/a-casa-tomada/",
+      "permanent": false
     }
   ],
   "headers": [
