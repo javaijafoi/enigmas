@@ -10,7 +10,7 @@ export const ESTADO_INICIAL = () => ({
   v: 1,
   baralho: 'todos',      // id do baralho ou 'todos'
   dif: 0,                // 0 = qualquer dificuldade
-  origem: '',            // '' = todas; 'classica' | 'original' | 'comunidade'
+  origem: '',            // '' = todas; 'classica' | 'adaptada' | 'original' | 'comunidade'
   genero: '',            // '' = todos; 'ficcao' | 'fantasia' | 'sobrenatural'
   vistos: [],            // ids já sorteados/escolhidos neste aparelho
   carta: null,           // id da carta na mesa

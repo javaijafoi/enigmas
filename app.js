@@ -9,7 +9,7 @@ const porId = Object.fromEntries(CARTAS.flatMap(c => [[c.id, c], [String(c.n), c
 const deckDe = id => BARALHOS.find(b => b.id === id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const semAcento = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase();
-const ORIGENS = { classica: ['globo', 'Clássica da internet', 'Clássica'], original: ['faisca', 'Original, criada para o jogo', 'Original'], comunidade: ['gente', 'Enviada pela comunidade', 'Comunidade'] };
+const ORIGENS = { adaptada: ['livro', 'Adaptada de um conto, livro ou filme', 'Adaptada'], classica: ['globo', 'Clássica da internet', 'Clássica'], original: ['faisca', 'Original, criada para o jogo', 'Original'], comunidade: ['gente', 'Enviada pela comunidade', 'Comunidade'] };
 const GENEROS = { ficcao: ['lua', 'Ficção científica', 'Ficção'], fantasia: ['chave', 'Fantasia e magia', 'Fantasia'], sobrenatural: ['olho', 'Sobrenatural e gótico', 'Sobrenatural'] };
 const seloGen = c => { const g = GENEROS[c.genero]; return g ? `<span class="selo" title="${g[1]}">${svgIcone(g[0], 2)}${g[2]}</span>` : ''; };
 const selo = c => { const o = ORIGENS[c.origem] || ORIGENS.original; return `${seloGen(c)}<span class="selo" title="${o[1]}">${svgIcone(o[0], 2)}${o[2]}</span>`; };
@@ -68,7 +68,7 @@ function telaBaralho(id) {
   <button class="btn" data-acao="sortear" style="width:100%" ${rest ? '' : 'disabled'}>🎲 Sortear carta (${rest} restantes)</button>
   <details class="filtros-det"${sala.estado.dif || sala.estado.origem || sala.estado.genero ? ' open' : ''}><summary>Filtros</summary>
   <div class="filtros" role="group" aria-label="Dificuldade">${[[0, 'Todas'], [1, 'Fácil'], [2, 'Médio'], [3, 'Difícil']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.dif === v}" data-dif="${v}">${t}</button>`).join('')}${jogou ? '<button class="btn sec" data-acao="reiniciar">Embaralhar</button>' : ''}</div>
-  <div class="filtros" role="group" aria-label="Origem">${[['', 'Todas as origens'], ['classica', 'Clássicas'], ['original', 'Originais'], ['comunidade', 'Comunidade']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.origem === v}" data-org="${v}">${t}</button>`).join('')}</div>
+  <div class="filtros" role="group" aria-label="Origem">${[['', 'Todas as origens'], ['classica', 'Clássicas'], ['adaptada', 'Adaptadas'], ['original', 'Originais'], ['comunidade', 'Comunidade']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.origem === v}" data-org="${v}">${t}</button>`).join('')}</div>
 ${todas.some(c => c.genero) ? `<div class="filtros" role="group" aria-label="Gênero">${[['', 'Todos os gêneros'], ['ficcao', 'Ficção'], ['fantasia', 'Fantasia'], ['sobrenatural', 'Sobrenatural']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.genero === v}" data-gen="${v}">${t}</button>`).join('')}</div>` : ''}
   </details>
   <h2 style="margin-top:16px;font-size:16px">Ou escolha uma carta</h2>

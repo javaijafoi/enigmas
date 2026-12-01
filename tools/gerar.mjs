@@ -25,7 +25,7 @@ const num = id => NUMS[id];
 
 // ---------- dados ----------
 const cartas = HISTORIAS.map(({ id, baralho, genero, dif, icone, titulo, frente, origem = 'original', autor }) => ({ id, n: num(id), baralho, ...(genero ? { genero } : {}), dif, icone, titulo, frente, origem, ...(autor ? { autor } : {}) }));
-const ORIGEM_NOME = { classica: 'Clássica da internet', original: 'Original', comunidade: 'Da comunidade' };
+const ORIGEM_NOME = { classica: 'Clássica da internet', adaptada: 'Adaptada de um conto', original: 'Original', comunidade: 'Da comunidade' };
 w('cartas.js', `// GERADO por tools/gerar.mjs. Não editar à mão (edite fonte/historias.mjs).\nexport const BARALHOS = ${JSON.stringify(BARALHOS)};\nexport const CARTAS = ${JSON.stringify(cartas)};\n`);
 w('versos.json', JSON.stringify(Object.fromEntries(HISTORIAS.map(h => [h.id, { verso: h.verso, dicas: h.dicas }]))));
 
