@@ -1,6 +1,6 @@
 # Pico Enigmas
 
-> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 54 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 63 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
 
 Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
 
@@ -34,6 +34,7 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [Depois do funeral](https://enigmas.javaijafoi.dev/enigma/depois-do-funeral/) (nº 5431, link curto https://enigmas.javaijafoi.dev/5431)
 - [O suco gelado](https://enigmas.javaijafoi.dev/enigma/o-suco-gelado/) (nº 3538, link curto https://enigmas.javaijafoi.dev/3538)
 - [O cirurgião](https://enigmas.javaijafoi.dev/enigma/o-cirurgiao/) (nº 3346, link curto https://enigmas.javaijafoi.dev/3346)
+- [O tiro no jantar](https://enigmas.javaijafoi.dev/enigma/o-fotografo/) (nº 9488, link curto https://enigmas.javaijafoi.dev/9488)
 - [Mais novo que a filha](https://enigmas.javaijafoi.dev/enigma/mais-novo-que-a-filha/) (nº 3563, link curto https://enigmas.javaijafoi.dev/3563)
 - [A porta que não abriu](https://enigmas.javaijafoi.dev/enigma/a-porta-que-nao-abriu/) (nº 5789, link curto https://enigmas.javaijafoi.dev/5789)
 - [Cópia concluída](https://enigmas.javaijafoi.dev/enigma/copia-concluida/) (nº 7952, link curto https://enigmas.javaijafoi.dev/7952)
@@ -54,6 +55,9 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [A vila que não existe](https://enigmas.javaijafoi.dev/enigma/a-vila-que-nao-existe/) (nº 3642, link curto https://enigmas.javaijafoi.dev/3642)
 - [A corrida ao contrário](https://enigmas.javaijafoi.dev/enigma/a-corrida-ao-contrario/) (nº 3467, link curto https://enigmas.javaijafoi.dev/3467)
 - [O papel engolido](https://enigmas.javaijafoi.dev/enigma/o-papel-engolido/) (nº 1941, link curto https://enigmas.javaijafoi.dev/1941)
+- [A linha mais curta](https://enigmas.javaijafoi.dev/enigma/a-linha-mais-curta/) (nº 2366, link curto https://enigmas.javaijafoi.dev/2366)
+- [A ponte do Ikkyu](https://enigmas.javaijafoi.dev/enigma/a-ponte-do-ikkyu/) (nº 2320, link curto https://enigmas.javaijafoi.dev/2320)
+- [Os tigres do Nasreddin](https://enigmas.javaijafoi.dev/enigma/os-tigres-do-nasreddin/) (nº 1603, link curto https://enigmas.javaijafoi.dev/1603)
 - [O pintor e o chão](https://enigmas.javaijafoi.dev/enigma/o-pintor-e-o-chao/) (nº 6475, link curto https://enigmas.javaijafoi.dev/6475)
 - [Surpresa!](https://enigmas.javaijafoi.dev/enigma/surpresa/) (nº 3504, link curto https://enigmas.javaijafoi.dev/3504)
 - [Dez anos aos quarenta](https://enigmas.javaijafoi.dev/enigma/dez-anos-aos-quarenta/) (nº 1834, link curto https://enigmas.javaijafoi.dev/1834)
@@ -69,6 +73,11 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [O soluço](https://enigmas.javaijafoi.dev/enigma/o-soluco/) (nº 5063, link curto https://enigmas.javaijafoi.dev/5063)
 - [Estou falido!](https://enigmas.javaijafoi.dev/enigma/estou-falido/) (nº 8649, link curto https://enigmas.javaijafoi.dev/8649)
 - [Três curvas à esquerda](https://enigmas.javaijafoi.dev/enigma/tres-curvas-a-esquerda/) (nº 8312, link curto https://enigmas.javaijafoi.dev/8312)
+- [O peso do elefante](https://enigmas.javaijafoi.dev/enigma/o-peso-do-elefante/) (nº 4149, link curto https://enigmas.javaijafoi.dev/4149)
+- [A talha quebrada](https://enigmas.javaijafoi.dev/enigma/a-talha-quebrada/) (nº 3511, link curto https://enigmas.javaijafoi.dev/3511)
+- [A cor do urso](https://enigmas.javaijafoi.dev/enigma/o-urso-do-polo/) (nº 6582, link curto https://enigmas.javaijafoi.dev/6582)
+- [Dois filhos, mas não gêmeos](https://enigmas.javaijafoi.dev/enigma/dois-filhos-no-mesmo-dia/) (nº 7038, link curto https://enigmas.javaijafoi.dev/7038)
+- [Carecas na chuva](https://enigmas.javaijafoi.dev/enigma/carecas-na-chuva/) (nº 7517, link curto https://enigmas.javaijafoi.dev/7517)
 
 ## Links
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.

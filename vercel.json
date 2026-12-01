@@ -192,6 +192,16 @@
       "permanent": false
     },
     {
+      "source": "/9488",
+      "destination": "/enigma/o-fotografo/",
+      "permanent": false
+    },
+    {
+      "source": "/9488/",
+      "destination": "/enigma/o-fotografo/",
+      "permanent": false
+    },
+    {
       "source": "/3563",
       "destination": "/enigma/mais-novo-que-a-filha/",
       "permanent": false
@@ -392,6 +402,36 @@
       "permanent": false
     },
     {
+      "source": "/2366",
+      "destination": "/enigma/a-linha-mais-curta/",
+      "permanent": false
+    },
+    {
+      "source": "/2366/",
+      "destination": "/enigma/a-linha-mais-curta/",
+      "permanent": false
+    },
+    {
+      "source": "/2320",
+      "destination": "/enigma/a-ponte-do-ikkyu/",
+      "permanent": false
+    },
+    {
+      "source": "/2320/",
+      "destination": "/enigma/a-ponte-do-ikkyu/",
+      "permanent": false
+    },
+    {
+      "source": "/1603",
+      "destination": "/enigma/os-tigres-do-nasreddin/",
+      "permanent": false
+    },
+    {
+      "source": "/1603/",
+      "destination": "/enigma/os-tigres-do-nasreddin/",
+      "permanent": false
+    },
+    {
       "source": "/6475",
       "destination": "/enigma/o-pintor-e-o-chao/",
       "permanent": false
@@ -539,6 +579,56 @@
     {
       "source": "/8312/",
       "destination": "/enigma/tres-curvas-a-esquerda/",
+      "permanent": false
+    },
+    {
+      "source": "/4149",
+      "destination": "/enigma/o-peso-do-elefante/",
+      "permanent": false
+    },
+    {
+      "source": "/4149/",
+      "destination": "/enigma/o-peso-do-elefante/",
+      "permanent": false
+    },
+    {
+      "source": "/3511",
+      "destination": "/enigma/a-talha-quebrada/",
+      "permanent": false
+    },
+    {
+      "source": "/3511/",
+      "destination": "/enigma/a-talha-quebrada/",
+      "permanent": false
+    },
+    {
+      "source": "/6582",
+      "destination": "/enigma/o-urso-do-polo/",
+      "permanent": false
+    },
+    {
+      "source": "/6582/",
+      "destination": "/enigma/o-urso-do-polo/",
+      "permanent": false
+    },
+    {
+      "source": "/7038",
+      "destination": "/enigma/dois-filhos-no-mesmo-dia/",
+      "permanent": false
+    },
+    {
+      "source": "/7038/",
+      "destination": "/enigma/dois-filhos-no-mesmo-dia/",
+      "permanent": false
+    },
+    {
+      "source": "/7517",
+      "destination": "/enigma/carecas-na-chuva/",
+      "permanent": false
+    },
+    {
+      "source": "/7517/",
+      "destination": "/enigma/carecas-na-chuva/",
       "permanent": false
     }
   ],
