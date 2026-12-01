@@ -86,7 +86,7 @@ w('index.html', pagina({
   jsonld: { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebApplication', '@id': SITE + '/#app', name: 'Pico Enigmas', url: SITE + '/', applicationCategory: 'GameApplication', operatingSystem: 'Qualquer navegador moderno', inLanguage: 'pt-BR', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, author: autor, codeRepository: 'https://github.com/javaijafoi/enigmas', image: SITE + '/og.png',
       description: `Jogo de cartas de enigmas de pensamento lateral, com ${HISTORIAS.length} histórias originais em quatro baralhos. A frente conta a situação, o verso guarda a explicação.`,
-      featureList: ['Quatro baralhos: Breu (sombrio), Órbita (ficção científica), Lenda (fantasia) e Brinca (infantil)', 'Sorteio de cartas ou escolha da carta', 'Frente da carta em tela cheia para mostrar aos amigos, com o verso guardado', 'Notas e comentários em cada história', 'Formulário para enviar histórias novas', 'Sem cadastro, no navegador'] },
+      featureList: ['Quatro baralhos: Breu (sombrio), Órbita (ficção científica), Lenda (fantasia e fantástico) e Brinca (infantil)', 'Sorteio de cartas ou escolha da carta', 'Frente da carta em tela cheia para mostrar aos amigos, com o verso guardado', 'Notas e comentários em cada história', 'Formulário para enviar histórias novas', 'Sem cadastro, no navegador'] },
     { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Pico Enigmas', inLanguage: 'pt-BR' },
     { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ] },

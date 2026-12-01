@@ -1,6 +1,6 @@
 # Pico Enigmas
 
-> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 69 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 73 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
 
 Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
 
@@ -11,7 +11,7 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 ## Baralhos
 - [Breu (Sombrio)](https://enigmas.javaijafoi.dev/baralho/breu/): Mistérios sombrios do dia a dia: mortes estranhas, crimes e coincidências de arrepiar. Para adolescentes e adultos.
 - [Órbita (Ficção científica)](https://enigmas.javaijafoi.dev/baralho/orbita/): Naves, robôs, tempo esticado e tecnologia que dá errado do jeito mais estranho. Enigmas de ficção científica.
-- [Lenda (Fantasia)](https://enigmas.javaijafoi.dev/baralho/lenda/): Dragões, reis, magos e rios dos mortos. Enigmas de fantasia medieval com um fio de lógica por trás da magia.
+- [Lenda (Fantasia e fantástico)](https://enigmas.javaijafoi.dev/baralho/lenda/): Dragões, reis, magos, contos de assombração e o mágico do cotidiano. Fantasia e fantástico, do medieval à América Latina, com um fio de lógica por trás.
 - [Brinca (Infantil)](https://enigmas.javaijafoi.dev/baralho/brinca/): Enigmas leves e engraçados, sem sustos, para jogar com crianças (e adultos que gostam de pensar).
 
 ## Enigmas (só a situação, sem a explicação)
@@ -84,6 +84,10 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [Quando vem a noite](https://enigmas.javaijafoi.dev/enigma/quando-vem-a-noite/) (nº 8216, link curto https://enigmas.javaijafoi.dev/8216)
 - [O berço dos leões](https://enigmas.javaijafoi.dev/enigma/o-berco-dos-leoes/) (nº 8610, link curto https://enigmas.javaijafoi.dev/8610)
 - [O sinal na Lua](https://enigmas.javaijafoi.dev/enigma/o-sinal-na-lua/) (nº 7616, link curto https://enigmas.javaijafoi.dev/7616)
+- [A carta roubada](https://enigmas.javaijafoi.dev/enigma/a-carta-roubada/) (nº 2659, link curto https://enigmas.javaijafoi.dev/2659)
+- [O coração que bate](https://enigmas.javaijafoi.dev/enigma/o-coracao-que-bate/) (nº 3289, link curto https://enigmas.javaijafoi.dev/3289)
+- [O miado na parede](https://enigmas.javaijafoi.dev/enigma/o-miado-na-parede/) (nº 5132, link curto https://enigmas.javaijafoi.dev/5132)
+- [A casa tomada](https://enigmas.javaijafoi.dev/enigma/a-casa-tomada/) (nº 2259, link curto https://enigmas.javaijafoi.dev/2259)
 
 ## Links
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
