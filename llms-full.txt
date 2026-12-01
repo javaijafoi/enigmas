@@ -1,0 +1,303 @@
+# Pico Enigmas: todas as situações
+
+> 72 enigmas de pensamento lateral (https://enigmas.javaijafoi.dev/). Aqui só aparece a frente de cada carta; as explicações ficam no jogo. Quem conduz responde só sim, não ou não importa.
+
+## Baralho Breu (Pesado)
+Histórias pesadas: mortes estranhas, crimes e tragédias. A turma da sopa de albatroz. Para adolescentes e adultos.
+
+### Afogado na areia (nº 3333, Original)
+Num dia de céu sem nenhuma nuvem, um homem morreu afogado no meio do deserto. Como?
+https://enigmas.javaijafoi.dev/enigma/afogado-na-areia/
+
+### Pilha nova (nº 2155, Original)
+A sala estava trancada desde 1994. Sem pegadas e sem marcas na porta. Mesmo assim, Marlene soube que alguém tinha entrado ali na semana passada. Como?
+https://enigmas.javaijafoi.dev/enigma/pilha-nova/
+
+### Teclas cansadas (nº 2455, Original)
+Sem ver ninguém digitar, o ladrão descobriu os quatro números da senha do cofre olhando só para o teclado. Como?
+https://enigmas.javaijafoi.dev/enigma/teclas-cansadas/
+
+### Tem algum médico? (nº 2007, Original)
+No trem lotado alguém gritou: "Tem algum médico aqui?". O único médico a bordo ouviu, não se levantou, e ninguém o culpou. Por quê?
+https://enigmas.javaijafoi.dev/enigma/tem-algum-medico/
+
+### Sopa de albatroz (nº 8514, Clássica da internet)
+Um homem entra num restaurante à beira-mar e pede sopa de albatroz. Prova uma colherada, fica em silêncio, paga a conta e vai até o fim do cais, de onde se joga no mar. Por quê?
+https://enigmas.javaijafoi.dev/enigma/sopa-de-albatroz/
+
+### A mochila fechada (nº 7829, Clássica da internet)
+Um homem é encontrado morto num campo aberto. Não há ninguém por perto, nenhum sinal de luta, só uma mochila fechada nas costas dele. O que aconteceu?
+https://enigmas.javaijafoi.dev/enigma/a-mochila-fechada/
+
+### Depois do funeral (nº 5431, Clássica da internet)
+Num funeral, uma mulher conhece um homem encantador, mas ele vai embora sem deixar contato. Poucos dias depois, ela mata a própria irmã. Por quê?
+https://enigmas.javaijafoi.dev/enigma/depois-do-funeral/
+
+### O tiro no jantar (nº 9488, Clássica da internet)
+Um homem dispara contra a esposa, a mergulha num líquido por alguns minutos e depois a pendura numa corda. Em seguida os dois saem de braços dados para jantar, sorrindo. Ninguém se machucou. Como?
+https://enigmas.javaijafoi.dev/enigma/o-fotografo/
+
+### A poça no chão (nº 7914, Clássica da internet)
+Um homem é encontrado enforcado no meio de um galpão vazio. Não há cadeira, caixa, escada ou qualquer coisa em que ele pudesse ter subido. Só uma poça de água no chão, bem debaixo dos pés dele. Como ele chegou lá em cima?
+https://enigmas.javaijafoi.dev/enigma/a-poca-no-chao/
+
+### O leite novo (nº 7215, Original)
+Dona Cida mora sozinha, e só ela tem a chave da casa. Antes de viajar por um mês, esvaziou a geladeira. Na volta, abriu a porta, viu um litro de leite com validade da semana seguinte e saiu correndo para chamar a polícia. Por quê?
+https://enigmas.javaijafoi.dev/enigma/o-leite-novo/
+
+## Baralho Mistério (Adulto leve)
+Situações do dia a dia, bobas ou engenhosas, sem tragédia pesada. Clássicos de pensamento lateral e contos de sabedoria.
+
+### O palito no deserto (nº 3485, Clássica da internet)
+Um homem é encontrado morto no meio do deserto, sem roupa nenhuma e com metade de um palito de fósforo na mão fechada. Não há pegadas em volta do corpo. O que aconteceu?
+https://enigmas.javaijafoi.dev/enigma/o-palito-no-deserto/
+
+### O mergulhador na floresta (nº 1187, Clássica da internet)
+Depois de um grande incêndio, os bombeiros encontram um homem morto no meio da floresta queimada. Ele está com roupa de mergulho, nadadeiras e cilindro de ar. O mar mais próximo fica a quilômetros. Como ele foi parar ali?
+https://enigmas.javaijafoi.dev/enigma/o-mergulhador-na-floresta/
+
+### O suco gelado (nº 3538, Clássica da internet)
+Num piquenique no calor, quatro amigos tomaram suco do mesmo jarro, um depois do outro. O primeiro passou bem; o último foi parar no hospital, envenenado. O suco, o jarro e os copos estavam limpos. Como?
+https://enigmas.javaijafoi.dev/enigma/o-suco-gelado/
+
+### O cirurgião (nº 3346, Clássica da internet)
+Um pai e seu filho sofrem um acidente de carro. O pai morre na hora. O menino, gravemente ferido, é levado ao hospital, onde o cirurgião de plantão olha para ele e diz: "Não posso operar, esse menino é meu filho." Como isso é possível?
+https://enigmas.javaijafoi.dev/enigma/o-cirurgiao/
+
+### A corrida ao contrário (nº 3467, Clássica da internet)
+Um velho rei, para escolher entre dois filhos, anunciou uma corrida a cavalo até a cidade vizinha: o último a chegar herdaria o trono. Os dois ficaram parados, ninguém queria chegar na frente. Um sábio sussurrou duas palavras e eles partiram a galope. Que palavras foram?
+https://enigmas.javaijafoi.dev/enigma/a-corrida-ao-contrario/
+
+### O papel engolido (nº 1941, Clássica da internet)
+Um rei decidiu condenar um prisioneiro que ele sabia ser inocente. Para parecer justo, deixou que ele sorteasse de um saco um de dois papéis, "livre" ou "morte". Mas escreveu "morte" nos dois. O prisioneiro percebeu, tirou um papel, engoliu e disse: "Vejam o que sobrou." Por que isso o salvou?
+https://enigmas.javaijafoi.dev/enigma/o-papel-engolido/
+
+### A linha mais curta (nº 2366, Clássica da internet)
+O imperador Akbar riscou uma linha no chão da corte e desafiou os cortesãos: "Façam esta linha ficar menor sem apagá-la e sem tocar nela." Ninguém soube como, até que Birbal, o conselheiro mais esperto, se levantou. O que ele fez?
+https://enigmas.javaijafoi.dev/enigma/a-linha-mais-curta/
+
+### A ponte do Ikkyu (nº 2320, Clássica da internet)
+Num vilarejo japonês, um homem rico quis impedir o pequeno monge Ikkyu de usar sua ponte e pendurou um cartaz: "Kono hashi wataru bekarazu". Ikkyu atravessou a ponte inteira sem desobedecer ao cartaz, e o rico não teve como reclamar. Como?
+https://enigmas.javaijafoi.dev/enigma/a-ponte-do-ikkyu/
+
+### Os tigres do Nasreddin (nº 1603, Clássica da internet)
+O sábio Nasreddin, numa praça onde nunca houve um único tigre, jogava farelos de pão no chão em volta de si. Um vizinho perguntou por quê, e a resposta deixou o vizinho sem argumento. Qual foi a resposta?
+https://enigmas.javaijafoi.dev/enigma/os-tigres-do-nasreddin/
+
+### A carta roubada (nº 2659, Adaptada de um conto)
+Um ministro rouba uma carta comprometedora e a esconde. A polícia revira o apartamento dele por meses: abre móveis, fura almofadas, examina cada tábua do chão com lupa. Nada. Um detetive amador entra, olha em volta e sai com a carta. Onde ela estava?
+https://enigmas.javaijafoi.dev/enigma/a-carta-roubada/
+
+### O avião na fronteira (nº 6668, Original)
+Um avião cai exatamente na fronteira entre o Brasil e o Uruguai. Em qual dos dois países enterram os sobreviventes?
+https://enigmas.javaijafoi.dev/enigma/o-aviao-na-fronteira/
+
+### Os três interruptores (nº 4999, Clássica da internet)
+Do lado de fora de uma sala fechada há três interruptores, e só um deles acende a lâmpada lá dentro. Você não vê nada pela porta e só pode entrar na sala uma vez. Como descobrir qual é o interruptor certo?
+https://enigmas.javaijafoi.dev/enigma/os-tres-interruptores/
+
+### A caixa trocada (nº 2626, Clássica da internet)
+Três caixas têm etiquetas: "maçãs", "laranjas" e "maçãs e laranjas". Todas as etiquetas estão erradas. Você pode tirar uma fruta de uma só caixa, sem olhar dentro, para descobrir o conteúdo das três. De qual caixa tira a fruta?
+https://enigmas.javaijafoi.dev/enigma/a-caixa-trocada/
+
+### O cego da lanterna (nº 5599, Clássica da internet)
+Toda noite um cego atravessa a cidade carregando uma lanterna acesa. Ele não enxerga nada com ela. Por que a leva?
+https://enigmas.javaijafoi.dev/enigma/o-cego-da-lanterna/
+
+### A chave no poste (nº 1447, Clássica da internet)
+Nasreddin engatinhava na rua, debaixo de um poste de luz, procurando algo. Um vizinho parou para ajudar: "O que você perdeu?" "Minha chave." "Onde?" "Dentro de casa." Mesmo assim, os dois continuaram procurando na rua. Por quê?
+https://enigmas.javaijafoi.dev/enigma/a-chave-no-poste/
+
+### A sentença de Salomão (nº 8512, Clássica da internet)
+Duas mulheres disputavam o mesmo bebê, e cada uma jurava ser a mãe. O rei mandou trazer uma espada e anunciou que dividiria a criança ao meio, uma metade para cada uma. Com isso, descobriu quem era a verdadeira mãe. Como?
+https://enigmas.javaijafoi.dev/enigma/a-sentenca-de-salomao/
+
+### A escada do navio (nº 6196, Clássica da internet)
+Um navio flutuando tem uma escada de corda pendurada no costado, com 10 degraus, 4 deles dentro da água. A maré sobe 50 centímetros por hora e cada degrau está a 25 centímetros do outro. Depois de duas horas, quantos degraus estarão na água?
+https://enigmas.javaijafoi.dev/enigma/a-escada-do-navio/
+
+### O cão que não latiu (nº 3122, Adaptada de um conto)
+Numa noite, um cavalo de corrida foi roubado de um estábulo guardado por um cão que ninguém ouviu latir. O detetive disse que o silêncio do cão era a prova de quem tinha sido. Como?
+https://enigmas.javaijafoi.dev/enigma/o-cao-que-nao-latiu/
+
+### O homem invisível (nº 2917, Adaptada de um conto)
+Quatro pessoas vigiavam as duas únicas entradas de um prédio e juraram que ninguém entrou. Mesmo assim, um homem foi morto lá dentro, e o assassino saiu à vista de todos. Como ninguém o viu?
+https://enigmas.javaijafoi.dev/enigma/o-homem-invisivel/
+
+### A foto do filho (nº 2055, Clássica da internet)
+Um homem aponta uma foto e diz: "Não tenho irmãos nem irmãs, mas o pai desse homem é filho do meu pai." De quem é a foto?
+https://enigmas.javaijafoi.dev/enigma/a-foto-do-filho/
+
+## Baralho Fantástico (Ficção, fantasia e sobrenatural)
+Naves, robôs, dragões, magia e assombrações. Cada carta traz um selo dizendo se é ficção científica, fantasia ou sobrenatural.
+
+### Mais novo que a filha (nº 3563, Original)
+O astronauta Theo voltou de viagem e a filha, que ele deixou com 5 anos, estava mais velha que ele. Ninguém mentiu nem usou maquiagem. Como?
+https://enigmas.javaijafoi.dev/enigma/mais-novo-que-a-filha/
+
+### Cópia concluída (nº 7952, Original)
+A tela dizia "Transporte concluído com sucesso". Júlio, ainda na cabine de partida, caiu de joelhos. Por quê?
+https://enigmas.javaijafoi.dev/enigma/copia-concluida/
+
+### Dez noites sem sol (nº 9505, Original)
+Na colônia lunar, Aiko dormiu e acordou dez vezes seguidas sem ver o sol nascer, e estava tudo normal. Por quê?
+https://enigmas.javaijafoi.dev/enigma/dez-noites-sem-sol/
+
+### Backup antigo (nº 6571, Original)
+Depois de restaurada de um backup de memória, Marta acordou perfeita. O marido a abraçou chorando; ela o olhou como um estranho. Nada deu errado no procedimento. Por quê?
+https://enigmas.javaijafoi.dev/enigma/backup-antigo/
+
+### Seis meses caindo (nº 9639, Original)
+Durante seis meses um astronauta caiu sem parar e nunca se machucou nem chegou ao chão. Como?
+https://enigmas.javaijafoi.dev/enigma/seis-meses-caindo/
+
+### A moeda devolvida (nº 6561, Original)
+Para cruzar o rio dos mortos, o viajante pagou uma moeda ao barqueiro. O barqueiro a devolveu e o mandou de volta. Por quê?
+https://enigmas.javaijafoi.dev/enigma/a-moeda-devolvida/
+
+### Pergaminho em branco (nº 5186, Original)
+O rei recebeu do reino rival um pergaminho em branco e, com isso, salvou o reino. Como?
+https://enigmas.javaijafoi.dev/enigma/pergaminho-em-branco/
+
+### A vila que não existe (nº 3642, Original)
+O cartógrafo do reino desenhou no mapa uma vila que não existe. Anos depois viu a mesma vila no mapa de um rival e chamou os guardas, sorrindo. Por quê?
+https://enigmas.javaijafoi.dev/enigma/a-vila-que-nao-existe/
+
+### O soldado e a criatura (nº 8043, Adaptada de um conto)
+Sozinho num planeta hostil, um soldado terráqueo vigia uma trincheira. Ao ver uma criatura se arrastando na sua direção, ele atira. Quando olha de perto, o que sente ao ver o corpo dela é nojo: pele pálida, só dois braços e duas pernas. Por que isso o desmorona?
+https://enigmas.javaijafoi.dev/enigma/o-soldado-e-a-criatura/
+
+### A casa sem ninguém (nº 4345, Adaptada de um conto)
+Numa cidade deserta, uma casa inteligente continua seu dia: acorda a família, serve o café, lembra de um aniversário, lê um poema em voz alta. Na parede externa, silhuetas escuras aparecem na tinta, de um homem, uma mulher e duas crianças. Quem são elas e por que a casa segue em frente?
+https://enigmas.javaijafoi.dev/enigma/a-casa-sem-ninguem/
+
+### Os nove bilhões de nomes (nº 5708, Adaptada de um conto)
+Monges de uma montanha alugam um computador para listar todas as combinações possíveis de letras de uma língua sagrada. Dois técnicos ocidentais, achando aquilo uma tolice, tentam ir embora antes do fim. Na descida, olham para o céu e ficam em silêncio. O que viram?
+https://enigmas.javaijafoi.dev/enigma/os-nove-bilhoes-de-nomes/
+
+### Quando vem a noite (nº 8216, Adaptada de um conto)
+Num mundo com seis sóis, nunca escurece. Sábios avisam que uma noite virá, e muita gente zomba. Quando ela chega, em poucas horas multidões enlouquecem, queimam cidades e gritam de pavor. Qual era a causa?
+https://enigmas.javaijafoi.dev/enigma/quando-vem-a-noite/
+
+### O sinal na Lua (nº 7616, Adaptada de um conto)
+Exploradores encontram na Lua uma pirâmide de cristal de milhões de anos, cercada por um campo de força que nada atravessa. Quando finalmente a quebram, percebem que era exatamente isso que ela esperava. Para que ela servia?
+https://enigmas.javaijafoi.dev/enigma/o-sinal-na-lua/
+
+### O coração que bate (nº 3289, Adaptada de um conto)
+Três policiais vão a uma casa depois de uma queixa de barulho e encontram um homem calmo, que os recebe com um sorriso e os convida a sentar. Conversam por uma hora, e então o homem se levanta, tremendo, e confessa um crime. O que ele estava ouvindo?
+https://enigmas.javaijafoi.dev/enigma/o-coracao-que-bate/
+
+### O miado na parede (nº 5132, Adaptada de um conto)
+Um homem esconde um crime atrás de uma parede de tijolos e, quando a polícia vai embora sem achar nada, se vangloria ao bater na parede com a bengala. Em resposta, ouve-se lá dentro um grito terrível, como um choro de criança. O que gritava?
+https://enigmas.javaijafoi.dev/enigma/o-miado-na-parede/
+
+### A batida na porta (nº 3865, Adaptada de um conto)
+O último ser humano da Terra está sozinho numa sala. De repente, alguém bate na porta. Por que isso é assustador?
+https://enigmas.javaijafoi.dev/enigma/a-batida-na-porta/
+
+### A resposta do computador (nº 6460, Adaptada de um conto)
+Uma civilização liga todos os seus computadores em uma máquina gigante e faz a primeira pergunta: "Existe um deus?". A máquina responde com uma frase curta que faz o homem que perguntou saltar para trás e tentar desligá-la, sem sucesso. Qual foi a resposta?
+https://enigmas.javaijafoi.dev/enigma/a-resposta-do-computador/
+
+### O pedestre (nº 9582, Adaptada de um conto)
+Numa cidade do futuro, um homem caminha à noite pelas ruas vazias. Uma viatura sem motorista o para e o leva a um centro de tratamento. Qual era o crime dele?
+https://enigmas.javaijafoi.dev/enigma/o-pedestre/
+
+### Filho de si mesmo (nº 2278, Adaptada de um conto)
+Um homem afirma que foi o próprio pai, a própria mãe, o próprio filho e a própria filha. Ele não é louco nem mente. Como isso pode ser verdade?
+https://enigmas.javaijafoi.dev/enigma/filho-de-si-mesmo/
+
+### A vela que se apagou (nº 4384, Original)
+Na estação espacial, o astronauta acendeu uma vela com muito ar em volta. A chama ficou redonda e azulada e se apagou sozinha em instantes. O que aconteceu?
+https://enigmas.javaijafoi.dev/enigma/a-vela-que-se-apagou/
+
+### Os dois guardiões (nº 1425, Clássica da internet)
+Numa caverna há duas portas: uma leva ao tesouro, a outra ao dragão. Cada uma tem um guardião. Um sempre diz a verdade e o outro sempre mente, mas você não sabe qual é qual. Só pode fazer uma pergunta, a um deles. Qual?
+https://enigmas.javaijafoi.dev/enigma/os-dois-guardioes/
+
+### Nem vestida nem nua (nº 8756, Clássica da internet)
+Um rei mandou chamar a filha do moleiro e exigiu que ela viesse nem vestida nem nua, nem a pé nem a cavalo, nem de dia nem de noite. Ela cumpriu tudo. Como?
+https://enigmas.javaijafoi.dev/enigma/nem-vestida-nem-nua/
+
+## Baralho Brinca (Infantil)
+Enigmas leves e engraçados, sem sustos, para jogar com crianças (e adultos que gostam de pensar).
+
+### O pintor e o chão (nº 6475, Original)
+Tião pintou o chão da sala inteira e, quando terminou, teve que sair pela janela. Por quê?
+https://enigmas.javaijafoi.dev/enigma/o-pintor-e-o-chao/
+
+### Surpresa! (nº 3504, Original)
+Léo ouviu vozes dentro da sua casa vazia e chamou a polícia. Quando os policiais entraram, todos aplaudiram. Por quê?
+https://enigmas.javaijafoi.dev/enigma/surpresa/
+
+### Dez anos aos quarenta (nº 1834, Original)
+Tomás comemorou o décimo aniversário e ele tem 40 anos. Ninguém mentiu. Como?
+https://enigmas.javaijafoi.dev/enigma/dez-anos-aos-quarenta/
+
+### Nota dez em branco (nº 1185, Original)
+Bia entregou a prova em branco e tirou 10. Como?
+https://enigmas.javaijafoi.dev/enigma/nota-dez-em-branco/
+
+### A luz que faltou (nº 5278, Original)
+Quando acabou a luz da cidade inteira, só a vovó continuou lendo o seu livro, sem lanterna nem vela. Como?
+https://enigmas.javaijafoi.dev/enigma/a-luz-que-faltou/
+
+### Sem luz na floresta (nº 7340, Original)
+Perdida na floresta à noite, Nina apagou a lanterna de propósito e foi assim que se salvou. Como?
+https://enigmas.javaijafoi.dev/enigma/sem-luz-na-floresta/
+
+### Sem sombra (nº 2576, Original)
+Ao meio-dia, em pleno sol, o explorador olhou para o chão e não viu a própria sombra. Sorriu. Por quê?
+https://enigmas.javaijafoi.dev/enigma/sem-sombra/
+
+### Dez andares, sete botões (nº 6318, Clássica da internet)
+Um homem mora no décimo andar. Todo dia desce de elevador até a rua. Na volta, em dias de chuva ele sobe direto até o décimo; nos outros dias, sobe até o sétimo e faz o resto a pé pela escada. Por quê?
+https://enigmas.javaijafoi.dev/enigma/o-botao-do-decimo/
+
+### O soluço (nº 5063, Clássica da internet)
+Um homem entra num bar e pede um copo d'água. O barman, em vez de servir, aponta uma arma para ele. O homem agradece e vai embora. Por quê?
+https://enigmas.javaijafoi.dev/enigma/o-soluco/
+
+### Estou falido! (nº 8649, Clássica da internet)
+Um homem empurra seu carro até a porta de um hotel e grita: "Estou falido!". Ele nunca teve tanto dinheiro de verdade, mas naquele instante perdeu tudo. Como?
+https://enigmas.javaijafoi.dev/enigma/estou-falido/
+
+### Três curvas à esquerda (nº 8312, Clássica da internet)
+Um homem sai de casa, faz três curvas à esquerda e volta para casa. Lá encontra dois homens de máscara esperando por ele. Quem são?
+https://enigmas.javaijafoi.dev/enigma/tres-curvas-a-esquerda/
+
+### O peso do elefante (nº 4149, Clássica da internet)
+Há quase 1.800 anos, na China, alguém deu de presente ao governante um elefante enorme, e todos quiseram saber quanto ele pesava. Não existia balança que aguentasse. Um menino de seis anos resolveu o problema sem cortar nem dividir o animal. Como?
+https://enigmas.javaijafoi.dev/enigma/o-peso-do-elefante/
+
+### A talha quebrada (nº 3511, Clássica da internet)
+Crianças brincavam no jardim quando um menino caiu numa enorme talha cheia de água. Os outros saíram correndo para chamar os adultos. Um deles ficou, mas não tinha altura nem força para puxar o amigo. O que fez para salvá-lo?
+https://enigmas.javaijafoi.dev/enigma/a-talha-quebrada/
+
+### A cor do urso (nº 6582, Clássica da internet)
+Um explorador anda 1 km para o sul, vira e anda 1 km para o leste, vira de novo e anda 1 km para o norte. Chega exatamente ao ponto de onde saiu e vê um urso. De que cor é o urso?
+https://enigmas.javaijafoi.dev/enigma/o-urso-do-polo/
+
+### Dois filhos, mas não gêmeos (nº 7038, Clássica da internet)
+Uma mulher teve dois filhos no mesmo dia, do mesmo pai e da mesma mãe, mas eles não são gêmeos. Como?
+https://enigmas.javaijafoi.dev/enigma/dois-filhos-no-mesmo-dia/
+
+### Carecas na chuva (nº 7517, Clássica da internet)
+Dois homens atravessam uma praça sob chuva forte, sem guarda-chuva, sem chapéu e sem capuz, e nenhum fio de cabelo deles se molha. Como?
+https://enigmas.javaijafoi.dev/enigma/carecas-na-chuva/
+
+### O galo do telhado (nº 9620, Clássica da internet)
+Um galo botou um ovo bem na ponta do telhado, que tem uma água para cada lado. Para que lado o ovo rolou?
+https://enigmas.javaijafoi.dev/enigma/o-galo-do-telhado/
+
+### O trem sem fumaça (nº 1362, Clássica da internet)
+Um trem elétrico corre para o norte a 100 km por hora, com um vento forte vindo do sul. Para que lado vai a fumaça dele?
+https://enigmas.javaijafoi.dev/enigma/o-trem-sem-fumaca/
+
+### A arca (nº 7029, Clássica da internet)
+Quantos bichos de cada espécie Moisés levou na arca?
+https://enigmas.javaijafoi.dev/enigma/a-arca-de-noe/
+
+### As duas moedas (nº 7955, Clássica da internet)
+Tenho duas moedas que somam 30 centavos. Uma delas não é de 25 centavos. Quais são as moedas?
+https://enigmas.javaijafoi.dev/enigma/duas-moedas/

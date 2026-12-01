@@ -1,8 +1,8 @@
 # Pico Enigmas
 
-> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 72 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 72 histórias em quatro baralhos (36 clássicas da internet recontadas com palavras próprias, 14 adaptadas de contos, livros ou filmes e 22 originais), com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
 
-Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
+Sem cadastro. Notas e comentários são anônimos. Cada carta tem um selo de origem (clássica da internet recontada com palavras próprias, adaptada de conto, original ou da comunidade). Nomes, textos e arte não vêm de nenhum jogo comercial. As páginas de cada enigma mostram só a frente; o verso fica dentro do jogo.
 
 ## Como usar
 - [Pico Enigmas](https://enigmas.javaijafoi.dev/): escolha um baralho, sorteie uma carta, mostre a frente em tela cheia e guarde o verso.
@@ -89,5 +89,6 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [Nem vestida nem nua](https://enigmas.javaijafoi.dev/enigma/nem-vestida-nem-nua/) (nº 8756, link curto https://enigmas.javaijafoi.dev/8756)
 
 ## Links
+- [Texto completo das frentes](https://enigmas.javaijafoi.dev/llms-full.txt): todas as situações, por baralho, sem as explicações.
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
 - [Portfólio do autor](https://javaijafoi.dev): outros projetos.

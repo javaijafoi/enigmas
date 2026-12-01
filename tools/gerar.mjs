@@ -22,6 +22,10 @@ for (const h of HISTORIAS) {
 }
 w('fonte/numeros.json', JSON.stringify(NUMS, null, 1) + '\n');
 const num = id => NUMS[id];
+const nOrig = o => HISTORIAS.filter(h => (h.origem || 'original') === o).length;
+const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+const COMPOSICAO = `${plural(nOrig('classica'), 'clássica da internet recontada com palavras próprias', 'clássicas da internet recontadas com palavras próprias')}, ${plural(nOrig('adaptada'), 'adaptada de conto, livro ou filme', 'adaptadas de contos, livros ou filmes')} e ${plural(nOrig('original'), 'original', 'originais')}${nOrig('comunidade') ? ` (mais ${nOrig('comunidade')} da comunidade)` : ''}`;
+const ORIGEM_FRASE = { classica: 'Clássica da internet, recontada com palavras próprias.', adaptada: 'Adaptada de um conto, livro ou filme; o crédito vem na explicação.', original: 'História original, criada para o jogo.', comunidade: 'Enviada por um visitante do jogo.' };
 
 // ---------- dados ----------
 const cartas = HISTORIAS.map(({ id, baralho, genero, dif, icone, titulo, frente, origem = 'original', autor }) => ({ id, n: num(id), baralho, ...(genero ? { genero } : {}), dif, icone, titulo, frente, origem, ...(autor ? { autor } : {}) }));
@@ -60,13 +64,14 @@ function pagina({ caminho, titulo, desc, h1corpo, corpo, jsonld, app = false, og
 <header class="topo"><a class="logo" href="/">${svgIcone('olho', 3, 'currentColor')}<span>ENIGMAS</span></a>
 <nav class="nav" aria-label="Principal"><a href="/">Baralhos</a><a href="/como-jogar/">Como jogar</a><a href="/#/enviar">Enviar</a></nav></header>
 <main>${app ? `<div id="app">${corpo}</div>` : corpo}</main>
-<footer class="rodape"><p>Pico Enigmas: histórias, nomes e arte originais, feitos por <a href="https://javaijafoi.dev">Peter</a>. Código em <a href="https://github.com/javaijafoi/enigmas">GitHub</a>. Sem cadastro.</p></footer>
+<footer class="rodape"><p>Pico Enigmas: histórias clássicas recontadas, adaptadas e originais, com arte própria, feito por <a href="https://javaijafoi.dev">Peter</a>. Código em <a href="https://github.com/javaijafoi/enigmas">GitHub</a>. Sem cadastro.</p></footer>
 ${app ? '<script type="module" src="/app.js"></script>\n' : ''}<script src="/feedback.js" data-app="enigmas" data-pos="left" defer></script>
 </body>
 </html>
 `;
 }
 const autor = { '@type': 'Person', name: 'Peter', url: 'https://javaijafoi.dev', sameAs: ['https://github.com/javaijafoi'] };
+const migalhas = itens => ({ '@type': 'BreadcrumbList', itemListElement: itens.map(([name, caminho], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + caminho })) });
 const deckCards = BARALHOS.map(b => {
   const n = HISTORIAS.filter(h => h.baralho === b.id).length;
   return `<a class="deck" style="--d:${b.cor};--df:${b.fundo}" href="/baralho/${b.id}/">${svgIcone(b.icone, 6)}<h3>${semAcento(b.nome)}</h3><p class="pub">${esc(b.publico)}</p><p>${esc(b.descricao)}</p><span class="num">${n} enigmas</span></a>`;
@@ -77,21 +82,24 @@ const faq = [
   ['O que é um enigma de pensamento lateral?', 'É uma história curta e estranha que parece não fazer sentido. Para descobrir o que aconteceu, a mesa faz perguntas e quem conduz só pode responder sim, não ou não importa.'],
   ['Como funciona o Pico Enigmas?', 'Você escolhe um baralho, sorteia ou escolhe uma carta, lê ou mostra a frente (situação) e guarda o verso (explicação) só para quem conduz o jogo. Dá para mostrar a frente em tela cheia para os amigos.'],
   ['Precisa de cadastro ou instalar algo?', 'Não. Roda no navegador, no celular ou no computador. Notas e comentários são anônimos.'],
+  ['É o mesmo que o jogo da sopa de albatroz?', 'É o mesmo tipo de jogo: enigma de pensamento lateral, também chamado em inglês de lateral thinking puzzle ou situation puzzle. Aqui as histórias são recontadas ou criadas com palavras próprias, sem copiar nenhum jogo comercial.'],
+  ['As histórias são originais?', () => `Parte sim. Hoje são ${COMPOSICAO}. Cada carta mostra um selo com a origem, e dá para filtrar por ela.`],
+  ['O verso aparece nas páginas de cada enigma?', 'Não. As páginas de cada carta mostram só a situação (a frente). A explicação fica guardada dentro do jogo, para ninguém levar spoiler pelo buscador.'],
   ['Posso mandar minha própria história?', 'Pode. Há um formulário para enviar histórias originais, que podem entrar nos baralhos com crédito.'],
 ];
 w('index.html', pagina({
-  caminho: '/', titulo: 'Pico Enigmas: jogo de enigmas de pensamento lateral para jogar com amigos',
-  desc: 'Cartas de enigmas com a situação na frente e a explicação no verso. Quatro baralhos (pesado, mistério leve, fantástico e infantil). Grátis, sem cadastro.',
+  caminho: '/', titulo: 'Pico Enigmas: enigmas de pensamento lateral para jogar',
+  desc: `Jogo de cartas de enigmas (a sopa de albatroz e outros): ${HISTORIAS.length} histórias em quatro baralhos, perguntas de sim ou não. Grátis, sem cadastro.`,
   app: true,
   jsonld: { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebApplication', '@id': SITE + '/#app', name: 'Pico Enigmas', url: SITE + '/', applicationCategory: 'GameApplication', operatingSystem: 'Qualquer navegador moderno', inLanguage: 'pt-BR', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, author: autor, codeRepository: 'https://github.com/javaijafoi/enigmas', image: SITE + '/og.png',
-      description: `Jogo de cartas de enigmas de pensamento lateral, com ${HISTORIAS.length} histórias originais em quatro baralhos. A frente conta a situação, o verso guarda a explicação.`,
+      description: `Jogo de cartas de enigmas de pensamento lateral, com ${HISTORIAS.length} histórias em quatro baralhos (${COMPOSICAO}). A frente conta a situação, o verso guarda a explicação.`,
       featureList: ['Quatro baralhos: Breu (pesado), Mistério (adulto leve), Fantástico (ficção, fantasia e sobrenatural) e Brinca (infantil)', 'Sorteio de cartas ou escolha da carta', 'Frente da carta em tela cheia para mostrar aos amigos, com o verso guardado', 'Notas e comentários em cada história', 'Formulário para enviar histórias novas', 'Sem cadastro, no navegador'] },
     { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Pico Enigmas', inLanguage: 'pt-BR' },
-    { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: typeof a === 'function' ? a() : a } })) },
   ] },
   corpo: `<h1>Pico Enigmas: enigmas de pensamento lateral para jogar com amigos</h1>
-<p class="lede">Cada carta tem na frente uma situação estranha e no verso a explicação. Quem conduz o jogo responde só sim ou não, e a mesa tenta descobrir o que aconteceu. São ${HISTORIAS.length} histórias originais em quatro baralhos.</p>
+<p class="lede">Cada carta tem na frente uma situação estranha e no verso a explicação. Quem conduz o jogo responde só sim ou não, e a mesa tenta descobrir o que aconteceu. São ${HISTORIAS.length} histórias em quatro baralhos: ${COMPOSICAO}.</p>
 <div class="decks">
 ${deckCards}
 </div>
@@ -145,7 +153,7 @@ for (const b of BARALHOS) {
   w(`baralho/${b.id}/index.html`, pagina({
     caminho: base, titulo: `Baralho ${b.nome} (${b.publico}): ${hs.length} enigmas · Pico Enigmas`,
     desc: corte(`${b.descricao} ${hs.length} enigmas de pensamento lateral para jogar com amigos.`, 158),
-    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Baralho ${b.nome}`, url: SITE + base, inLanguage: 'pt-BR', isPartOf: { '@id': SITE + '/#site' }, hasPart: hs.map(h => ({ '@type': 'CreativeWork', name: h.titulo, url: `${SITE}/enigma/${h.id}/` })) },
+    jsonld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Baralho ${b.nome}`, url: SITE + base, inLanguage: 'pt-BR', isPartOf: { '@id': SITE + '/#site' }, breadcrumb: migalhas([['Baralhos', '/'], [b.nome, base]]), mainEntity: { '@type': 'ItemList', numberOfItems: hs.length, itemListElement: hs.map((h, i) => ({ '@type': 'ListItem', position: i + 1, name: h.titulo, url: `${SITE}/enigma/${h.id}/` })) } },
     corpo: `<div style="--d:${b.cor};--df:${b.fundo}"><p class="migalha"><a href="/">Baralhos</a> › ${esc(b.nome)}</p>
 <h1>Baralho ${esc(b.nome)}: ${esc(b.publico)}</h1><p class="lede">${esc(b.descricao)}</p>
 <div class="acoes"><a class="btn" href="/#/b/${b.id}">Jogar este baralho</a></div>
@@ -168,12 +176,17 @@ const guiaCurto = `<p>Uma pessoa, o <b>mestre</b>, guarda a explicação. Você 
 <p><a href="/como-jogar/">Ver todas as regras</a></p>`;
 
 // ---------- enigmas (só a frente: sem spoiler) ----------
+const vizinhas = h => {
+  const hs = HISTORIAS.filter(x => x.baralho === h.baralho), i = hs.findIndex(x => x.id === h.id);
+  const outras = [1, 2, 3].map(k => hs[(i + k) % hs.length]).filter((x, j, a) => x.id !== h.id && a.indexOf(x) === j);
+  return outras.length ? `<p class="mini rec-mais">Mais deste baralho: ${outras.map(x => `<a href="/enigma/${x.id}/">${esc(x.titulo)}</a>`).join(' · ')}</p>\n` : '';
+};
 for (const h of HISTORIAS) {
   const b = deck(h.baralho), base = `/enigma/${h.id}/`;
   w(`enigma/${h.id}/index.html`, pagina({
     caminho: base, titulo: `${h.titulo}: enigma de pensamento lateral · Pico Enigmas`,
     desc: corte(`${h.frente} Descubra o que aconteceu fazendo perguntas de sim ou não.`, 158),
-    jsonld: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: h.titulo, text: h.frente, url: SITE + base, inLanguage: 'pt-BR', genre: b.publico, author: autor, isPartOf: { '@type': 'CollectionPage', name: `Baralho ${b.nome}`, url: `${SITE}/baralho/${b.id}/` } },
+    jsonld: { '@context': 'https://schema.org', '@graph': [{ '@type': 'CreativeWork', name: h.titulo, text: h.frente, url: SITE + base, identifier: String(num(h.id)), inLanguage: 'pt-BR', genre: b.publico, isAccessibleForFree: true, ...((h.origem || 'original') === 'original' ? { author: autor } : {}), publisher: autor, isPartOf: { '@type': 'CollectionPage', name: `Baralho ${b.nome}`, url: `${SITE}/baralho/${b.id}/` } }, migalhas([['Baralhos', '/'], [b.nome, `/baralho/${b.id}/`], [h.titulo, base]])] },
     tela: 'convite',
     corpo: `<div class="rec" style="--d:${b.cor};--df:${b.fundo}">
 <p class="rec-de">Te chamaram para jogar</p>
@@ -182,7 +195,8 @@ for (const h of HISTORIAS) {
 <article class="carta verso" id="rec-guia" hidden aria-label="Como jogar"><h2 class="tit" style="margin:0 0 12px">COMO JOGAR</h2>${guiaCurto}</article>
 </div>
 <div class="barra rec-barra"><button class="btn sec" id="rec-alterna" type="button" aria-expanded="false"><span>❓</span><small>Como jogar</small></button><a class="btn" href="/#/b/${b.id}">▶<small>Jogar também</small></a></div>
-<p class="mini rec-mais"><a href="/">Ver todos os baralhos</a></p></div>
+<p class="mini rec-mais">${ORIGEM_FRASE[h.origem || 'original']} Nº ${num(h.id)}, link curto enigmas.javaijafoi.dev/${num(h.id)}.</p>
+${vizinhas(h)}<p class="mini rec-mais"><a href="/baralho/${b.id}/">Baralho ${esc(b.nome)}</a> · <a href="/como-jogar/">Como jogar</a> · <a href="/">Ver todos os baralhos</a></p></div>
 <script>(function(){var f=document.getElementById('rec-frente'),g=document.getElementById('rec-guia'),b=document.getElementById('rec-alterna');if(!b)return;b.onclick=function(){var v=!g.hidden;g.hidden=v;f.hidden=!v;b.setAttribute('aria-expanded',String(!v));b.querySelector('small').textContent=v?'Como jogar':'Voltar à carta';b.querySelector('span').textContent=v?'❓':'⬅';window.scrollTo(0,0)}})()</script>`,
   }));
 }
@@ -190,12 +204,12 @@ for (const h of HISTORIAS) {
 // ---------- sitemap, llms, robots ----------
 const urls = ['/', '/como-jogar/', ...BARALHOS.map(b => `/baralho/${b.id}/`), ...HISTORIAS.map(h => `/enigma/${h.id}/`)];
 w('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `<url><loc>${SITE}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-w('robots.txt', `User-agent: *\nAllow: /\n\nUser-agent: GPTBot\nAllow: /\n\nUser-agent: ClaudeBot\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+w('robots.txt', `User-agent: *\nAllow: /\n\n${['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'Claude-User', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended'].map(b => `User-agent: ${b}\nAllow: /\n`).join('\n')}\nSitemap: ${SITE}/sitemap.xml\n`);
 w('llms.txt', `# Pico Enigmas
 
-> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. ${HISTORIAS.length} histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. ${HISTORIAS.length} histórias em quatro baralhos (${COMPOSICAO}), com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
 
-Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
+Sem cadastro. Notas e comentários são anônimos. Cada carta tem um selo de origem (clássica da internet recontada com palavras próprias, adaptada de conto, original ou da comunidade). Nomes, textos e arte não vêm de nenhum jogo comercial. As páginas de cada enigma mostram só a frente; o verso fica dentro do jogo.
 
 ## Como usar
 - [Pico Enigmas](${SITE}/): escolha um baralho, sorteie uma carta, mostre a frente em tela cheia e guarde o verso.
@@ -208,8 +222,17 @@ ${BARALHOS.map(b => `- [${b.nome} (${b.publico})](${SITE}/baralho/${b.id}/): ${b
 ${HISTORIAS.map(h => `- [${h.titulo}](${SITE}/enigma/${h.id}/) (nº ${num(h.id)}, link curto ${SITE}/${num(h.id)})`).join('\n')}
 
 ## Links
+- [Texto completo das frentes](${SITE}/llms-full.txt): todas as situações, por baralho, sem as explicações.
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
 - [Portfólio do autor](https://javaijafoi.dev): outros projetos.
+`);
+
+const sel = h => ORIGEM_NOME[h.origem || 'original'];
+w('llms-full.txt', `# Pico Enigmas: todas as situações
+
+> ${HISTORIAS.length} enigmas de pensamento lateral (${SITE}/). Aqui só aparece a frente de cada carta; as explicações ficam no jogo. Quem conduz responde só sim, não ou não importa.
+
+${BARALHOS.map(b => `## Baralho ${b.nome} (${b.publico})\n${b.descricao}\n\n${HISTORIAS.filter(h => h.baralho === b.id).map(h => `### ${h.titulo} (nº ${num(h.id)}, ${sel(h)})\n${h.frente}\n${SITE}/enigma/${h.id}/`).join('\n\n')}`).join('\n\n')}
 `);
 
 // ---------- vercel.json (links curtos /NNNN) ----------
