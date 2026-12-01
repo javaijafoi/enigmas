@@ -5,7 +5,7 @@ import * as nuvem from './nuvem.js';
 
 const $app = document.getElementById('app');
 const sala = new Sala(CARTAS);
-const porId = Object.fromEntries(CARTAS.map(c => [c.id, c]));
+const porId = Object.fromEntries(CARTAS.flatMap(c => [[c.id, c], [String(c.n), c]]));
 const deckDe = id => BARALHOS.find(b => b.id === id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const semAcento = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase();
@@ -36,7 +36,9 @@ function telaHome() {
   <div class="decks">${dec}
     <a class="deck" style="--d:var(--branco);--df:var(--lavanda)" href="#/b/todos">${svgIcone('lupa', 6)}<h3>BARALHO MISTO</h3><p class="pub">Todos os públicos</p><p>Sorteia entre os quatro baralhos de uma vez.</p><span class="num">${CARTAS.length} enigmas</span></a>
   </div>
+  <form id="fn" class="acoes" style="align-items:flex-end"><div><label for="nn" style="margin-top:0">Tem o número de uma carta?</label><input id="nn" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="3333" style="max-width:160px"></div><button class="btn" type="submit">Abrir carta</button><p id="nm" class="erro" role="status"></p></form>
   <div class="aviso"><b>Tem uma história boa?</b> Escreva a sua e <a href="#/enviar">envie para o baralho</a>.</div>`;
+  $app.querySelector('#fn').onsubmit = e => { e.preventDefault(); const n = $app.querySelector('#nn').value.trim(); if (porId[n] && /^\d{4}$/.test(n)) location.hash = '#/carta/' + porId[n].id; else $app.querySelector('#nm').textContent = 'Não achei essa carta.'; };
 }
 
 function telaBaralho(id) {
@@ -64,6 +66,7 @@ function telaBaralho(id) {
 let versoAberto = false;
 async function telaCarta(id) {
   const c = porId[id];
+  if (c) id = c.id;
   if (!c) return location.hash = '#/';
   sala.despachar({ t: 'escolher', id });
   versoAberto = false;
@@ -73,7 +76,7 @@ async function telaCarta(id) {
   <p class="migalha"><a href="#/">Baralhos</a> › <a href="#/b/${c.baralho}">${esc(deckDe(c.baralho).nome)}</a> › ${esc(c.titulo)}</p>
   <div class="mesa"><div>
     <article class="carta" aria-label="Frente da carta">${svgIcone(c.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(c.titulo))}</h1>
-      <p class="txt">${esc(c.frente)}</p><div class="rod"><span>${esc(deckDe(c.baralho).nome)}</span>${pips(c.dif)}</div></article>
+      <p class="txt">${esc(c.frente)}</p><div class="rod"><span>${esc(deckDe(c.baralho).nome)} · Nº ${c.n}</span>${pips(c.dif)}</div></article>
     <div id="verso"></div>
   </div>
   <div class="painel">
@@ -128,7 +131,7 @@ async function abrirTela(c) {
 }
 
 async function compartilhar(c) {
-  const url = location.origin + '/enigma/' + c.id + '/';
+  const url = location.origin + '/' + c.n;
   try { if (navigator.share) return await navigator.share({ title: c.titulo + ' · Pico Enigmas', text: 'Consegue descobrir o que aconteceu?', url }); } catch { return; }
   try { await navigator.clipboard.writeText(url); alert('Link copiado!'); } catch { prompt('Copie o link:', url); }
 }

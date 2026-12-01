@@ -1,7 +1,455 @@
 {
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/3333",
+      "destination": "/enigma/afogado-na-areia/",
+      "permanent": false
+    },
+    {
+      "source": "/3333/",
+      "destination": "/enigma/afogado-na-areia/",
+      "permanent": false
+    },
+    {
+      "source": "/2595",
+      "destination": "/enigma/cinco-batidas/",
+      "permanent": false
+    },
+    {
+      "source": "/2595/",
+      "destination": "/enigma/cinco-batidas/",
+      "permanent": false
+    },
+    {
+      "source": "/3587",
+      "destination": "/enigma/flores-sem-nome/",
+      "permanent": false
+    },
+    {
+      "source": "/3587/",
+      "destination": "/enigma/flores-sem-nome/",
+      "permanent": false
+    },
+    {
+      "source": "/3586",
+      "destination": "/enigma/o-alibi-da-chuva/",
+      "permanent": false
+    },
+    {
+      "source": "/3586/",
+      "destination": "/enigma/o-alibi-da-chuva/",
+      "permanent": false
+    },
+    {
+      "source": "/7098",
+      "destination": "/enigma/conta-zerada/",
+      "permanent": false
+    },
+    {
+      "source": "/7098/",
+      "destination": "/enigma/conta-zerada/",
+      "permanent": false
+    },
+    {
+      "source": "/2155",
+      "destination": "/enigma/pilha-nova/",
+      "permanent": false
+    },
+    {
+      "source": "/2155/",
+      "destination": "/enigma/pilha-nova/",
+      "permanent": false
+    },
+    {
+      "source": "/2455",
+      "destination": "/enigma/teclas-cansadas/",
+      "permanent": false
+    },
+    {
+      "source": "/2455/",
+      "destination": "/enigma/teclas-cansadas/",
+      "permanent": false
+    },
+    {
+      "source": "/8602",
+      "destination": "/enigma/atras-da-orelha/",
+      "permanent": false
+    },
+    {
+      "source": "/8602/",
+      "destination": "/enigma/atras-da-orelha/",
+      "permanent": false
+    },
+    {
+      "source": "/2007",
+      "destination": "/enigma/tem-algum-medico/",
+      "permanent": false
+    },
+    {
+      "source": "/2007/",
+      "destination": "/enigma/tem-algum-medico/",
+      "permanent": false
+    },
+    {
+      "source": "/3410",
+      "destination": "/enigma/o-sino-sozinho/",
+      "permanent": false
+    },
+    {
+      "source": "/3410/",
+      "destination": "/enigma/o-sino-sozinho/",
+      "permanent": false
+    },
+    {
+      "source": "/1399",
+      "destination": "/enigma/silencio-de-relogio/",
+      "permanent": false
+    },
+    {
+      "source": "/1399/",
+      "destination": "/enigma/silencio-de-relogio/",
+      "permanent": false
+    },
+    {
+      "source": "/6405",
+      "destination": "/enigma/cafe-para-dois/",
+      "permanent": false
+    },
+    {
+      "source": "/6405/",
+      "destination": "/enigma/cafe-para-dois/",
+      "permanent": false
+    },
+    {
+      "source": "/3563",
+      "destination": "/enigma/mais-novo-que-a-filha/",
+      "permanent": false
+    },
+    {
+      "source": "/3563/",
+      "destination": "/enigma/mais-novo-que-a-filha/",
+      "permanent": false
+    },
+    {
+      "source": "/5789",
+      "destination": "/enigma/a-porta-que-nao-abriu/",
+      "permanent": false
+    },
+    {
+      "source": "/5789/",
+      "destination": "/enigma/a-porta-que-nao-abriu/",
+      "permanent": false
+    },
+    {
+      "source": "/7952",
+      "destination": "/enigma/copia-concluida/",
+      "permanent": false
+    },
+    {
+      "source": "/7952/",
+      "destination": "/enigma/copia-concluida/",
+      "permanent": false
+    },
+    {
+      "source": "/9505",
+      "destination": "/enigma/dez-noites-sem-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/9505/",
+      "destination": "/enigma/dez-noites-sem-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/5853",
+      "destination": "/enigma/luz-atrasada/",
+      "permanent": false
+    },
+    {
+      "source": "/5853/",
+      "destination": "/enigma/luz-atrasada/",
+      "permanent": false
+    },
+    {
+      "source": "/6571",
+      "destination": "/enigma/backup-antigo/",
+      "permanent": false
+    },
+    {
+      "source": "/6571/",
+      "destination": "/enigma/backup-antigo/",
+      "permanent": false
+    },
+    {
+      "source": "/9639",
+      "destination": "/enigma/seis-meses-caindo/",
+      "permanent": false
+    },
+    {
+      "source": "/9639/",
+      "destination": "/enigma/seis-meses-caindo/",
+      "permanent": false
+    },
+    {
+      "source": "/9497",
+      "destination": "/enigma/a-conta-do-ar/",
+      "permanent": false
+    },
+    {
+      "source": "/9497/",
+      "destination": "/enigma/a-conta-do-ar/",
+      "permanent": false
+    },
+    {
+      "source": "/2064",
+      "destination": "/enigma/hora-do-jantar/",
+      "permanent": false
+    },
+    {
+      "source": "/2064/",
+      "destination": "/enigma/hora-do-jantar/",
+      "permanent": false
+    },
+    {
+      "source": "/1661",
+      "destination": "/enigma/zero/",
+      "permanent": false
+    },
+    {
+      "source": "/1661/",
+      "destination": "/enigma/zero/",
+      "permanent": false
+    },
+    {
+      "source": "/3460",
+      "destination": "/enigma/o-cavaleiro-a-pe/",
+      "permanent": false
+    },
+    {
+      "source": "/3460/",
+      "destination": "/enigma/o-cavaleiro-a-pe/",
+      "permanent": false
+    },
+    {
+      "source": "/6561",
+      "destination": "/enigma/a-moeda-devolvida/",
+      "permanent": false
+    },
+    {
+      "source": "/6561/",
+      "destination": "/enigma/a-moeda-devolvida/",
+      "permanent": false
+    },
+    {
+      "source": "/6915",
+      "destination": "/enigma/a-coroa-que-ouvia/",
+      "permanent": false
+    },
+    {
+      "source": "/6915/",
+      "destination": "/enigma/a-coroa-que-ouvia/",
+      "permanent": false
+    },
+    {
+      "source": "/3902",
+      "destination": "/enigma/fogo-agradecido/",
+      "permanent": false
+    },
+    {
+      "source": "/3902/",
+      "destination": "/enigma/fogo-agradecido/",
+      "permanent": false
+    },
+    {
+      "source": "/9784",
+      "destination": "/enigma/o-ovo-do-templo/",
+      "permanent": false
+    },
+    {
+      "source": "/9784/",
+      "destination": "/enigma/o-ovo-do-templo/",
+      "permanent": false
+    },
+    {
+      "source": "/4020",
+      "destination": "/enigma/o-tiro-errado/",
+      "permanent": false
+    },
+    {
+      "source": "/4020/",
+      "destination": "/enigma/o-tiro-errado/",
+      "permanent": false
+    },
+    {
+      "source": "/2114",
+      "destination": "/enigma/o-reflexo/",
+      "permanent": false
+    },
+    {
+      "source": "/2114/",
+      "destination": "/enigma/o-reflexo/",
+      "permanent": false
+    },
+    {
+      "source": "/5186",
+      "destination": "/enigma/pergaminho-em-branco/",
+      "permanent": false
+    },
+    {
+      "source": "/5186/",
+      "destination": "/enigma/pergaminho-em-branco/",
+      "permanent": false
+    },
+    {
+      "source": "/3642",
+      "destination": "/enigma/a-vila-que-nao-existe/",
+      "permanent": false
+    },
+    {
+      "source": "/3642/",
+      "destination": "/enigma/a-vila-que-nao-existe/",
+      "permanent": false
+    },
+    {
+      "source": "/6475",
+      "destination": "/enigma/o-pintor-e-o-chao/",
+      "permanent": false
+    },
+    {
+      "source": "/6475/",
+      "destination": "/enigma/o-pintor-e-o-chao/",
+      "permanent": false
+    },
+    {
+      "source": "/3504",
+      "destination": "/enigma/surpresa/",
+      "permanent": false
+    },
+    {
+      "source": "/3504/",
+      "destination": "/enigma/surpresa/",
+      "permanent": false
+    },
+    {
+      "source": "/1834",
+      "destination": "/enigma/dez-anos-aos-quarenta/",
+      "permanent": false
+    },
+    {
+      "source": "/1834/",
+      "destination": "/enigma/dez-anos-aos-quarenta/",
+      "permanent": false
+    },
+    {
+      "source": "/1185",
+      "destination": "/enigma/nota-dez-em-branco/",
+      "permanent": false
+    },
+    {
+      "source": "/1185/",
+      "destination": "/enigma/nota-dez-em-branco/",
+      "permanent": false
+    },
+    {
+      "source": "/5278",
+      "destination": "/enigma/a-luz-que-faltou/",
+      "permanent": false
+    },
+    {
+      "source": "/5278/",
+      "destination": "/enigma/a-luz-que-faltou/",
+      "permanent": false
+    },
+    {
+      "source": "/7206",
+      "destination": "/enigma/o-papagaio-fofoqueiro/",
+      "permanent": false
+    },
+    {
+      "source": "/7206/",
+      "destination": "/enigma/o-papagaio-fofoqueiro/",
+      "permanent": false
+    },
+    {
+      "source": "/7494",
+      "destination": "/enigma/o-monstro-do-armario/",
+      "permanent": false
+    },
+    {
+      "source": "/7494/",
+      "destination": "/enigma/o-monstro-do-armario/",
+      "permanent": false
+    },
+    {
+      "source": "/1388",
+      "destination": "/enigma/escorregou-de-proposito/",
+      "permanent": false
+    },
+    {
+      "source": "/1388/",
+      "destination": "/enigma/escorregou-de-proposito/",
+      "permanent": false
+    },
+    {
+      "source": "/7747",
+      "destination": "/enigma/o-pedido/",
+      "permanent": false
+    },
+    {
+      "source": "/7747/",
+      "destination": "/enigma/o-pedido/",
+      "permanent": false
+    },
+    {
+      "source": "/7340",
+      "destination": "/enigma/sem-luz-na-floresta/",
+      "permanent": false
+    },
+    {
+      "source": "/7340/",
+      "destination": "/enigma/sem-luz-na-floresta/",
+      "permanent": false
+    },
+    {
+      "source": "/2576",
+      "destination": "/enigma/sem-sombra/",
+      "permanent": false
+    },
+    {
+      "source": "/2576/",
+      "destination": "/enigma/sem-sombra/",
+      "permanent": false
+    },
+    {
+      "source": "/6997",
+      "destination": "/enigma/a-rede-vazia/",
+      "permanent": false
+    },
+    {
+      "source": "/6997/",
+      "destination": "/enigma/a-rede-vazia/",
+      "permanent": false
+    }
+  ],
   "headers": [
-    { "source": "/versos.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] },
-    { "source": "/fonts/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    {
+      "source": "/versos.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
   ]
 }

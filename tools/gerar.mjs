@@ -1,6 +1,6 @@
 // Gera cartas.js, versos.json e todas as páginas estáticas (SEO) a partir de fonte/historias.mjs.
 // Uso: node tools/gerar.mjs
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 import { BARALHOS, HISTORIAS } from '../fonte/historias.mjs';
 import { svgIcone } from '../icones.js';
 
@@ -11,8 +11,20 @@ const deck = id => BARALHOS.find(b => b.id === id);
 const semAcento = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase();
 const corte = (s, n) => s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…';
 
+// ---------- números de 4 dígitos (fixos: nunca mudam depois de atribuídos) ----------
+const NUMS = existsSync('fonte/numeros.json') ? JSON.parse(readFileSync('fonte/numeros.json', 'utf8')) : {};
+const usados = new Set(Object.values(NUMS));
+for (const h of HISTORIAS) {
+  if (NUMS[h.id]) continue;
+  let n = usados.size === 0 ? 3333 : 1000 + Math.floor(Math.random() * 9000);
+  while (usados.has(n)) n = 1000 + Math.floor(Math.random() * 9000);
+  usados.add(n); NUMS[h.id] = n;
+}
+w('fonte/numeros.json', JSON.stringify(NUMS, null, 1) + '\n');
+const num = id => NUMS[id];
+
 // ---------- dados ----------
-const cartas = HISTORIAS.map(({ id, baralho, dif, icone, titulo, frente }) => ({ id, baralho, dif, icone, titulo, frente }));
+const cartas = HISTORIAS.map(({ id, baralho, dif, icone, titulo, frente }) => ({ id, n: num(id), baralho, dif, icone, titulo, frente }));
 w('cartas.js', `// GERADO por tools/gerar.mjs. Não editar à mão (edite fonte/historias.mjs).\nexport const BARALHOS = ${JSON.stringify(BARALHOS)};\nexport const CARTAS = ${JSON.stringify(cartas)};\n`);
 w('versos.json', JSON.stringify(Object.fromEntries(HISTORIAS.map(h => [h.id, { verso: h.verso, dicas: h.dicas }]))));
 
@@ -133,8 +145,9 @@ for (const h of HISTORIAS) {
     desc: corte(`${h.frente} Descubra o que aconteceu fazendo perguntas de sim ou não.`, 158),
     jsonld: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: h.titulo, text: h.frente, url: SITE + base, inLanguage: 'pt-BR', genre: b.publico, author: autor, isPartOf: { '@type': 'CollectionPage', name: `Baralho ${b.nome}`, url: `${SITE}/baralho/${b.id}/` } },
     corpo: `<div style="--d:${b.cor};--df:${b.fundo}"><p class="migalha"><a href="/">Baralhos</a> › <a href="/baralho/${b.id}/">${esc(b.nome)}</a> › ${esc(h.titulo)}</p>
-<article class="carta">${svgIcone(h.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(h.titulo))}</h1><p class="txt">${esc(h.frente)}</p><div class="rod"><span>${esc(b.nome)}</span><span>${['Fácil', 'Médio', 'Difícil'][h.dif - 1]}</span></div></article>
-<p style="margin-top:24px">Quer descobrir a resposta? Chame alguém para ser o mestre: ele lê a explicação e responde às suas perguntas com sim ou não.</p>
+<article class="carta">${svgIcone(h.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(h.titulo))}</h1><p class="txt">${esc(h.frente)}</p><div class="rod"><span>${esc(b.nome)} · Nº ${num(h.id)}</span><span>${['Fácil', 'Médio', 'Difícil'][h.dif - 1]}</span></div></article>
+<p class="mini" style="margin-top:24px">Link curto para compartilhar: <b>enigmas.javaijafoi.dev/${num(h.id)}</b></p>
+<p>Quer descobrir a resposta? Chame alguém para ser o mestre: ele lê a explicação e responde às suas perguntas com sim ou não.</p>
 <div class="acoes"><a class="btn" href="/#/carta/${h.id}">Jogar este enigma</a><a class="btn sec" href="/como-jogar/">Como jogar</a></div></div>`,
   }));
 }
@@ -157,12 +170,19 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 ${BARALHOS.map(b => `- [${b.nome} (${b.publico})](${SITE}/baralho/${b.id}/): ${b.descricao}`).join('\n')}
 
 ## Enigmas (só a situação, sem a explicação)
-${HISTORIAS.map(h => `- [${h.titulo}](${SITE}/enigma/${h.id}/)`).join('\n')}
+${HISTORIAS.map(h => `- [${h.titulo}](${SITE}/enigma/${h.id}/) (nº ${num(h.id)}, link curto ${SITE}/${num(h.id)})`).join('\n')}
 
 ## Links
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
 - [Portfólio do autor](https://javaijafoi.dev): outros projetos.
 `);
+
+// ---------- vercel.json (links curtos /NNNN) ----------
+const redir = [];
+for (const h of HISTORIAS) for (const src of [`/${num(h.id)}`, `/${num(h.id)}/`]) redir.push({ source: src, destination: `/enigma/${h.id}/`, permanent: false });
+w('vercel.json', JSON.stringify({ trailingSlash: true, redirects: redir, headers: [
+  { source: '/versos.json', headers: [{ key: 'Cache-Control', value: 'public, max-age=3600' }] },
+  { source: '/fonts/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] }] }, null, 2) + '\n');
 
 // ---------- favicon ----------
 const g = svgIcone('olho', 1).match(/d="([^"]+)"/)[1];
