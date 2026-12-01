@@ -32,15 +32,17 @@ function telaHome() {
     const n = CARTAS.filter(c => c.baralho === b.id).length;
     const vistos = CARTAS.filter(c => c.baralho === b.id && sala.estado.vistos.includes(c.id)).length;
     return `<a class="deck" style="${estilo(b.id)}" href="#/b/${b.id}">${svgIcone(b.icone || 'olho', 4)}
-      <h3>${esc(semAcento(b.nome))}</h3><p class="pub">${esc(b.publico)}</p><p>${esc(b.descricao)}</p>
+      <h3>${esc(b.nome)}</h3><p class="pub">${esc(b.curto || b.publico)}</p><p>${esc(b.descricao)}</p>
       <span class="num">${n} enigmas${vistos ? ` · ${vistos} jogados` : ''}</span></a>`;
   }).join('');
   $app.innerHTML = `<div class="home"><h1>Pico Enigmas</h1>
-  <p class="lede">Enigmas de pensamento lateral: a frente conta o mistério, o verso explica. Quem conduz só responde sim ou não.</p>
+  <p class="lede">Uma situação estranha. Façam perguntas de sim ou não até descobrir o que aconteceu.</p>
+  <button class="btn jogar" data-acao="misto">▶ Jogar agora</button>
+  <p class="ou">ou escolha um baralho</p>
   <div class="decks">${dec}</div>
-  <button class="btn" data-acao="misto">🎲 Sortear de qualquer baralho</button>
-  <form id="fn" class="extra"><div><label for="nn">Número da carta</label><input id="nn" aria-label="Número da carta" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="3333"></div><button class="btn sec" type="submit">Abrir</button><span id="nm" class="erro" role="status"></span></form>
-  <p class="mini"><a href="#/enviar">Enviar uma história</a><a href="/como-jogar/">Como jogar</a></p></div>`;
+  <p class="mini rodinha"><a href="/como-jogar/">Como jogar</a><a href="#/enviar">Enviar história</a><a href="#" data-acao="numero">Tenho um número</a></p>
+  <form id="fn" class="extra" hidden><div><label for="nn">Número da carta</label><input id="nn" aria-label="Número da carta" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="3333"></div><button class="btn sec" type="submit">Abrir</button><span id="nm" class="erro" role="status"></span></form></div>`;
+  $app.querySelector('[data-acao=numero]').onclick = e => { e.preventDefault(); const f = $app.querySelector('#fn'); f.hidden = !f.hidden; if (!f.hidden) $app.querySelector('#nn').focus(); };
   $app.querySelector('[data-acao=misto]').onclick = () => { sala.despachar({ t: 'baralho', id: 'todos' }); sala.despachar({ t: 'dif', v: 0 }); sala.despachar({ t: 'origem', v: '' }); sala.despachar({ t: 'genero', v: '' }); sortear(); };
   $app.querySelector('#fn').onsubmit = e => { e.preventDefault(); const n = $app.querySelector('#nn').value.trim(); if (porId[n] && /^\d{4}$/.test(n)) location.hash = '#/carta/' + porId[n].id; else $app.querySelector('#nm').textContent = 'Não achei essa carta.'; };
 }
@@ -64,10 +66,12 @@ function telaBaralho(id) {
   <div class="bar" style="display:flex;justify-content:space-between;align-items:center"><a class="btn sec" style="padding:4px 16px;margin:0;box-shadow:none;font-size:16px" href="#/">‹ Baralhos</a></div>
   <h1 style="margin:16px 0 8px">${esc(b.nome)}: ${esc(b.publico)}</h1>
   <button class="btn" data-acao="sortear" style="width:100%" ${rest ? '' : 'disabled'}>🎲 Sortear carta (${rest} restantes)</button>
+  <details class="filtros-det"${sala.estado.dif || sala.estado.origem || sala.estado.genero ? ' open' : ''}><summary>Filtros</summary>
   <div class="filtros" role="group" aria-label="Dificuldade">${[[0, 'Todas'], [1, 'Fácil'], [2, 'Médio'], [3, 'Difícil']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.dif === v}" data-dif="${v}">${t}</button>`).join('')}${jogou ? '<button class="btn sec" data-acao="reiniciar">Embaralhar</button>' : ''}</div>
   <div class="filtros" role="group" aria-label="Origem">${[['', 'Todas as origens'], ['classica', 'Clássicas'], ['original', 'Originais'], ['comunidade', 'Comunidade']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.origem === v}" data-org="${v}">${t}</button>`).join('')}</div>
-  <h2 style="margin-top:16px">Escolher uma carta</h2>
-  ${todas.some(c => c.genero) ? `<div class="filtros" role="group" aria-label="Gênero">${[['', 'Todos os gêneros'], ['ficcao', 'Ficção'], ['fantasia', 'Fantasia'], ['sobrenatural', 'Sobrenatural']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.genero === v}" data-gen="${v}">${t}</button>`).join('')}</div>` : ''}
+${todas.some(c => c.genero) ? `<div class="filtros" role="group" aria-label="Gênero">${[['', 'Todos os gêneros'], ['ficcao', 'Ficção'], ['fantasia', 'Fantasia'], ['sobrenatural', 'Sobrenatural']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.genero === v}" data-gen="${v}">${t}</button>`).join('')}</div>` : ''}
+  </details>
+  <h2 style="margin-top:16px;font-size:16px">Ou escolha uma carta</h2>
   <ul class="lista">${lista.map(c => `<li style="${estilo(c.baralho)}">${svgIcone(c.icone, 3)}<a href="#/carta/${c.id}">${esc(c.titulo)}</a>${selo(c)}${pips(c.dif)}<span class="nota">${esc(nota(resumo[c.id]))}</span>${sala.estado.vistos.includes(c.id) ? '<span class="visto">jogada</span>' : ''}</li>`).join('')}</ul></div>`;
   $app.querySelectorAll('[data-dif]').forEach(el => el.onclick = () => { sala.despachar({ t: 'dif', v: +el.dataset.dif }); telaBaralho(id); });
   $app.querySelectorAll('[data-gen]').forEach(el => el.onclick = () => { sala.despachar({ t: 'genero', v: el.dataset.gen }); telaBaralho(id); });
@@ -91,17 +95,17 @@ function telaCarta(id) {
 const tam = t => t.length <= 110 ? 'm' : t.length > 230 ? 'g' : '';
 function desenhaCarta() {
   const c = cartaAtual, b = deckDe(c.baralho);
-  const topo = `<div class="bar"><a class="btn sec" href="#/b/${c.baralho}">‹ ${esc(b.nome)}</a><span class="mini">Nº ${c.n}</span><button class="btn sec" data-acao="compartilhar" aria-label="Convidar um amigo pelo WhatsApp">📲 Convidar</button></div>`;
+  const topo = `<div class="bar"><a class="btn sec ico" href="#/b/${c.baralho}" aria-label="Voltar ao baralho ${esc(b.nome)}">‹</a><span class="mini">${esc(b.nome)} · Nº ${c.n}</span>${versoAberto ? '<span class="ico-vazio"></span>' : '<button class="btn sec ico" data-acao="tela" aria-label="Mostrar a frente em tela cheia">⛶</button>'}</div>`;
   if (!versoAberto) {
     $app.innerHTML = `<div class="jogo" style="${estilo(c.baralho)}">${topo}
     <article class="carta" aria-label="Frente da carta">${svgIcone(c.icone, 6)}<h1 class="tit" style="font-size:16px">${esc(semAcento(c.titulo))}</h1>
       <p class="txt ${tam(c.frente)}">${esc(c.frente)}</p><div class="rod"><span>${selo(c)}</span>${pips(c.dif)}</div></article>
-    <div class="barra"><button class="btn sec" data-acao="tela">📺<small>Mostrar</small></button><button class="btn" data-acao="verso">🔒<small>Ver verso</small></button><button class="btn sec" data-acao="proxima">🎲<small>Outra</small></button></div></div>`;
+    <div class="barra"><button class="btn sec" data-acao="compartilhar">📲<small>Convidar</small></button><button class="btn" data-acao="verso">🔒<small>Ver verso</small></button><button class="btn sec" data-acao="proxima">🎲<small>Outra</small></button></div></div>`;
     $app.querySelector('[data-acao=tela]').onclick = () => abrirTela(c);
+    $app.querySelector('[data-acao=compartilhar]').onclick = () => compartilhar(c);
     $app.querySelector('[data-acao=verso]').onclick = pedirVerso;
   } else desenhaVerso(topo);
   $app.querySelector('[data-acao=proxima]').onclick = sortear;
-  $app.querySelector('[data-acao=compartilhar]').onclick = () => compartilhar(c);
 }
 
 // dupla confirmação: botão "Ver verso" + caixa "Sim, revelar"
@@ -169,9 +173,24 @@ async function abrirTela(c) {
 
 function compartilhar(c) {
   // convite: só a frente da carta (o link curto leva à página sem o verso)
-  const url = location.origin + '/' + c.n;
+  const url = location.origin + '/' + c.n, b = deckDe(c.baralho);
   const txt = `Consegue descobrir o que aconteceu? "${c.titulo}": ${c.frente}\n\nFaça perguntas de sim ou não. Abra a carta e veja como jogar: ${url}`;
-  window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+  const m = document.createElement('div');
+  m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', 'Convidar para jogar');
+  m.innerHTML = `<div class="caixa convite" style="${estilo(c.baralho)}"><h2>Chame alguém para jogar</h2>
+  <div class="mini-carta">${svgIcone(c.icone, 4)}<b>${esc(c.titulo)}</b><p>${esc(c.frente)}</p></div>
+  <p class="mini">A pessoa recebe só a frente da carta e um guia rápido de como jogar. A resposta fica com você.</p>
+  <button class="btn zap" data-z>Enviar pelo WhatsApp</button>
+  <button class="btn sec" data-c>Copiar link</button>
+  <button class="btn sec fraco" data-f>Agora não</button></div>`;
+  document.body.appendChild(m);
+  const fecha = () => { m.remove(); document.removeEventListener('keydown', esc_); }, esc_ = e => { if (e.key === 'Escape') fecha(); };
+  document.addEventListener('keydown', esc_);
+  m.onclick = e => { if (e.target === m) fecha(); };
+  m.querySelector('[data-f]').onclick = fecha;
+  m.querySelector('[data-z]').onclick = () => { window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener'); fecha(); };
+  m.querySelector('[data-c]').onclick = async e => { try { await navigator.clipboard.writeText(url); e.target.textContent = 'Link copiado ✓'; } catch { prompt('Copie o link:', url); } };
+  m.querySelector('[data-z]').focus();
 }
 
 // ---- comentários ----
@@ -222,6 +241,7 @@ function telaEnviar() {
 function rota() {
   const h = location.hash.replace(/^#\/?/, '').split('/');
   window.scrollTo(0, 0);
+  document.body.dataset.tela = h[0] === 'carta' ? 'jogo' : h[0] === 'b' ? 'baralho' : h[0] || 'home';
   if (h[0] === 'b' && h[1]) telaBaralho(h[1]);
   else if (h[0] === 'carta' && h[1]) telaCarta(h[1]);
   else if (h[0] === 'comentarios' && h[1]) telaComentarios(h[1]);

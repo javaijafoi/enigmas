@@ -1,13 +1,13 @@
 // Fonte única das histórias (todas originais). `node tools/gerar.mjs` separa em
 // cartas.js (frentes, públicas) e versos.json (explicações, carregadas só quando necessário).
 export const BARALHOS = [
-  { id: 'breu', icone: 'caveira', nome: 'Breu', publico: 'Pesado', cor: '#e5484d', fundo: '#7a1f2e',
+  { id: 'breu', curto: 'Pesado', icone: 'caveira', nome: 'Breu', publico: 'Pesado', cor: '#e5484d', fundo: '#7a1f2e',
     descricao: 'Histórias pesadas: mortes estranhas, crimes e tragédias. A turma da sopa de albatroz. Para adolescentes e adultos.' },
-  { id: 'misterio', icone: 'lupa', nome: 'Mistério', publico: 'Adulto leve', cor: '#ffd84a', fundo: '#7a5a00',
+  { id: 'misterio', curto: 'Leve', icone: 'lupa', nome: 'Mistério', publico: 'Adulto leve', cor: '#ffd84a', fundo: '#7a5a00',
     descricao: 'Situações do dia a dia, bobas ou engenhosas, sem tragédia pesada. Clássicos de pensamento lateral e contos de sabedoria.' },
-  { id: 'fantastico', icone: 'chave', nome: 'Fantástico', publico: 'Ficção, fantasia e sobrenatural', cor: '#8ea2ff', fundo: '#2d3a8c',
+  { id: 'fantastico', curto: 'Ficção e magia', icone: 'chave', nome: 'Fantástico', publico: 'Ficção, fantasia e sobrenatural', cor: '#8ea2ff', fundo: '#2d3a8c',
     descricao: 'Naves, robôs, dragões, magia e assombrações. Cada carta traz um selo dizendo se é ficção científica, fantasia ou sobrenatural.' },
-  { id: 'brinca', icone: 'estrela', nome: 'Brinca', publico: 'Infantil', cor: '#ffc233', fundo: '#ff8a3d',
+  { id: 'brinca', curto: 'Infantil', icone: 'estrela', nome: 'Brinca', publico: 'Infantil', cor: '#ffc233', fundo: '#ff8a3d',
     descricao: 'Enigmas leves e engraçados, sem sustos, para jogar com crianças (e adultos que gostam de pensar).' },
 ];
 
