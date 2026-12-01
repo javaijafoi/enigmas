@@ -29,3 +29,7 @@ Tabelas `avaliacoes`, `comentarios` e `historias` com RLS ligada e **sem** polí
 
 ## Rodar local
 Site estático, sem build: `python3 -m http.server` na pasta.
+
+## Critério das histórias
+
+Toda história precisa de (1) estranhamento forte na frente, (2) grande distância semântica entre a frente e a resolução (o palpite óbvio não acerta) e (3) resolução única: sem leituras alternativas igualmente plausíveis. Revisado em 1/12: 30 histórias fracas saíram e 19 novas entraram.
