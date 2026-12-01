@@ -24,7 +24,8 @@ w('fonte/numeros.json', JSON.stringify(NUMS, null, 1) + '\n');
 const num = id => NUMS[id];
 
 // ---------- dados ----------
-const cartas = HISTORIAS.map(({ id, baralho, dif, icone, titulo, frente }) => ({ id, n: num(id), baralho, dif, icone, titulo, frente }));
+const cartas = HISTORIAS.map(({ id, baralho, dif, icone, titulo, frente, origem = 'original', autor }) => ({ id, n: num(id), baralho, dif, icone, titulo, frente, origem, ...(autor ? { autor } : {}) }));
+const ORIGEM_NOME = { classica: 'Clássica da internet', original: 'Original', comunidade: 'Da comunidade' };
 w('cartas.js', `// GERADO por tools/gerar.mjs. Não editar à mão (edite fonte/historias.mjs).\nexport const BARALHOS = ${JSON.stringify(BARALHOS)};\nexport const CARTAS = ${JSON.stringify(cartas)};\n`);
 w('versos.json', JSON.stringify(Object.fromEntries(HISTORIAS.map(h => [h.id, { verso: h.verso, dicas: h.dicas }]))));
 
@@ -145,7 +146,7 @@ for (const h of HISTORIAS) {
     desc: corte(`${h.frente} Descubra o que aconteceu fazendo perguntas de sim ou não.`, 158),
     jsonld: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: h.titulo, text: h.frente, url: SITE + base, inLanguage: 'pt-BR', genre: b.publico, author: autor, isPartOf: { '@type': 'CollectionPage', name: `Baralho ${b.nome}`, url: `${SITE}/baralho/${b.id}/` } },
     corpo: `<div style="--d:${b.cor};--df:${b.fundo}"><p class="migalha"><a href="/">Baralhos</a> › <a href="/baralho/${b.id}/">${esc(b.nome)}</a> › ${esc(h.titulo)}</p>
-<article class="carta">${svgIcone(h.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(h.titulo))}</h1><p class="txt">${esc(h.frente)}</p><div class="rod"><span>${esc(b.nome)} · Nº ${num(h.id)}</span><span>${['Fácil', 'Médio', 'Difícil'][h.dif - 1]}</span></div></article>
+<article class="carta">${svgIcone(h.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(h.titulo))}</h1><p class="txt">${esc(h.frente)}</p><div class="rod"><span>${esc(b.nome)} · Nº ${num(h.id)} · ${ORIGEM_NOME[h.origem || 'original']}</span><span>${['Fácil', 'Médio', 'Difícil'][h.dif - 1]}</span></div></article>
 <p class="mini" style="margin-top:24px">Link curto para compartilhar: <b>enigmas.javaijafoi.dev/${num(h.id)}</b></p>
 <p>Quer descobrir a resposta? Chame alguém para ser o mestre: ele lê a explicação e responde às suas perguntas com sim ou não.</p>
 <div class="acoes"><a class="btn" href="/#/carta/${h.id}">Jogar este enigma</a><a class="btn sec" href="/como-jogar/">Como jogar</a></div></div>`,

@@ -10,6 +10,7 @@ export const ESTADO_INICIAL = () => ({
   v: 1,
   baralho: 'todos',      // id do baralho ou 'todos'
   dif: 0,                // 0 = qualquer dificuldade
+  origem: '',            // '' = todas; 'classica' | 'original' | 'comunidade'
   vistos: [],            // ids já sorteados/escolhidos neste aparelho
   carta: null,           // id da carta na mesa
   jogadores: [{ id: 'eu', nome: 'Você' }],
@@ -20,6 +21,7 @@ export function restantes(estado, cartas) {
   return cartas.filter(c =>
     (estado.baralho === 'todos' || c.baralho === estado.baralho) &&
     (!estado.dif || c.dif === estado.dif) &&
+    (!estado.origem || c.origem === estado.origem) &&
     !estado.vistos.includes(c.id));
 }
 
@@ -29,6 +31,7 @@ export function reduz(estado, acao, ctx) {
   switch (acao.t) {
     case 'baralho': return { ...estado, baralho: acao.id, carta: null };
     case 'dif': return { ...estado, dif: acao.v, carta: null };
+    case 'origem': return { ...estado, origem: acao.v, carta: null };
     case 'sortear': {
       const r = restantes(estado, ctx.cartas);
       if (!r.length) return { ...estado, carta: null };

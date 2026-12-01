@@ -122,6 +122,76 @@
       "permanent": false
     },
     {
+      "source": "/3485",
+      "destination": "/enigma/o-palito-no-deserto/",
+      "permanent": false
+    },
+    {
+      "source": "/3485/",
+      "destination": "/enigma/o-palito-no-deserto/",
+      "permanent": false
+    },
+    {
+      "source": "/1187",
+      "destination": "/enigma/o-mergulhador-na-floresta/",
+      "permanent": false
+    },
+    {
+      "source": "/1187/",
+      "destination": "/enigma/o-mergulhador-na-floresta/",
+      "permanent": false
+    },
+    {
+      "source": "/8514",
+      "destination": "/enigma/sopa-de-albatroz/",
+      "permanent": false
+    },
+    {
+      "source": "/8514/",
+      "destination": "/enigma/sopa-de-albatroz/",
+      "permanent": false
+    },
+    {
+      "source": "/7829",
+      "destination": "/enigma/a-mochila-fechada/",
+      "permanent": false
+    },
+    {
+      "source": "/7829/",
+      "destination": "/enigma/a-mochila-fechada/",
+      "permanent": false
+    },
+    {
+      "source": "/5431",
+      "destination": "/enigma/depois-do-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/5431/",
+      "destination": "/enigma/depois-do-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/3538",
+      "destination": "/enigma/o-suco-gelado/",
+      "permanent": false
+    },
+    {
+      "source": "/3538/",
+      "destination": "/enigma/o-suco-gelado/",
+      "permanent": false
+    },
+    {
+      "source": "/3346",
+      "destination": "/enigma/o-cirurgiao/",
+      "permanent": false
+    },
+    {
+      "source": "/3346/",
+      "destination": "/enigma/o-cirurgiao/",
+      "permanent": false
+    },
+    {
       "source": "/3563",
       "destination": "/enigma/mais-novo-que-a-filha/",
       "permanent": false
@@ -159,16 +229,6 @@
     {
       "source": "/9505/",
       "destination": "/enigma/dez-noites-sem-sol/",
-      "permanent": false
-    },
-    {
-      "source": "/5853",
-      "destination": "/enigma/luz-atrasada/",
-      "permanent": false
-    },
-    {
-      "source": "/5853/",
-      "destination": "/enigma/luz-atrasada/",
       "permanent": false
     },
     {
@@ -312,6 +372,26 @@
       "permanent": false
     },
     {
+      "source": "/3467",
+      "destination": "/enigma/a-corrida-ao-contrario/",
+      "permanent": false
+    },
+    {
+      "source": "/3467/",
+      "destination": "/enigma/a-corrida-ao-contrario/",
+      "permanent": false
+    },
+    {
+      "source": "/1941",
+      "destination": "/enigma/o-papel-engolido/",
+      "permanent": false
+    },
+    {
+      "source": "/1941/",
+      "destination": "/enigma/o-papel-engolido/",
+      "permanent": false
+    },
+    {
       "source": "/6475",
       "destination": "/enigma/o-pintor-e-o-chao/",
       "permanent": false
@@ -382,16 +462,6 @@
       "permanent": false
     },
     {
-      "source": "/1388",
-      "destination": "/enigma/escorregou-de-proposito/",
-      "permanent": false
-    },
-    {
-      "source": "/1388/",
-      "destination": "/enigma/escorregou-de-proposito/",
-      "permanent": false
-    },
-    {
       "source": "/7747",
       "destination": "/enigma/o-pedido/",
       "permanent": false
@@ -429,6 +499,46 @@
     {
       "source": "/6997/",
       "destination": "/enigma/a-rede-vazia/",
+      "permanent": false
+    },
+    {
+      "source": "/6318",
+      "destination": "/enigma/o-botao-do-decimo/",
+      "permanent": false
+    },
+    {
+      "source": "/6318/",
+      "destination": "/enigma/o-botao-do-decimo/",
+      "permanent": false
+    },
+    {
+      "source": "/5063",
+      "destination": "/enigma/o-soluco/",
+      "permanent": false
+    },
+    {
+      "source": "/5063/",
+      "destination": "/enigma/o-soluco/",
+      "permanent": false
+    },
+    {
+      "source": "/8649",
+      "destination": "/enigma/estou-falido/",
+      "permanent": false
+    },
+    {
+      "source": "/8649/",
+      "destination": "/enigma/estou-falido/",
+      "permanent": false
+    },
+    {
+      "source": "/8312",
+      "destination": "/enigma/tres-curvas-a-esquerda/",
+      "permanent": false
+    },
+    {
+      "source": "/8312/",
+      "destination": "/enigma/tres-curvas-a-esquerda/",
       "permanent": false
     }
   ],

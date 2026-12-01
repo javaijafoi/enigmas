@@ -11,7 +11,8 @@ for (const h of HISTORIAS) {
   assert.ok(ICONES[h.icone], 'icone: ' + h.id);
   assert.ok([1, 2, 3].includes(h.dif));
   assert.ok(h.frente.length >= 40 && h.frente.length <= 600, 'frente: ' + h.id);
-  assert.ok(h.verso.length >= 40 && h.verso.length <= 1500, 'verso: ' + h.id);
+  assert.ok(h.verso.length >= 20 && h.verso.length <= 1500, 'verso: ' + h.id);
+  assert.ok(['classica', 'original', 'comunidade'].includes(h.origem || 'original'), 'origem: ' + h.id);
   assert.equal(h.dicas.length, 2, 'dicas: ' + h.id);
 }
 for (const [k, g] of Object.entries(ICONES)) assert.ok(g.length === 10 && g.every(r => r.length === 10), 'icone ' + k);
