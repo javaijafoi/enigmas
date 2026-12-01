@@ -135,3 +135,8 @@ textarea{min-height:128px;resize:vertical}
 .home .extra label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .home .extra{align-items:center}
 @media(max-width:480px){.topo{flex-wrap:nowrap}.logo span{display:none}.nav{flex-wrap:nowrap}.nav a{font-size:16px;padding:4px 12px}main{padding-bottom:48px}.jogo,.home{min-height:calc(100dvh - 120px)}.jogo .bar .btn{padding:4px 12px}.home .lede{font-size:16px}}
+
+.selo{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--d);white-space:nowrap}
+.selo .ic,.carta .selo .ic,.jogo .carta .selo .ic{width:20px!important;height:20px!important;margin:0!important}
+.lista .selo{font-size:12px}.lista .selo .ic{width:20px;height:20px}
+@media(max-width:480px){.lista .selo{font-size:0;gap:0}}

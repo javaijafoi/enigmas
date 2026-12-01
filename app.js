@@ -9,6 +9,8 @@ const porId = Object.fromEntries(CARTAS.flatMap(c => [[c.id, c], [String(c.n), c
 const deckDe = id => BARALHOS.find(b => b.id === id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const semAcento = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase();
+const ORIGENS = { classica: ['globo', 'Clássica da internet', 'Clássica'], original: ['faisca', 'Original, criada para o jogo', 'Original'], comunidade: ['gente', 'Enviada pela comunidade', 'Comunidade'] };
+const selo = c => { const o = ORIGENS[c.origem] || ORIGENS.original; return `<span class="selo" title="${o[1]}">${svgIcone(o[0], 2)}${o[2]}</span>`; };
 const DIFS = { 1: 'Fácil', 2: 'Médio', 3: 'Difícil' };
 const pips = n => `<span class="pips" title="Dificuldade: ${DIFS[n]}" aria-label="Dificuldade: ${DIFS[n]}">${[1, 2, 3].map(i => `<i class="pip${i > n ? ' off' : ''}"></i>`).join('')}</span>`;
 const estilo = id => { const b = deckDe(id); return b ? `--d:${b.cor};--df:${b.fundo}` : ''; };
@@ -37,7 +39,7 @@ function telaHome() {
   <button class="btn" data-acao="misto">🎲 Sortear de qualquer baralho</button>
   <form id="fn" class="extra"><div><label for="nn">Número da carta</label><input id="nn" aria-label="Número da carta" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="3333"></div><button class="btn sec" type="submit">Abrir</button><span id="nm" class="erro" role="status"></span></form>
   <p class="mini"><a href="#/enviar">Enviar uma história</a><a href="/como-jogar/">Como jogar</a></p></div>`;
-  $app.querySelector('[data-acao=misto]').onclick = () => { sala.despachar({ t: 'baralho', id: 'todos' }); sala.despachar({ t: 'dif', v: 0 }); sortear(); };
+  $app.querySelector('[data-acao=misto]').onclick = () => { sala.despachar({ t: 'baralho', id: 'todos' }); sala.despachar({ t: 'dif', v: 0 }); sala.despachar({ t: 'origem', v: '' }); sortear(); };
   $app.querySelector('#fn').onsubmit = e => { e.preventDefault(); const n = $app.querySelector('#nn').value.trim(); if (porId[n] && /^\d{4}$/.test(n)) location.hash = '#/carta/' + porId[n].id; else $app.querySelector('#nm').textContent = 'Não achei essa carta.'; };
 }
 
@@ -53,7 +55,7 @@ function telaBaralho(id) {
   sala.despachar({ t: 'baralho', id });
   titulo('Baralho ' + b.nome);
   const todas = CARTAS.filter(c => id === 'todos' || c.baralho === id);
-  const lista = todas.filter(c => !sala.estado.dif || c.dif === sala.estado.dif);
+  const lista = todas.filter(c => (!sala.estado.dif || c.dif === sala.estado.dif) && (!sala.estado.origem || c.origem === sala.estado.origem));
   const rest = sala.restantes.length;
   const jogou = sala.estado.vistos.some(i => porId[i] && (id === 'todos' || porId[i].baralho === id));
   $app.innerHTML = `<div style="${estilo(id)}">
@@ -61,9 +63,11 @@ function telaBaralho(id) {
   <h1 style="margin:16px 0 8px">${esc(b.nome)}: ${esc(b.publico)}</h1>
   <button class="btn" data-acao="sortear" style="width:100%" ${rest ? '' : 'disabled'}>🎲 Sortear carta (${rest} restantes)</button>
   <div class="filtros" role="group" aria-label="Dificuldade">${[[0, 'Todas'], [1, 'Fácil'], [2, 'Médio'], [3, 'Difícil']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.dif === v}" data-dif="${v}">${t}</button>`).join('')}${jogou ? '<button class="btn sec" data-acao="reiniciar">Embaralhar</button>' : ''}</div>
+  <div class="filtros" role="group" aria-label="Origem">${[['', 'Todas as origens'], ['classica', 'Clássicas'], ['original', 'Originais'], ['comunidade', 'Comunidade']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.origem === v}" data-org="${v}">${t}</button>`).join('')}</div>
   <h2 style="margin-top:16px">Escolher uma carta</h2>
-  <ul class="lista">${lista.map(c => `<li style="${estilo(c.baralho)}">${svgIcone(c.icone, 3)}<a href="#/carta/${c.id}">${esc(c.titulo)}</a>${pips(c.dif)}<span class="nota">${esc(nota(resumo[c.id]))}</span>${sala.estado.vistos.includes(c.id) ? '<span class="visto">jogada</span>' : ''}</li>`).join('')}</ul></div>`;
+  <ul class="lista">${lista.map(c => `<li style="${estilo(c.baralho)}">${svgIcone(c.icone, 3)}<a href="#/carta/${c.id}">${esc(c.titulo)}</a>${selo(c)}${pips(c.dif)}<span class="nota">${esc(nota(resumo[c.id]))}</span>${sala.estado.vistos.includes(c.id) ? '<span class="visto">jogada</span>' : ''}</li>`).join('')}</ul></div>`;
   $app.querySelectorAll('[data-dif]').forEach(el => el.onclick = () => { sala.despachar({ t: 'dif', v: +el.dataset.dif }); telaBaralho(id); });
+  $app.querySelectorAll('[data-org]').forEach(el => el.onclick = () => { sala.despachar({ t: 'origem', v: el.dataset.org }); telaBaralho(id); });
   $app.querySelector('[data-acao=sortear]').onclick = sortear;
   const r = $app.querySelector('[data-acao=reiniciar]'); if (r) r.onclick = () => { sala.despachar({ t: 'reiniciar' }); telaBaralho(id); };
 }
@@ -87,7 +91,7 @@ function desenhaCarta() {
   if (!versoAberto) {
     $app.innerHTML = `<div class="jogo" style="${estilo(c.baralho)}">${topo}
     <article class="carta" aria-label="Frente da carta">${svgIcone(c.icone, 6)}<h1 class="tit" style="font-size:16px">${esc(semAcento(c.titulo))}</h1>
-      <p class="txt ${tam(c.frente)}">${esc(c.frente)}</p><div class="rod"><span>${esc(b.nome)}</span>${pips(c.dif)}</div></article>
+      <p class="txt ${tam(c.frente)}">${esc(c.frente)}</p><div class="rod"><span>${selo(c)}</span>${pips(c.dif)}</div></article>
     <div class="barra"><button class="btn sec" data-acao="tela">📺<small>Mostrar</small></button><button class="btn" data-acao="verso">🔒<small>Ver verso</small></button><button class="btn sec" data-acao="proxima">🎲<small>Outra</small></button></div></div>`;
     $app.querySelector('[data-acao=tela]').onclick = () => abrirTela(c);
     $app.querySelector('[data-acao=verso]').onclick = pedirVerso;

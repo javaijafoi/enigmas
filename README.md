@@ -6,6 +6,7 @@ A frente da carta conta uma situação estranha; o verso guarda a explicação. 
 
 ## Recursos
 - Cada história tem um **número de 4 dígitos fixo** (`fonte/numeros.json`, gerado uma vez e nunca alterado) e um link curto `/NNNN`, por exemplo `/3333`; o jogo tem uma caixa para abrir uma carta pelo número.
+- Cada carta tem um selo de **origem**: clássica da internet (recontada com palavras próprias), original (criada para o jogo) ou da comunidade (enviada por visitantes, campo `origem` e `autor` em `fonte/historias.mjs`); dá para filtrar por origem.
 - Sortear uma carta ou escolher na lista, com filtro de dificuldade; o jogo lembra o que já saiu.
 - **Frente em tela cheia** para mostrar aos amigos (o verso nem existe na tela nesse modo); evita a tela apagar.
 - Explicação e dicas do mestre só aparecem quando pedidas.

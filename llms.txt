@@ -1,6 +1,6 @@
 # Pico Enigmas
 
-> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 43 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 54 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
 
 Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
 
@@ -27,11 +27,17 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [O sino sozinho](https://enigmas.javaijafoi.dev/enigma/o-sino-sozinho/) (nº 3410, link curto https://enigmas.javaijafoi.dev/3410)
 - [Silêncio de relógio](https://enigmas.javaijafoi.dev/enigma/silencio-de-relogio/) (nº 1399, link curto https://enigmas.javaijafoi.dev/1399)
 - [Café para dois](https://enigmas.javaijafoi.dev/enigma/cafe-para-dois/) (nº 6405, link curto https://enigmas.javaijafoi.dev/6405)
+- [O palito no deserto](https://enigmas.javaijafoi.dev/enigma/o-palito-no-deserto/) (nº 3485, link curto https://enigmas.javaijafoi.dev/3485)
+- [O mergulhador na floresta](https://enigmas.javaijafoi.dev/enigma/o-mergulhador-na-floresta/) (nº 1187, link curto https://enigmas.javaijafoi.dev/1187)
+- [Sopa de albatroz](https://enigmas.javaijafoi.dev/enigma/sopa-de-albatroz/) (nº 8514, link curto https://enigmas.javaijafoi.dev/8514)
+- [A mochila fechada](https://enigmas.javaijafoi.dev/enigma/a-mochila-fechada/) (nº 7829, link curto https://enigmas.javaijafoi.dev/7829)
+- [Depois do funeral](https://enigmas.javaijafoi.dev/enigma/depois-do-funeral/) (nº 5431, link curto https://enigmas.javaijafoi.dev/5431)
+- [O suco gelado](https://enigmas.javaijafoi.dev/enigma/o-suco-gelado/) (nº 3538, link curto https://enigmas.javaijafoi.dev/3538)
+- [O cirurgião](https://enigmas.javaijafoi.dev/enigma/o-cirurgiao/) (nº 3346, link curto https://enigmas.javaijafoi.dev/3346)
 - [Mais novo que a filha](https://enigmas.javaijafoi.dev/enigma/mais-novo-que-a-filha/) (nº 3563, link curto https://enigmas.javaijafoi.dev/3563)
 - [A porta que não abriu](https://enigmas.javaijafoi.dev/enigma/a-porta-que-nao-abriu/) (nº 5789, link curto https://enigmas.javaijafoi.dev/5789)
 - [Cópia concluída](https://enigmas.javaijafoi.dev/enigma/copia-concluida/) (nº 7952, link curto https://enigmas.javaijafoi.dev/7952)
 - [Dez noites sem sol](https://enigmas.javaijafoi.dev/enigma/dez-noites-sem-sol/) (nº 9505, link curto https://enigmas.javaijafoi.dev/9505)
-- [Luz atrasada](https://enigmas.javaijafoi.dev/enigma/luz-atrasada/) (nº 5853, link curto https://enigmas.javaijafoi.dev/5853)
 - [Backup antigo](https://enigmas.javaijafoi.dev/enigma/backup-antigo/) (nº 6571, link curto https://enigmas.javaijafoi.dev/6571)
 - [Seis meses caindo](https://enigmas.javaijafoi.dev/enigma/seis-meses-caindo/) (nº 9639, link curto https://enigmas.javaijafoi.dev/9639)
 - [A conta do ar](https://enigmas.javaijafoi.dev/enigma/a-conta-do-ar/) (nº 9497, link curto https://enigmas.javaijafoi.dev/9497)
@@ -46,6 +52,8 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [O reflexo](https://enigmas.javaijafoi.dev/enigma/o-reflexo/) (nº 2114, link curto https://enigmas.javaijafoi.dev/2114)
 - [Pergaminho em branco](https://enigmas.javaijafoi.dev/enigma/pergaminho-em-branco/) (nº 5186, link curto https://enigmas.javaijafoi.dev/5186)
 - [A vila que não existe](https://enigmas.javaijafoi.dev/enigma/a-vila-que-nao-existe/) (nº 3642, link curto https://enigmas.javaijafoi.dev/3642)
+- [A corrida ao contrário](https://enigmas.javaijafoi.dev/enigma/a-corrida-ao-contrario/) (nº 3467, link curto https://enigmas.javaijafoi.dev/3467)
+- [O papel engolido](https://enigmas.javaijafoi.dev/enigma/o-papel-engolido/) (nº 1941, link curto https://enigmas.javaijafoi.dev/1941)
 - [O pintor e o chão](https://enigmas.javaijafoi.dev/enigma/o-pintor-e-o-chao/) (nº 6475, link curto https://enigmas.javaijafoi.dev/6475)
 - [Surpresa!](https://enigmas.javaijafoi.dev/enigma/surpresa/) (nº 3504, link curto https://enigmas.javaijafoi.dev/3504)
 - [Dez anos aos quarenta](https://enigmas.javaijafoi.dev/enigma/dez-anos-aos-quarenta/) (nº 1834, link curto https://enigmas.javaijafoi.dev/1834)
@@ -53,11 +61,14 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [A luz que faltou](https://enigmas.javaijafoi.dev/enigma/a-luz-que-faltou/) (nº 5278, link curto https://enigmas.javaijafoi.dev/5278)
 - [O papagaio fofoqueiro](https://enigmas.javaijafoi.dev/enigma/o-papagaio-fofoqueiro/) (nº 7206, link curto https://enigmas.javaijafoi.dev/7206)
 - [O monstro do armário](https://enigmas.javaijafoi.dev/enigma/o-monstro-do-armario/) (nº 7494, link curto https://enigmas.javaijafoi.dev/7494)
-- [Escorregou de propósito](https://enigmas.javaijafoi.dev/enigma/escorregou-de-proposito/) (nº 1388, link curto https://enigmas.javaijafoi.dev/1388)
 - [O pedido](https://enigmas.javaijafoi.dev/enigma/o-pedido/) (nº 7747, link curto https://enigmas.javaijafoi.dev/7747)
 - [Sem luz na floresta](https://enigmas.javaijafoi.dev/enigma/sem-luz-na-floresta/) (nº 7340, link curto https://enigmas.javaijafoi.dev/7340)
 - [Sem sombra](https://enigmas.javaijafoi.dev/enigma/sem-sombra/) (nº 2576, link curto https://enigmas.javaijafoi.dev/2576)
 - [A rede vazia](https://enigmas.javaijafoi.dev/enigma/a-rede-vazia/) (nº 6997, link curto https://enigmas.javaijafoi.dev/6997)
+- [Dez andares, sete botões](https://enigmas.javaijafoi.dev/enigma/o-botao-do-decimo/) (nº 6318, link curto https://enigmas.javaijafoi.dev/6318)
+- [O soluço](https://enigmas.javaijafoi.dev/enigma/o-soluco/) (nº 5063, link curto https://enigmas.javaijafoi.dev/5063)
+- [Estou falido!](https://enigmas.javaijafoi.dev/enigma/estou-falido/) (nº 8649, link curto https://enigmas.javaijafoi.dev/8649)
+- [Três curvas à esquerda](https://enigmas.javaijafoi.dev/enigma/tres-curvas-a-esquerda/) (nº 8312, link curto https://enigmas.javaijafoi.dev/8312)
 
 ## Links
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
