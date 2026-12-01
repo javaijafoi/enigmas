@@ -630,6 +630,66 @@
       "source": "/7517/",
       "destination": "/enigma/carecas-na-chuva/",
       "permanent": false
+    },
+    {
+      "source": "/8043",
+      "destination": "/enigma/o-soldado-e-a-criatura/",
+      "permanent": false
+    },
+    {
+      "source": "/8043/",
+      "destination": "/enigma/o-soldado-e-a-criatura/",
+      "permanent": false
+    },
+    {
+      "source": "/4345",
+      "destination": "/enigma/a-casa-sem-ninguem/",
+      "permanent": false
+    },
+    {
+      "source": "/4345/",
+      "destination": "/enigma/a-casa-sem-ninguem/",
+      "permanent": false
+    },
+    {
+      "source": "/5708",
+      "destination": "/enigma/os-nove-bilhoes-de-nomes/",
+      "permanent": false
+    },
+    {
+      "source": "/5708/",
+      "destination": "/enigma/os-nove-bilhoes-de-nomes/",
+      "permanent": false
+    },
+    {
+      "source": "/8216",
+      "destination": "/enigma/quando-vem-a-noite/",
+      "permanent": false
+    },
+    {
+      "source": "/8216/",
+      "destination": "/enigma/quando-vem-a-noite/",
+      "permanent": false
+    },
+    {
+      "source": "/8610",
+      "destination": "/enigma/o-berco-dos-leoes/",
+      "permanent": false
+    },
+    {
+      "source": "/8610/",
+      "destination": "/enigma/o-berco-dos-leoes/",
+      "permanent": false
+    },
+    {
+      "source": "/7616",
+      "destination": "/enigma/o-sinal-na-lua/",
+      "permanent": false
+    },
+    {
+      "source": "/7616/",
+      "destination": "/enigma/o-sinal-na-lua/",
+      "permanent": false
     }
   ],
   "headers": [

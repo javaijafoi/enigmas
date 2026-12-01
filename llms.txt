@@ -1,6 +1,6 @@
 # Pico Enigmas
 
-> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 63 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 69 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
 
 Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
 
@@ -78,6 +78,12 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [A cor do urso](https://enigmas.javaijafoi.dev/enigma/o-urso-do-polo/) (nº 6582, link curto https://enigmas.javaijafoi.dev/6582)
 - [Dois filhos, mas não gêmeos](https://enigmas.javaijafoi.dev/enigma/dois-filhos-no-mesmo-dia/) (nº 7038, link curto https://enigmas.javaijafoi.dev/7038)
 - [Carecas na chuva](https://enigmas.javaijafoi.dev/enigma/carecas-na-chuva/) (nº 7517, link curto https://enigmas.javaijafoi.dev/7517)
+- [O soldado e a criatura](https://enigmas.javaijafoi.dev/enigma/o-soldado-e-a-criatura/) (nº 8043, link curto https://enigmas.javaijafoi.dev/8043)
+- [A casa sem ninguém](https://enigmas.javaijafoi.dev/enigma/a-casa-sem-ninguem/) (nº 4345, link curto https://enigmas.javaijafoi.dev/4345)
+- [Os nove bilhões de nomes](https://enigmas.javaijafoi.dev/enigma/os-nove-bilhoes-de-nomes/) (nº 5708, link curto https://enigmas.javaijafoi.dev/5708)
+- [Quando vem a noite](https://enigmas.javaijafoi.dev/enigma/quando-vem-a-noite/) (nº 8216, link curto https://enigmas.javaijafoi.dev/8216)
+- [O berço dos leões](https://enigmas.javaijafoi.dev/enigma/o-berco-dos-leoes/) (nº 8610, link curto https://enigmas.javaijafoi.dev/8610)
+- [O sinal na Lua](https://enigmas.javaijafoi.dev/enigma/o-sinal-na-lua/) (nº 7616, link curto https://enigmas.javaijafoi.dev/7616)
 
 ## Links
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
