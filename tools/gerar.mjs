@@ -57,7 +57,7 @@ function pagina({ caminho, titulo, desc, h1corpo, corpo, jsonld, app = false, og
 </head>
 <body>
 <header class="topo"><a class="logo" href="/">${svgIcone('olho', 3, 'currentColor')}<span>ENIGMAS</span></a>
-<nav class="nav" aria-label="Principal"><a href="/">Baralhos</a><a href="/como-jogar/">Como jogar</a><a href="/#/enviar">Enviar história</a></nav></header>
+<nav class="nav" aria-label="Principal"><a href="/">Baralhos</a><a href="/como-jogar/">Como jogar</a><a href="/#/enviar">Enviar</a></nav></header>
 <main>${app ? `<div id="app">${corpo}</div>` : corpo}</main>
 <footer class="rodape"><p>Pico Enigmas: histórias, nomes e arte originais, feitos por <a href="https://javaijafoi.dev">Peter</a>. Código em <a href="https://github.com/javaijafoi/enigmas">GitHub</a>. Sem cadastro.</p></footer>
 ${app ? '<script type="module" src="/app.js"></script>\n' : ''}<script src="/feedback.js" data-app="enigmas" data-pos="left" defer></script>
