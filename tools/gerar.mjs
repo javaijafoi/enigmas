@@ -24,7 +24,7 @@ w('fonte/numeros.json', JSON.stringify(NUMS, null, 1) + '\n');
 const num = id => NUMS[id];
 
 // ---------- dados ----------
-const cartas = HISTORIAS.map(({ id, baralho, dif, icone, titulo, frente, origem = 'original', autor }) => ({ id, n: num(id), baralho, dif, icone, titulo, frente, origem, ...(autor ? { autor } : {}) }));
+const cartas = HISTORIAS.map(({ id, baralho, genero, dif, icone, titulo, frente, origem = 'original', autor }) => ({ id, n: num(id), baralho, ...(genero ? { genero } : {}), dif, icone, titulo, frente, origem, ...(autor ? { autor } : {}) }));
 const ORIGEM_NOME = { classica: 'Clássica da internet', original: 'Original', comunidade: 'Da comunidade' };
 w('cartas.js', `// GERADO por tools/gerar.mjs. Não editar à mão (edite fonte/historias.mjs).\nexport const BARALHOS = ${JSON.stringify(BARALHOS)};\nexport const CARTAS = ${JSON.stringify(cartas)};\n`);
 w('versos.json', JSON.stringify(Object.fromEntries(HISTORIAS.map(h => [h.id, { verso: h.verso, dicas: h.dicas }]))));
@@ -81,12 +81,12 @@ const faq = [
 ];
 w('index.html', pagina({
   caminho: '/', titulo: 'Pico Enigmas: jogo de enigmas de pensamento lateral para jogar com amigos',
-  desc: 'Cartas de enigmas com a situação na frente e a explicação no verso. Quatro baralhos (sombrio, ficção científica, fantasia e infantil). Grátis, sem cadastro.',
+  desc: 'Cartas de enigmas com a situação na frente e a explicação no verso. Quatro baralhos (pesado, mistério leve, fantástico e infantil). Grátis, sem cadastro.',
   app: true,
   jsonld: { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebApplication', '@id': SITE + '/#app', name: 'Pico Enigmas', url: SITE + '/', applicationCategory: 'GameApplication', operatingSystem: 'Qualquer navegador moderno', inLanguage: 'pt-BR', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' }, author: autor, codeRepository: 'https://github.com/javaijafoi/enigmas', image: SITE + '/og.png',
       description: `Jogo de cartas de enigmas de pensamento lateral, com ${HISTORIAS.length} histórias originais em quatro baralhos. A frente conta a situação, o verso guarda a explicação.`,
-      featureList: ['Quatro baralhos: Breu (sombrio), Órbita (ficção científica), Lenda (fantasia e fantástico) e Brinca (infantil)', 'Sorteio de cartas ou escolha da carta', 'Frente da carta em tela cheia para mostrar aos amigos, com o verso guardado', 'Notas e comentários em cada história', 'Formulário para enviar histórias novas', 'Sem cadastro, no navegador'] },
+      featureList: ['Quatro baralhos: Breu (pesado), Mistério (adulto leve), Fantástico (ficção, fantasia e sobrenatural) e Brinca (infantil)', 'Sorteio de cartas ou escolha da carta', 'Frente da carta em tela cheia para mostrar aos amigos, com o verso guardado', 'Notas e comentários em cada história', 'Formulário para enviar histórias novas', 'Sem cadastro, no navegador'] },
     { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: 'Pico Enigmas', inLanguage: 'pt-BR' },
     { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ] },
@@ -180,6 +180,7 @@ ${HISTORIAS.map(h => `- [${h.titulo}](${SITE}/enigma/${h.id}/) (nº ${num(h.id)}
 
 // ---------- vercel.json (links curtos /NNNN) ----------
 const redir = [];
+for (const [de, para] of [['orbita', 'fantastico'], ['lenda', 'fantastico']]) redir.push({ source: `/baralho/${de}/`, destination: `/baralho/${para}/`, permanent: true });
 for (const h of HISTORIAS) for (const src of [`/${num(h.id)}`, `/${num(h.id)}/`]) redir.push({ source: src, destination: `/enigma/${h.id}/`, permanent: false });
 w('vercel.json', JSON.stringify({ trailingSlash: true, redirects: redir, headers: [
   { source: '/versos.json', headers: [{ key: 'Cache-Control', value: 'public, max-age=3600' }] },

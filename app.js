@@ -10,7 +10,9 @@ const deckDe = id => BARALHOS.find(b => b.id === id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const semAcento = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toUpperCase();
 const ORIGENS = { classica: ['globo', 'Clássica da internet', 'Clássica'], original: ['faisca', 'Original, criada para o jogo', 'Original'], comunidade: ['gente', 'Enviada pela comunidade', 'Comunidade'] };
-const selo = c => { const o = ORIGENS[c.origem] || ORIGENS.original; return `<span class="selo" title="${o[1]}">${svgIcone(o[0], 2)}${o[2]}</span>`; };
+const GENEROS = { ficcao: ['lua', 'Ficção científica', 'Ficção'], fantasia: ['chave', 'Fantasia e magia', 'Fantasia'], sobrenatural: ['olho', 'Sobrenatural e gótico', 'Sobrenatural'] };
+const seloGen = c => { const g = GENEROS[c.genero]; return g ? `<span class="selo" title="${g[1]}">${svgIcone(g[0], 2)}${g[2]}</span>` : ''; };
+const selo = c => { const o = ORIGENS[c.origem] || ORIGENS.original; return `${seloGen(c)}<span class="selo" title="${o[1]}">${svgIcone(o[0], 2)}${o[2]}</span>`; };
 const DIFS = { 1: 'Fácil', 2: 'Médio', 3: 'Difícil' };
 const pips = n => `<span class="pips" title="Dificuldade: ${DIFS[n]}" aria-label="Dificuldade: ${DIFS[n]}">${[1, 2, 3].map(i => `<i class="pip${i > n ? ' off' : ''}"></i>`).join('')}</span>`;
 const estilo = id => { const b = deckDe(id); return b ? `--d:${b.cor};--df:${b.fundo}` : ''; };
@@ -39,7 +41,7 @@ function telaHome() {
   <button class="btn" data-acao="misto">🎲 Sortear de qualquer baralho</button>
   <form id="fn" class="extra"><div><label for="nn">Número da carta</label><input id="nn" aria-label="Número da carta" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="3333"></div><button class="btn sec" type="submit">Abrir</button><span id="nm" class="erro" role="status"></span></form>
   <p class="mini"><a href="#/enviar">Enviar uma história</a><a href="/como-jogar/">Como jogar</a></p></div>`;
-  $app.querySelector('[data-acao=misto]').onclick = () => { sala.despachar({ t: 'baralho', id: 'todos' }); sala.despachar({ t: 'dif', v: 0 }); sala.despachar({ t: 'origem', v: '' }); sortear(); };
+  $app.querySelector('[data-acao=misto]').onclick = () => { sala.despachar({ t: 'baralho', id: 'todos' }); sala.despachar({ t: 'dif', v: 0 }); sala.despachar({ t: 'origem', v: '' }); sala.despachar({ t: 'genero', v: '' }); sortear(); };
   $app.querySelector('#fn').onsubmit = e => { e.preventDefault(); const n = $app.querySelector('#nn').value.trim(); if (porId[n] && /^\d{4}$/.test(n)) location.hash = '#/carta/' + porId[n].id; else $app.querySelector('#nm').textContent = 'Não achei essa carta.'; };
 }
 
@@ -55,7 +57,7 @@ function telaBaralho(id) {
   sala.despachar({ t: 'baralho', id });
   titulo('Baralho ' + b.nome);
   const todas = CARTAS.filter(c => id === 'todos' || c.baralho === id);
-  const lista = todas.filter(c => (!sala.estado.dif || c.dif === sala.estado.dif) && (!sala.estado.origem || c.origem === sala.estado.origem));
+  const lista = todas.filter(c => (!sala.estado.dif || c.dif === sala.estado.dif) && (!sala.estado.origem || c.origem === sala.estado.origem) && (!sala.estado.genero || c.genero === sala.estado.genero));
   const rest = sala.restantes.length;
   const jogou = sala.estado.vistos.some(i => porId[i] && (id === 'todos' || porId[i].baralho === id));
   $app.innerHTML = `<div style="${estilo(id)}">
@@ -65,8 +67,10 @@ function telaBaralho(id) {
   <div class="filtros" role="group" aria-label="Dificuldade">${[[0, 'Todas'], [1, 'Fácil'], [2, 'Médio'], [3, 'Difícil']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.dif === v}" data-dif="${v}">${t}</button>`).join('')}${jogou ? '<button class="btn sec" data-acao="reiniciar">Embaralhar</button>' : ''}</div>
   <div class="filtros" role="group" aria-label="Origem">${[['', 'Todas as origens'], ['classica', 'Clássicas'], ['original', 'Originais'], ['comunidade', 'Comunidade']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.origem === v}" data-org="${v}">${t}</button>`).join('')}</div>
   <h2 style="margin-top:16px">Escolher uma carta</h2>
+  ${todas.some(c => c.genero) ? `<div class="filtros" role="group" aria-label="Gênero">${[['', 'Todos os gêneros'], ['ficcao', 'Ficção'], ['fantasia', 'Fantasia'], ['sobrenatural', 'Sobrenatural']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.genero === v}" data-gen="${v}">${t}</button>`).join('')}</div>` : ''}
   <ul class="lista">${lista.map(c => `<li style="${estilo(c.baralho)}">${svgIcone(c.icone, 3)}<a href="#/carta/${c.id}">${esc(c.titulo)}</a>${selo(c)}${pips(c.dif)}<span class="nota">${esc(nota(resumo[c.id]))}</span>${sala.estado.vistos.includes(c.id) ? '<span class="visto">jogada</span>' : ''}</li>`).join('')}</ul></div>`;
   $app.querySelectorAll('[data-dif]').forEach(el => el.onclick = () => { sala.despachar({ t: 'dif', v: +el.dataset.dif }); telaBaralho(id); });
+  $app.querySelectorAll('[data-gen]').forEach(el => el.onclick = () => { sala.despachar({ t: 'genero', v: el.dataset.gen }); telaBaralho(id); });
   $app.querySelectorAll('[data-org]').forEach(el => el.onclick = () => { sala.despachar({ t: 'origem', v: el.dataset.org }); telaBaralho(id); });
   $app.querySelector('[data-acao=sortear]').onclick = sortear;
   const r = $app.querySelector('[data-acao=reiniciar]'); if (r) r.onclick = () => { sala.despachar({ t: 'reiniciar' }); telaBaralho(id); };

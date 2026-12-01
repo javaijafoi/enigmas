@@ -2,6 +2,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/baralho/orbita/",
+      "destination": "/baralho/fantastico/",
+      "permanent": true
+    },
+    {
+      "source": "/baralho/lenda/",
+      "destination": "/baralho/fantastico/",
+      "permanent": true
+    },
+    {
       "source": "/3333",
       "destination": "/enigma/afogado-na-areia/",
       "permanent": false

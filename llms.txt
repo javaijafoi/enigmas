@@ -9,9 +9,9 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [Como jogar](https://enigmas.javaijafoi.dev/como-jogar/): regras em quatro passos.
 
 ## Baralhos
-- [Breu (Sombrio)](https://enigmas.javaijafoi.dev/baralho/breu/): Mistérios sombrios do dia a dia: mortes estranhas, crimes e coincidências de arrepiar. Para adolescentes e adultos.
-- [Órbita (Ficção científica)](https://enigmas.javaijafoi.dev/baralho/orbita/): Naves, robôs, tempo esticado e tecnologia que dá errado do jeito mais estranho. Enigmas de ficção científica.
-- [Lenda (Fantasia e fantástico)](https://enigmas.javaijafoi.dev/baralho/lenda/): Dragões, reis, magos, contos de assombração e o mágico do cotidiano. Fantasia e fantástico, do medieval à América Latina, com um fio de lógica por trás.
+- [Breu (Pesado)](https://enigmas.javaijafoi.dev/baralho/breu/): Histórias pesadas: mortes estranhas, crimes e tragédias. A turma da sopa de albatroz. Para adolescentes e adultos.
+- [Mistério (Adulto leve)](https://enigmas.javaijafoi.dev/baralho/misterio/): Situações do dia a dia, bobas ou engenhosas, sem tragédia pesada. Clássicos de pensamento lateral e contos de sabedoria.
+- [Fantástico (Ficção, fantasia e sobrenatural)](https://enigmas.javaijafoi.dev/baralho/fantastico/): Naves, robôs, dragões, magia e assombrações. Cada carta traz um selo dizendo se é ficção científica, fantasia ou sobrenatural.
 - [Brinca (Infantil)](https://enigmas.javaijafoi.dev/baralho/brinca/): Enigmas leves e engraçados, sem sustos, para jogar com crianças (e adultos que gostam de pensar).
 
 ## Enigmas (só a situação, sem a explicação)
