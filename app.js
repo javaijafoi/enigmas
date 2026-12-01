@@ -216,6 +216,7 @@ function telaEnviar() {
   titulo('Envie sua história');
   $app.innerHTML = `<p class="migalha"><a href="#/">Baralhos</a> › Enviar história</p><h1>Envie sua história</h1>
   <p class="lede">Criou um enigma de pensamento lateral? Mande para a gente. As melhores entram nos baralhos, com o seu nome como autor se você quiser.</p>
+  <div class="aviso"><b>O que faz uma boa história:</b><ul><li><b>Estranhamento forte.</b> A frente conta algo que parece impossível ou sem sentido (um homem morto no deserto com um palito na mão; alguém toma uma sopa e se joga no mar).</li><li><b>Distância grande entre a frente e a resposta.</b> Se o primeiro palpite óbvio já acerta, a história é fraca.</li><li><b>Uma única resolução.</b> Quem fizer perguntas de sim ou não deve chegar a uma só explicação. Se der para imaginar várias respostas igualmente boas, reescreva.</li></ul></div>
   <div class="aviso">A história tem de ser <b>original</b> (sua, não copiada de outro jogo, livro ou site). A frente conta a situação estranha; o verso explica o que aconteceu. Ao enviar, você autoriza o uso no Pico Enigmas.</div>
   <form id="fe">
   <label for="eb">Para qual baralho?</label><select id="eb">${BARALHOS.map(b => `<option value="${b.id}">${esc(b.nome)}: ${esc(b.publico)}</option>`).join('')}</select>

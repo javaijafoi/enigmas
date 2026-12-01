@@ -12,6 +12,306 @@
       "permanent": true
     },
     {
+      "source": "/2595",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2595/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3587",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3587/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3586",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3586/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7098",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7098/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/8602",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/8602/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3410",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3410/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/1399",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/1399/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6405",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6405/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/5789",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/5789/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/5853",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/5853/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/9497",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/9497/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2064",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2064/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/1661",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/1661/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3460",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3460/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6915",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6915/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3902",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/3902/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/9784",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/9784/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/4020",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/4020/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2114",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2114/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7206",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7206/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7494",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7494/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/1388",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/1388/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7747",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/7747/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6997",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6997/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/8610",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/8610/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2259",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2259/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/5423",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/5423/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6630",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/6630/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/9050",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/9050/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2590",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/2590/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/3333",
       "destination": "/enigma/afogado-na-areia/",
       "permanent": false
@@ -19,46 +319,6 @@
     {
       "source": "/3333/",
       "destination": "/enigma/afogado-na-areia/",
-      "permanent": false
-    },
-    {
-      "source": "/2595",
-      "destination": "/enigma/cinco-batidas/",
-      "permanent": false
-    },
-    {
-      "source": "/2595/",
-      "destination": "/enigma/cinco-batidas/",
-      "permanent": false
-    },
-    {
-      "source": "/3587",
-      "destination": "/enigma/flores-sem-nome/",
-      "permanent": false
-    },
-    {
-      "source": "/3587/",
-      "destination": "/enigma/flores-sem-nome/",
-      "permanent": false
-    },
-    {
-      "source": "/3586",
-      "destination": "/enigma/o-alibi-da-chuva/",
-      "permanent": false
-    },
-    {
-      "source": "/3586/",
-      "destination": "/enigma/o-alibi-da-chuva/",
-      "permanent": false
-    },
-    {
-      "source": "/7098",
-      "destination": "/enigma/conta-zerada/",
-      "permanent": false
-    },
-    {
-      "source": "/7098/",
-      "destination": "/enigma/conta-zerada/",
       "permanent": false
     },
     {
@@ -82,16 +342,6 @@
       "permanent": false
     },
     {
-      "source": "/8602",
-      "destination": "/enigma/atras-da-orelha/",
-      "permanent": false
-    },
-    {
-      "source": "/8602/",
-      "destination": "/enigma/atras-da-orelha/",
-      "permanent": false
-    },
-    {
       "source": "/2007",
       "destination": "/enigma/tem-algum-medico/",
       "permanent": false
@@ -99,36 +349,6 @@
     {
       "source": "/2007/",
       "destination": "/enigma/tem-algum-medico/",
-      "permanent": false
-    },
-    {
-      "source": "/3410",
-      "destination": "/enigma/o-sino-sozinho/",
-      "permanent": false
-    },
-    {
-      "source": "/3410/",
-      "destination": "/enigma/o-sino-sozinho/",
-      "permanent": false
-    },
-    {
-      "source": "/1399",
-      "destination": "/enigma/silencio-de-relogio/",
-      "permanent": false
-    },
-    {
-      "source": "/1399/",
-      "destination": "/enigma/silencio-de-relogio/",
-      "permanent": false
-    },
-    {
-      "source": "/6405",
-      "destination": "/enigma/cafe-para-dois/",
-      "permanent": false
-    },
-    {
-      "source": "/6405/",
-      "destination": "/enigma/cafe-para-dois/",
       "permanent": false
     },
     {
@@ -222,16 +442,6 @@
       "permanent": false
     },
     {
-      "source": "/5789",
-      "destination": "/enigma/a-porta-que-nao-abriu/",
-      "permanent": false
-    },
-    {
-      "source": "/5789/",
-      "destination": "/enigma/a-porta-que-nao-abriu/",
-      "permanent": false
-    },
-    {
       "source": "/7952",
       "destination": "/enigma/copia-concluida/",
       "permanent": false
@@ -272,46 +482,6 @@
       "permanent": false
     },
     {
-      "source": "/9497",
-      "destination": "/enigma/a-conta-do-ar/",
-      "permanent": false
-    },
-    {
-      "source": "/9497/",
-      "destination": "/enigma/a-conta-do-ar/",
-      "permanent": false
-    },
-    {
-      "source": "/2064",
-      "destination": "/enigma/hora-do-jantar/",
-      "permanent": false
-    },
-    {
-      "source": "/2064/",
-      "destination": "/enigma/hora-do-jantar/",
-      "permanent": false
-    },
-    {
-      "source": "/1661",
-      "destination": "/enigma/zero/",
-      "permanent": false
-    },
-    {
-      "source": "/1661/",
-      "destination": "/enigma/zero/",
-      "permanent": false
-    },
-    {
-      "source": "/3460",
-      "destination": "/enigma/o-cavaleiro-a-pe/",
-      "permanent": false
-    },
-    {
-      "source": "/3460/",
-      "destination": "/enigma/o-cavaleiro-a-pe/",
-      "permanent": false
-    },
-    {
       "source": "/6561",
       "destination": "/enigma/a-moeda-devolvida/",
       "permanent": false
@@ -319,56 +489,6 @@
     {
       "source": "/6561/",
       "destination": "/enigma/a-moeda-devolvida/",
-      "permanent": false
-    },
-    {
-      "source": "/6915",
-      "destination": "/enigma/a-coroa-que-ouvia/",
-      "permanent": false
-    },
-    {
-      "source": "/6915/",
-      "destination": "/enigma/a-coroa-que-ouvia/",
-      "permanent": false
-    },
-    {
-      "source": "/3902",
-      "destination": "/enigma/fogo-agradecido/",
-      "permanent": false
-    },
-    {
-      "source": "/3902/",
-      "destination": "/enigma/fogo-agradecido/",
-      "permanent": false
-    },
-    {
-      "source": "/9784",
-      "destination": "/enigma/o-ovo-do-templo/",
-      "permanent": false
-    },
-    {
-      "source": "/9784/",
-      "destination": "/enigma/o-ovo-do-templo/",
-      "permanent": false
-    },
-    {
-      "source": "/4020",
-      "destination": "/enigma/o-tiro-errado/",
-      "permanent": false
-    },
-    {
-      "source": "/4020/",
-      "destination": "/enigma/o-tiro-errado/",
-      "permanent": false
-    },
-    {
-      "source": "/2114",
-      "destination": "/enigma/o-reflexo/",
-      "permanent": false
-    },
-    {
-      "source": "/2114/",
-      "destination": "/enigma/o-reflexo/",
       "permanent": false
     },
     {
@@ -492,36 +612,6 @@
       "permanent": false
     },
     {
-      "source": "/7206",
-      "destination": "/enigma/o-papagaio-fofoqueiro/",
-      "permanent": false
-    },
-    {
-      "source": "/7206/",
-      "destination": "/enigma/o-papagaio-fofoqueiro/",
-      "permanent": false
-    },
-    {
-      "source": "/7494",
-      "destination": "/enigma/o-monstro-do-armario/",
-      "permanent": false
-    },
-    {
-      "source": "/7494/",
-      "destination": "/enigma/o-monstro-do-armario/",
-      "permanent": false
-    },
-    {
-      "source": "/7747",
-      "destination": "/enigma/o-pedido/",
-      "permanent": false
-    },
-    {
-      "source": "/7747/",
-      "destination": "/enigma/o-pedido/",
-      "permanent": false
-    },
-    {
       "source": "/7340",
       "destination": "/enigma/sem-luz-na-floresta/",
       "permanent": false
@@ -539,16 +629,6 @@
     {
       "source": "/2576/",
       "destination": "/enigma/sem-sombra/",
-      "permanent": false
-    },
-    {
-      "source": "/6997",
-      "destination": "/enigma/a-rede-vazia/",
-      "permanent": false
-    },
-    {
-      "source": "/6997/",
-      "destination": "/enigma/a-rede-vazia/",
       "permanent": false
     },
     {
@@ -682,16 +762,6 @@
       "permanent": false
     },
     {
-      "source": "/8610",
-      "destination": "/enigma/o-berco-dos-leoes/",
-      "permanent": false
-    },
-    {
-      "source": "/8610/",
-      "destination": "/enigma/o-berco-dos-leoes/",
-      "permanent": false
-    },
-    {
       "source": "/7616",
       "destination": "/enigma/o-sinal-na-lua/",
       "permanent": false
@@ -732,16 +802,6 @@
       "permanent": false
     },
     {
-      "source": "/2259",
-      "destination": "/enigma/a-casa-tomada/",
-      "permanent": false
-    },
-    {
-      "source": "/2259/",
-      "destination": "/enigma/a-casa-tomada/",
-      "permanent": false
-    },
-    {
       "source": "/3865",
       "destination": "/enigma/a-batida-na-porta/",
       "permanent": false
@@ -762,16 +822,6 @@
       "permanent": false
     },
     {
-      "source": "/5423",
-      "destination": "/enigma/uma-hora-de-sol/",
-      "permanent": false
-    },
-    {
-      "source": "/5423/",
-      "destination": "/enigma/uma-hora-de-sol/",
-      "permanent": false
-    },
-    {
       "source": "/9582",
       "destination": "/enigma/o-pedestre/",
       "permanent": false
@@ -782,36 +832,6 @@
       "permanent": false
     },
     {
-      "source": "/6630",
-      "destination": "/enigma/o-livro-de-papel/",
-      "permanent": false
-    },
-    {
-      "source": "/6630/",
-      "destination": "/enigma/o-livro-de-papel/",
-      "permanent": false
-    },
-    {
-      "source": "/9050",
-      "destination": "/enigma/o-robo-e-a-menina/",
-      "permanent": false
-    },
-    {
-      "source": "/9050/",
-      "destination": "/enigma/o-robo-e-a-menina/",
-      "permanent": false
-    },
-    {
-      "source": "/2590",
-      "destination": "/enigma/a-estrela-de-belem/",
-      "permanent": false
-    },
-    {
-      "source": "/2590/",
-      "destination": "/enigma/a-estrela-de-belem/",
-      "permanent": false
-    },
-    {
       "source": "/2278",
       "destination": "/enigma/filho-de-si-mesmo/",
       "permanent": false
@@ -819,6 +839,196 @@
     {
       "source": "/2278/",
       "destination": "/enigma/filho-de-si-mesmo/",
+      "permanent": false
+    },
+    {
+      "source": "/7914",
+      "destination": "/enigma/a-poca-no-chao/",
+      "permanent": false
+    },
+    {
+      "source": "/7914/",
+      "destination": "/enigma/a-poca-no-chao/",
+      "permanent": false
+    },
+    {
+      "source": "/7215",
+      "destination": "/enigma/o-leite-novo/",
+      "permanent": false
+    },
+    {
+      "source": "/7215/",
+      "destination": "/enigma/o-leite-novo/",
+      "permanent": false
+    },
+    {
+      "source": "/6668",
+      "destination": "/enigma/o-aviao-na-fronteira/",
+      "permanent": false
+    },
+    {
+      "source": "/6668/",
+      "destination": "/enigma/o-aviao-na-fronteira/",
+      "permanent": false
+    },
+    {
+      "source": "/4999",
+      "destination": "/enigma/os-tres-interruptores/",
+      "permanent": false
+    },
+    {
+      "source": "/4999/",
+      "destination": "/enigma/os-tres-interruptores/",
+      "permanent": false
+    },
+    {
+      "source": "/2626",
+      "destination": "/enigma/a-caixa-trocada/",
+      "permanent": false
+    },
+    {
+      "source": "/2626/",
+      "destination": "/enigma/a-caixa-trocada/",
+      "permanent": false
+    },
+    {
+      "source": "/5599",
+      "destination": "/enigma/o-cego-da-lanterna/",
+      "permanent": false
+    },
+    {
+      "source": "/5599/",
+      "destination": "/enigma/o-cego-da-lanterna/",
+      "permanent": false
+    },
+    {
+      "source": "/1447",
+      "destination": "/enigma/a-chave-no-poste/",
+      "permanent": false
+    },
+    {
+      "source": "/1447/",
+      "destination": "/enigma/a-chave-no-poste/",
+      "permanent": false
+    },
+    {
+      "source": "/8512",
+      "destination": "/enigma/a-sentenca-de-salomao/",
+      "permanent": false
+    },
+    {
+      "source": "/8512/",
+      "destination": "/enigma/a-sentenca-de-salomao/",
+      "permanent": false
+    },
+    {
+      "source": "/6196",
+      "destination": "/enigma/a-escada-do-navio/",
+      "permanent": false
+    },
+    {
+      "source": "/6196/",
+      "destination": "/enigma/a-escada-do-navio/",
+      "permanent": false
+    },
+    {
+      "source": "/3122",
+      "destination": "/enigma/o-cao-que-nao-latiu/",
+      "permanent": false
+    },
+    {
+      "source": "/3122/",
+      "destination": "/enigma/o-cao-que-nao-latiu/",
+      "permanent": false
+    },
+    {
+      "source": "/2917",
+      "destination": "/enigma/o-homem-invisivel/",
+      "permanent": false
+    },
+    {
+      "source": "/2917/",
+      "destination": "/enigma/o-homem-invisivel/",
+      "permanent": false
+    },
+    {
+      "source": "/2055",
+      "destination": "/enigma/a-foto-do-filho/",
+      "permanent": false
+    },
+    {
+      "source": "/2055/",
+      "destination": "/enigma/a-foto-do-filho/",
+      "permanent": false
+    },
+    {
+      "source": "/9620",
+      "destination": "/enigma/o-galo-do-telhado/",
+      "permanent": false
+    },
+    {
+      "source": "/9620/",
+      "destination": "/enigma/o-galo-do-telhado/",
+      "permanent": false
+    },
+    {
+      "source": "/1362",
+      "destination": "/enigma/o-trem-sem-fumaca/",
+      "permanent": false
+    },
+    {
+      "source": "/1362/",
+      "destination": "/enigma/o-trem-sem-fumaca/",
+      "permanent": false
+    },
+    {
+      "source": "/7029",
+      "destination": "/enigma/a-arca-de-noe/",
+      "permanent": false
+    },
+    {
+      "source": "/7029/",
+      "destination": "/enigma/a-arca-de-noe/",
+      "permanent": false
+    },
+    {
+      "source": "/7955",
+      "destination": "/enigma/duas-moedas/",
+      "permanent": false
+    },
+    {
+      "source": "/7955/",
+      "destination": "/enigma/duas-moedas/",
+      "permanent": false
+    },
+    {
+      "source": "/4384",
+      "destination": "/enigma/a-vela-que-se-apagou/",
+      "permanent": false
+    },
+    {
+      "source": "/4384/",
+      "destination": "/enigma/a-vela-que-se-apagou/",
+      "permanent": false
+    },
+    {
+      "source": "/1425",
+      "destination": "/enigma/os-dois-guardioes/",
+      "permanent": false
+    },
+    {
+      "source": "/1425/",
+      "destination": "/enigma/os-dois-guardioes/",
+      "permanent": false
+    },
+    {
+      "source": "/8756",
+      "destination": "/enigma/nem-vestida-nem-nua/",
+      "permanent": false
+    },
+    {
+      "source": "/8756/",
+      "destination": "/enigma/nem-vestida-nem-nua/",
       "permanent": false
     }
   ],

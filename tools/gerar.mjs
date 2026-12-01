@@ -129,6 +129,8 @@ w('como-jogar/index.html', pagina({
 <li><p><b>Perguntem.</b> A mesa faz perguntas que se respondem com <b>sim</b>, <b>não</b> ou <b>não importa</b>. Perguntas abertas como "o que aconteceu?" não valem.</p></li>
 <li><p><b>Descubram.</b> Quando alguém contar a explicação certa (ou a mesa desistir), o mestre lê o verso. Há dicas para ajudar se a mesa travar.</p></li></ol>
 ${exemplosPerguntas}
+<h2>O que faz um bom enigma</h2>
+<p>A frente deve causar <b>estranhamento forte</b>: uma situação que parece impossível. A resposta precisa ficar <b>bem longe do primeiro palpite</b>, e deve ser <b>uma só</b>: quem pergunta chega a uma única explicação, sem várias leituras igualmente boas. É isso que separamos ao escolher as histórias, e o que pedimos em quem manda a sua.</p>
 <h2>Dicas para o mestre</h2>
 <p>Responda só o que foi perguntado. Se a mesa estiver longe, diga "não importa" ou use uma dica. Se estiver perto, diga "esquentou". Em partidas longas, deixe cada pessoa fazer uma pergunta por vez.</p>
 <h2>Baralhos</h2>
@@ -213,6 +215,8 @@ ${HISTORIAS.map(h => `- [${h.titulo}](${SITE}/enigma/${h.id}/) (nº ${num(h.id)}
 // ---------- vercel.json (links curtos /NNNN) ----------
 const redir = [];
 for (const [de, para] of [['orbita', 'fantastico'], ['lenda', 'fantastico']]) redir.push({ source: `/baralho/${de}/`, destination: `/baralho/${para}/`, permanent: true });
+const ativos = new Set(HISTORIAS.map(h => h.id));
+for (const [id, n] of Object.entries(NUMS)) if (!ativos.has(id)) for (const src of [`/${n}`, `/${n}/`]) redir.push({ source: src, destination: '/', permanent: false });
 for (const h of HISTORIAS) for (const src of [`/${num(h.id)}`, `/${num(h.id)}/`]) redir.push({ source: src, destination: `/enigma/${h.id}/`, permanent: false });
 w('vercel.json', JSON.stringify({ trailingSlash: true, redirects: redir, headers: [
   { source: '/versos.json', headers: [{ key: 'Cache-Control', value: 'public, max-age=3600' }] },
