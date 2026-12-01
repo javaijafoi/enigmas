@@ -730,6 +730,86 @@
       "source": "/2259/",
       "destination": "/enigma/a-casa-tomada/",
       "permanent": false
+    },
+    {
+      "source": "/3865",
+      "destination": "/enigma/a-batida-na-porta/",
+      "permanent": false
+    },
+    {
+      "source": "/3865/",
+      "destination": "/enigma/a-batida-na-porta/",
+      "permanent": false
+    },
+    {
+      "source": "/6460",
+      "destination": "/enigma/a-resposta-do-computador/",
+      "permanent": false
+    },
+    {
+      "source": "/6460/",
+      "destination": "/enigma/a-resposta-do-computador/",
+      "permanent": false
+    },
+    {
+      "source": "/5423",
+      "destination": "/enigma/uma-hora-de-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/5423/",
+      "destination": "/enigma/uma-hora-de-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/9582",
+      "destination": "/enigma/o-pedestre/",
+      "permanent": false
+    },
+    {
+      "source": "/9582/",
+      "destination": "/enigma/o-pedestre/",
+      "permanent": false
+    },
+    {
+      "source": "/6630",
+      "destination": "/enigma/o-livro-de-papel/",
+      "permanent": false
+    },
+    {
+      "source": "/6630/",
+      "destination": "/enigma/o-livro-de-papel/",
+      "permanent": false
+    },
+    {
+      "source": "/9050",
+      "destination": "/enigma/o-robo-e-a-menina/",
+      "permanent": false
+    },
+    {
+      "source": "/9050/",
+      "destination": "/enigma/o-robo-e-a-menina/",
+      "permanent": false
+    },
+    {
+      "source": "/2590",
+      "destination": "/enigma/a-estrela-de-belem/",
+      "permanent": false
+    },
+    {
+      "source": "/2590/",
+      "destination": "/enigma/a-estrela-de-belem/",
+      "permanent": false
+    },
+    {
+      "source": "/2278",
+      "destination": "/enigma/filho-de-si-mesmo/",
+      "permanent": false
+    },
+    {
+      "source": "/2278/",
+      "destination": "/enigma/filho-de-si-mesmo/",
+      "permanent": false
     }
   ],
   "headers": [

@@ -1,6 +1,6 @@
 # Pico Enigmas
 
-> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 73 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
+> Jogo de cartas de enigmas de pensamento lateral, no navegador: a frente da carta conta uma situação estranha, o verso guarda a explicação, e quem conduz responde só sim ou não. 81 histórias originais em quatro baralhos, com notas, comentários e envio de histórias. Feito por Peter (@javaijafoi), São Paulo, Brasil.
 
 Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e artes são originais.
 
@@ -88,6 +88,14 @@ Sem cadastro. Notas e comentários são anônimos. Todas as histórias, nomes e 
 - [O coração que bate](https://enigmas.javaijafoi.dev/enigma/o-coracao-que-bate/) (nº 3289, link curto https://enigmas.javaijafoi.dev/3289)
 - [O miado na parede](https://enigmas.javaijafoi.dev/enigma/o-miado-na-parede/) (nº 5132, link curto https://enigmas.javaijafoi.dev/5132)
 - [A casa tomada](https://enigmas.javaijafoi.dev/enigma/a-casa-tomada/) (nº 2259, link curto https://enigmas.javaijafoi.dev/2259)
+- [A batida na porta](https://enigmas.javaijafoi.dev/enigma/a-batida-na-porta/) (nº 3865, link curto https://enigmas.javaijafoi.dev/3865)
+- [A resposta do computador](https://enigmas.javaijafoi.dev/enigma/a-resposta-do-computador/) (nº 6460, link curto https://enigmas.javaijafoi.dev/6460)
+- [Uma hora de sol](https://enigmas.javaijafoi.dev/enigma/uma-hora-de-sol/) (nº 5423, link curto https://enigmas.javaijafoi.dev/5423)
+- [O pedestre](https://enigmas.javaijafoi.dev/enigma/o-pedestre/) (nº 9582, link curto https://enigmas.javaijafoi.dev/9582)
+- [O livro de papel](https://enigmas.javaijafoi.dev/enigma/o-livro-de-papel/) (nº 6630, link curto https://enigmas.javaijafoi.dev/6630)
+- [O robô e a menina](https://enigmas.javaijafoi.dev/enigma/o-robo-e-a-menina/) (nº 9050, link curto https://enigmas.javaijafoi.dev/9050)
+- [A estrela de Belém](https://enigmas.javaijafoi.dev/enigma/a-estrela-de-belem/) (nº 2590, link curto https://enigmas.javaijafoi.dev/2590)
+- [Filho de si mesmo](https://enigmas.javaijafoi.dev/enigma/filho-de-si-mesmo/) (nº 2278, link curto https://enigmas.javaijafoi.dev/2278)
 
 ## Links
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
