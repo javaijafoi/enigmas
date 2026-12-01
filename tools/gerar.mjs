@@ -30,7 +30,7 @@ w('cartas.js', `// GERADO por tools/gerar.mjs. Não editar à mão (edite fonte/
 w('versos.json', JSON.stringify(Object.fromEntries(HISTORIAS.map(h => [h.id, { verso: h.verso, dicas: h.dicas }]))));
 
 // ---------- casca HTML ----------
-function pagina({ caminho, titulo, desc, h1corpo, corpo, jsonld, app = false, og = true }) {
+function pagina({ caminho, titulo, desc, h1corpo, corpo, jsonld, app = false, og = true, tela = '' }) {
   if (desc.length > 158) throw new Error('meta description > 158: ' + caminho + ' (' + desc.length + ')');
   const url = SITE + caminho;
   return `<!doctype html>
@@ -56,7 +56,7 @@ function pagina({ caminho, titulo, desc, h1corpo, corpo, jsonld, app = false, og
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body${tela ? ` data-tela="${tela}"` : ''}>
 <header class="topo"><a class="logo" href="/">${svgIcone('olho', 3, 'currentColor')}<span>ENIGMAS</span></a>
 <nav class="nav" aria-label="Principal"><a href="/">Baralhos</a><a href="/como-jogar/">Como jogar</a><a href="/#/enviar">Enviar</a></nav></header>
 <main>${app ? `<div id="app">${corpo}</div>` : corpo}</main>
@@ -152,6 +152,19 @@ for (const b of BARALHOS) {
   }));
 }
 
+const guiaCurto = `<p>Uma pessoa, o <b>mestre</b>, guarda a explicação. Você descobre o que aconteceu fazendo perguntas que ele responde só com <b>sim</b>, <b>não</b> ou <b>não importa</b>.</p>
+<h3>Perguntas que ajudam</h3>
+<ul><li>A pessoa morreu?</li><li>Foi de propósito?</li><li>Alguém mais estava lá?</li><li>Aconteceu de dia?</li><li>Tem a ver com o lugar?</li><li>Um objeto é importante?</li></ul>
+<h3>Perguntas que não valem</h3>
+<ul><li>O que aconteceu?</li><li>Por quê?</li><li>Onde estavam?</li></ul>
+<p>Troque por uma de sim ou não.</p>
+<h3>Dicas</h3>
+<p>Comece largo (quem, onde, quando, acidente ou de propósito) e vá afunilando. Se travar, peça uma dica ao mestre.</p>
+<h3>Exemplo</h3>
+<p class="mini">"Dois homens atravessam a chuva sem proteção e não se molham."</p>
+<p><b>Eles estavam protegidos de outro jeito?</b> Não.<br><b>Tem a ver com o corpo deles?</b> Sim.<br><b>São carecas?</b> Sim, era isso!</p>
+<p><a href="/como-jogar/">Ver todas as regras</a></p>`;
+
 // ---------- enigmas (só a frente: sem spoiler) ----------
 for (const h of HISTORIAS) {
   const b = deck(h.baralho), base = `/enigma/${h.id}/`;
@@ -159,12 +172,16 @@ for (const h of HISTORIAS) {
     caminho: base, titulo: `${h.titulo}: enigma de pensamento lateral · Pico Enigmas`,
     desc: corte(`${h.frente} Descubra o que aconteceu fazendo perguntas de sim ou não.`, 158),
     jsonld: { '@context': 'https://schema.org', '@type': 'CreativeWork', name: h.titulo, text: h.frente, url: SITE + base, inLanguage: 'pt-BR', genre: b.publico, author: autor, isPartOf: { '@type': 'CollectionPage', name: `Baralho ${b.nome}`, url: `${SITE}/baralho/${b.id}/` } },
-    corpo: `<div style="--d:${b.cor};--df:${b.fundo}"><p class="migalha"><a href="/">Baralhos</a> › <a href="/baralho/${b.id}/">${esc(b.nome)}</a> › ${esc(h.titulo)}</p>
-<article class="carta">${svgIcone(h.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(h.titulo))}</h1><p class="txt">${esc(h.frente)}</p><div class="rod"><span>${esc(b.nome)} · Nº ${num(h.id)} · ${ORIGEM_NOME[h.origem || 'original']}</span><span>${['Fácil', 'Médio', 'Difícil'][h.dif - 1]}</span></div></article>
-<p class="mini" style="margin-top:24px">Link curto para compartilhar: <b>enigmas.javaijafoi.dev/${num(h.id)}</b></p>
-<h2>Como jogar</h2>
-<p>Alguém (o mestre) tem a explicação e só responde <b>sim</b>, <b>não</b> ou <b>não importa</b>. Você faz perguntas de sim ou não até descobrir o que aconteceu. Exemplos: "Foi de propósito?", "Alguém mais estava lá?", "Tem a ver com o lugar?".</p>
-<div class="acoes"><a class="btn" href="/#/b/${b.id}">Jogar o baralho ${esc(b.nome)}</a><a class="btn sec" href="/">Todos os baralhos</a><a class="btn sec" href="/como-jogar/">Regras e exemplos</a></div></div>`,
+    tela: 'convite',
+    corpo: `<div class="rec" style="--d:${b.cor};--df:${b.fundo}">
+<p class="rec-de">Te chamaram para jogar</p>
+<div class="rec-card">
+<article class="carta" id="rec-frente">${svgIcone(h.icone, 6)}<h1 class="tit" style="font-size:16px">${esc(semAcento(h.titulo))}</h1><p class="txt">${esc(h.frente)}</p><div class="rod"><span>${esc(b.nome)} · Nº ${num(h.id)}</span><span>${['Fácil', 'Médio', 'Difícil'][h.dif - 1]}</span></div></article>
+<article class="carta verso" id="rec-guia" hidden aria-label="Como jogar"><h2 class="tit" style="margin:0 0 12px">COMO JOGAR</h2>${guiaCurto}</article>
+</div>
+<div class="barra rec-barra"><button class="btn sec" id="rec-alterna" type="button" aria-expanded="false"><span>❓</span><small>Como jogar</small></button><a class="btn" href="/#/b/${b.id}">▶<small>Jogar também</small></a></div>
+<p class="mini rec-mais"><a href="/">Ver todos os baralhos</a></p></div>
+<script>(function(){var f=document.getElementById('rec-frente'),g=document.getElementById('rec-guia'),b=document.getElementById('rec-alterna');if(!b)return;b.onclick=function(){var v=!g.hidden;g.hidden=v;f.hidden=!v;b.setAttribute('aria-expanded',String(!v));b.querySelector('small').textContent=v?'Como jogar':'Voltar à carta';b.querySelector('span').textContent=v?'❓':'⬅';window.scrollTo(0,0)}})()</script>`,
   }));
 }
 
