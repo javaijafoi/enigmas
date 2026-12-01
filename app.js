@@ -27,18 +27,24 @@ function telaHome() {
   const dec = BARALHOS.map(b => {
     const n = CARTAS.filter(c => c.baralho === b.id).length;
     const vistos = CARTAS.filter(c => c.baralho === b.id && sala.estado.vistos.includes(c.id)).length;
-    return `<a class="deck" style="${estilo(b.id)}" href="#/b/${b.id}">${svgIcone(b.icone || 'olho', 6)}
+    return `<a class="deck" style="${estilo(b.id)}" href="#/b/${b.id}">${svgIcone(b.icone || 'olho', 4)}
       <h3>${esc(semAcento(b.nome))}</h3><p class="pub">${esc(b.publico)}</p><p>${esc(b.descricao)}</p>
       <span class="num">${n} enigmas${vistos ? ` · ${vistos} jogados` : ''}</span></a>`;
   }).join('');
-  $app.innerHTML = `<h1>Pico Enigmas</h1>
-  <p class="lede">Quebra-cabeças de pensamento lateral para jogar com amigos: a frente da carta conta uma situação estranha, o verso guarda a explicação. Quem conduz o jogo responde só <b>sim</b> ou <b>não</b>, e a mesa tenta descobrir o que aconteceu.</p>
-  <div class="decks">${dec}
-    <a class="deck" style="--d:var(--branco);--df:var(--lavanda)" href="#/b/todos">${svgIcone('lupa', 6)}<h3>BARALHO MISTO</h3><p class="pub">Todos os públicos</p><p>Sorteia entre os quatro baralhos de uma vez.</p><span class="num">${CARTAS.length} enigmas</span></a>
-  </div>
-  <form id="fn" class="acoes" style="align-items:flex-end"><div><label for="nn" style="margin-top:0">Tem o número de uma carta?</label><input id="nn" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="3333" style="max-width:160px"></div><button class="btn" type="submit">Abrir carta</button><p id="nm" class="erro" role="status"></p></form>
-  <div class="aviso"><b>Tem uma história boa?</b> Escreva a sua e <a href="#/enviar">envie para o baralho</a>.</div>`;
+  $app.innerHTML = `<div class="home"><h1>Pico Enigmas</h1>
+  <p class="lede">Enigmas de pensamento lateral: a frente conta o mistério, o verso explica. Quem conduz só responde sim ou não.</p>
+  <div class="decks">${dec}</div>
+  <button class="btn" data-acao="misto">🎲 Sortear de qualquer baralho</button>
+  <form id="fn" class="extra"><div><label for="nn">Número da carta</label><input id="nn" aria-label="Número da carta" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" placeholder="3333"></div><button class="btn sec" type="submit">Abrir</button><span id="nm" class="erro" role="status"></span></form>
+  <p class="mini"><a href="#/enviar">Enviar uma história</a><a href="/como-jogar/">Como jogar</a></p></div>`;
+  $app.querySelector('[data-acao=misto]').onclick = () => { sala.despachar({ t: 'baralho', id: 'todos' }); sala.despachar({ t: 'dif', v: 0 }); sortear(); };
   $app.querySelector('#fn').onsubmit = e => { e.preventDefault(); const n = $app.querySelector('#nn').value.trim(); if (porId[n] && /^\d{4}$/.test(n)) location.hash = '#/carta/' + porId[n].id; else $app.querySelector('#nm').textContent = 'Não achei essa carta.'; };
+}
+
+function sortear() {
+  const e = sala.despachar({ t: 'sortear' });
+  if (e.carta) location.hash = '#/carta/' + e.carta;
+  else { alert('Acabaram as cartas deste filtro. Embaralhe de novo.'); location.hash = '#/b/' + e.baralho; }
 }
 
 function telaBaralho(id) {
@@ -49,75 +55,98 @@ function telaBaralho(id) {
   const todas = CARTAS.filter(c => id === 'todos' || c.baralho === id);
   const lista = todas.filter(c => !sala.estado.dif || c.dif === sala.estado.dif);
   const rest = sala.restantes.length;
+  const jogou = sala.estado.vistos.some(i => porId[i] && (id === 'todos' || porId[i].baralho === id));
   $app.innerHTML = `<div style="${estilo(id)}">
-  <p class="migalha"><a href="#/">Baralhos</a> › ${esc(b.nome)}</p>
-  <h1>${esc(b.nome)}: ${esc(b.publico)}</h1><p class="lede">${esc(b.descricao)}</p>
-  <div class="filtros" role="group" aria-label="Dificuldade">${[[0, 'Todas'], [1, 'Fácil'], [2, 'Médio'], [3, 'Difícil']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.dif === v}" data-dif="${v}">${t}</button>`).join('')}</div>
-  <div class="acoes"><button class="btn" data-acao="sortear" ${rest ? '' : 'disabled'}>🎲 Sortear uma carta (${rest} restantes)</button>
-  ${rest < lista.length || sala.estado.vistos.some(i => porId[i] && (id === 'todos' || porId[i].baralho === id)) ? '<button class="btn sec" data-acao="reiniciar">Embaralhar de novo</button>' : ''}</div>
-  ${rest ? '' : '<p class="aviso">Você já jogou todas as cartas deste filtro. Embaralhe de novo ou escolha outra dificuldade.</p>'}
-  <h2>Escolher uma carta</h2>
+  <div class="bar" style="display:flex;justify-content:space-between;align-items:center"><a class="btn sec" style="padding:4px 16px;margin:0;box-shadow:none;font-size:16px" href="#/">‹ Baralhos</a></div>
+  <h1 style="margin:16px 0 8px">${esc(b.nome)}: ${esc(b.publico)}</h1>
+  <button class="btn" data-acao="sortear" style="width:100%" ${rest ? '' : 'disabled'}>🎲 Sortear carta (${rest} restantes)</button>
+  <div class="filtros" role="group" aria-label="Dificuldade">${[[0, 'Todas'], [1, 'Fácil'], [2, 'Médio'], [3, 'Difícil']].map(([v, t]) => `<button class="btn sec" aria-pressed="${sala.estado.dif === v}" data-dif="${v}">${t}</button>`).join('')}${jogou ? '<button class="btn sec" data-acao="reiniciar">Embaralhar</button>' : ''}</div>
+  <h2 style="margin-top:16px">Escolher uma carta</h2>
   <ul class="lista">${lista.map(c => `<li style="${estilo(c.baralho)}">${svgIcone(c.icone, 3)}<a href="#/carta/${c.id}">${esc(c.titulo)}</a>${pips(c.dif)}<span class="nota">${esc(nota(resumo[c.id]))}</span>${sala.estado.vistos.includes(c.id) ? '<span class="visto">jogada</span>' : ''}</li>`).join('')}</ul></div>`;
   $app.querySelectorAll('[data-dif]').forEach(el => el.onclick = () => { sala.despachar({ t: 'dif', v: +el.dataset.dif }); telaBaralho(id); });
-  const s = $app.querySelector('[data-acao=sortear]'); if (s) s.onclick = () => { const e = sala.despachar({ t: 'sortear' }); if (e.carta) location.hash = '#/carta/' + e.carta; else telaBaralho(id); };
+  $app.querySelector('[data-acao=sortear]').onclick = sortear;
   const r = $app.querySelector('[data-acao=reiniciar]'); if (r) r.onclick = () => { sala.despachar({ t: 'reiniciar' }); telaBaralho(id); };
 }
 
-let versoAberto = false;
-async function telaCarta(id) {
+// ---- tela de jogo: frente grande + botões; o verso fica atrás de uma confirmação dupla ----
+let versoAberto = false, dicaN = 0, cartaAtual = null;
+function telaCarta(id) {
   const c = porId[id];
-  if (c) id = c.id;
   if (!c) return location.hash = '#/';
+  id = c.id;
   sala.despachar({ t: 'escolher', id });
-  versoAberto = false;
+  cartaAtual = c; versoAberto = false; dicaN = 0;
   titulo(c.titulo);
-  const r = resumo[id];
-  $app.innerHTML = `<div style="${estilo(c.baralho)}">
-  <p class="migalha"><a href="#/">Baralhos</a> › <a href="#/b/${c.baralho}">${esc(deckDe(c.baralho).nome)}</a> › ${esc(c.titulo)}</p>
-  <div class="mesa"><div>
-    <article class="carta" aria-label="Frente da carta">${svgIcone(c.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(c.titulo))}</h1>
-      <p class="txt">${esc(c.frente)}</p><div class="rod"><span>${esc(deckDe(c.baralho).nome)} · Nº ${c.n}</span>${pips(c.dif)}</div></article>
-    <div id="verso"></div>
-  </div>
-  <div class="painel">
-    <h2>Mesa</h2>
-    <p class="mini">Quem conduz o jogo lê a frente em voz alta (ou mostra a tela) e responde às perguntas com <b>sim</b>, <b>não</b> ou <b>não importa</b>. Só ele lê a explicação.</p>
-    <div class="acoes">
-      <button class="btn" data-acao="tela">📺 Mostrar a frente (tela cheia)</button>
-      <button class="btn sec" data-acao="verso">🔒 Ver a explicação (só o mestre)</button>
-      <button class="btn sec" data-acao="proxima">🎲 Sortear outra</button>
-      <button class="btn sec" data-acao="compartilhar">Compartilhar enigma</button>
-    </div>
-    <div id="aval"></div>
-  </div></div>
-  <h2>Comentários</h2><div id="coment"></div></div>`;
-  $app.querySelector('[data-acao=tela]').onclick = () => abrirTela(c);
-  $app.querySelector('[data-acao=verso]').onclick = e => alternarVerso(c, e.currentTarget);
-  $app.querySelector('[data-acao=proxima]').onclick = () => { const e = sala.despachar({ t: 'sortear' }); if (e.carta) location.hash = '#/carta/' + e.carta; else location.hash = '#/b/' + sala.estado.baralho; };
-  $app.querySelector('[data-acao=compartilhar]').onclick = () => compartilhar(c);
-  desenhaAval(c); carregaComentarios(c);
+  desenhaCarta();
 }
 
-async function alternarVerso(c, btn) {
-  const alvo = document.getElementById('verso');
-  if (versoAberto) { versoAberto = false; alvo.innerHTML = ''; btn.textContent = '🔒 Ver a explicação (só o mestre)'; return; }
-  btn.disabled = true;
-  try {
-    const v = await Versos.obter(c.id);
-    versoAberto = true;
-    alvo.innerHTML = `<article class="carta verso" style="margin-top:24px" aria-label="Verso da carta">${svgIcone(c.icone, 4)}<h2 class="tit" style="margin-top:0">A EXPLICACAO</h2>
-      <p class="txt">${esc(v.verso)}</p>
-      ${v.dicas.length ? `<p class="mini" style="margin-top:24px;color:var(--lavanda)"><b>Para o mestre:</b> perguntas que ajudam a mesa</p>${v.dicas.map(d => `<div class="dica" style="color:var(--papel)">${esc(d)}</div>`).join('')}` : ''}</article>`;
-    btn.textContent = '🙈 Esconder a explicação';
-  } catch { alvo.innerHTML = '<p class="aviso erro">Não consegui carregar a explicação. Verifique a conexão.</p>'; }
-  btn.disabled = false;
+const tam = t => t.length <= 110 ? 'm' : t.length > 230 ? 'g' : '';
+function desenhaCarta() {
+  const c = cartaAtual, b = deckDe(c.baralho);
+  const topo = `<div class="bar"><a class="btn sec" href="#/b/${c.baralho}">‹ ${esc(b.nome)}</a><span class="mini">Nº ${c.n}</span><button class="btn sec" data-acao="compartilhar" aria-label="Compartilhar">↗ Link</button></div>`;
+  if (!versoAberto) {
+    $app.innerHTML = `<div class="jogo" style="${estilo(c.baralho)}">${topo}
+    <article class="carta" aria-label="Frente da carta">${svgIcone(c.icone, 6)}<h1 class="tit" style="font-size:16px">${esc(semAcento(c.titulo))}</h1>
+      <p class="txt ${tam(c.frente)}">${esc(c.frente)}</p><div class="rod"><span>${esc(b.nome)}</span>${pips(c.dif)}</div></article>
+    <div class="barra"><button class="btn sec" data-acao="tela">📺<small>Mostrar</small></button><button class="btn" data-acao="verso">🔒<small>Ver verso</small></button><button class="btn sec" data-acao="proxima">🎲<small>Outra</small></button></div></div>`;
+    $app.querySelector('[data-acao=tela]').onclick = () => abrirTela(c);
+    $app.querySelector('[data-acao=verso]').onclick = pedirVerso;
+  } else desenhaVerso(topo);
+  $app.querySelector('[data-acao=proxima]').onclick = sortear;
+  $app.querySelector('[data-acao=compartilhar]').onclick = () => compartilhar(c);
+}
+
+// dupla confirmação: botão "Ver verso" + caixa "Sim, revelar"
+function pedirVerso() {
+  const m = document.createElement('div');
+  m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true');
+  m.innerHTML = `<div class="caixa"><h2>Ver o verso?</h2><p>A explicação conta a resposta. Só quem conduz o jogo deve ver.</p><div class="acoes"><button class="btn sec" data-n>Cancelar</button><button class="btn" data-s>Sim, revelar</button></div></div>`;
+  document.body.appendChild(m);
+  const fecha = () => m.remove();
+  m.querySelector('[data-n]').onclick = fecha; m.querySelector('[data-n]').focus();
+  m.onclick = e => { if (e.target === m) fecha(); };
+  m.querySelector('[data-s]').onclick = async () => {
+    const btn = m.querySelector('[data-s]'); btn.disabled = true;
+    try { cartaVerso = await Versos.obter(cartaAtual.id); versoAberto = true; fecha(); desenhaCarta(); }
+    catch { btn.disabled = false; m.querySelector('p').textContent = 'Não consegui carregar a explicação. Verifique a conexão.'; }
+  };
+}
+let cartaVerso = null;
+function desenhaVerso(topo) {
+  const c = cartaAtual, v = cartaVerso, b = deckDe(c.baralho), mine = minhas[c.id] || 0;
+  $app.innerHTML = `<div class="jogo" style="${estilo(c.baralho)}">${topo}
+  <article class="carta verso" aria-label="Verso da carta"><h2 class="tit" style="margin:0 0 12px">A EXPLICACAO</h2><p class="txt ${tam(v.verso)}">${esc(v.verso)}</p>
+    ${v.dicas.slice(0, dicaN).map(d => `<div class="dica" style="color:var(--papel)">${esc(d)}</div>`).join('')}</article>
+  <div id="aval" class="estrelas" role="radiogroup" aria-label="Que nota você dá?">${[1, 2, 3, 4, 5].map(n => `<button class="est${n <= mine ? ' on' : ''}" role="radio" aria-checked="${n === mine}" aria-label="${n} de 5" data-n="${n}">${svgIcone('estrela', 4)}</button>`).join('')}</div>
+  <div class="barra"><button class="btn sec" data-acao="frente">⬅<small>Frente</small></button><button class="btn sec" data-acao="comentarios">💬<small>Comentar</small></button><button class="btn" data-acao="proxima">🎲<small>Outra</small></button></div></div>`;
+  $app.querySelector('[data-acao=frente]').onclick = () => { versoAberto = false; desenhaCarta(); };
+  $app.querySelector('[data-acao=comentarios]').onclick = () => { location.hash = '#/comentarios/' + c.id; };
+  $app.querySelectorAll('.est').forEach(bt => bt.onclick = async () => {
+    const n = +bt.dataset.n; minhas[c.id] = n; desenhaVerso(topo);
+    try { await nuvem.avaliar(c.id, n); resumo = await nuvem.resumo(true); } catch {}
+  });
+  if (dicaN < v.dicas.length) {
+    const art = $app.querySelector('.carta.verso');
+    const bt = document.createElement('button'); bt.className = 'btn sec'; bt.style.cssText = 'margin-top:12px;align-self:flex-start;padding:8px 16px';
+    bt.textContent = `💡 Dica para a mesa (${dicaN + 1}/${v.dicas.length})`;
+    bt.onclick = () => { dicaN++; desenhaVerso(topo); }; art.appendChild(bt);
+  }
+}
+
+// ---- comentários: tela própria, fora da tela de jogo ----
+function telaComentarios(id) {
+  const c = porId[id]; if (!c) return location.hash = '#/';
+  titulo('Comentários: ' + c.titulo);
+  const r = resumo[c.id];
+  $app.innerHTML = `<div style="${estilo(c.baralho)}"><div class="bar" style="display:flex;justify-content:space-between;align-items:center"><a class="btn sec" style="padding:4px 16px;margin:0;box-shadow:none;font-size:16px" href="#/carta/${c.id}">‹ Voltar à carta</a></div>
+  <h1 style="margin:16px 0 8px">${esc(c.titulo)}</h1><p class="mini">${r && r.qtd ? `Nota ${r.media.toFixed(1).replace('.', ',')} (${r.qtd} ${r.qtd === 1 ? 'voto' : 'votos'}). ` : ''}Sem spoiler da explicação, por favor.</p><div id="coment"></div></div>`;
+  carregaComentarios(c);
 }
 
 // ---- tela cheia só com a frente (o verso nem existe no DOM aqui) ----
 let wake = null;
 async function abrirTela(c) {
-  const verso = document.getElementById('verso'); if (verso) { verso.innerHTML = ''; versoAberto = false; }
-  const t = document.createElement('div');
+    const t = document.createElement('div');
   t.className = 'tela'; t.setAttribute('role', 'dialog'); t.setAttribute('aria-label', 'Carta em tela cheia'); t.style.cssText = estilo(c.baralho);
   t.innerHTML = `<button class="btn sec sair" aria-label="Sair da tela cheia">✕ Sair</button>${svgIcone(c.icone, 12)}<h2 class="tit">${esc(semAcento(c.titulo))}</h2><p class="txt">${esc(c.frente)}</p>`;
   document.body.appendChild(t);
@@ -136,19 +165,7 @@ async function compartilhar(c) {
   try { await navigator.clipboard.writeText(url); alert('Link copiado!'); } catch { prompt('Copie o link:', url); }
 }
 
-// ---- notas e comentários ----
-function desenhaAval(c) {
-  const alvo = document.getElementById('aval'); if (!alvo) return;
-  const mine = minhas[c.id] || 0, r = resumo[c.id];
-  alvo.innerHTML = `<h2>Que nota você dá?</h2>
-  <div class="estrelas" role="radiogroup" aria-label="Sua nota">${[1, 2, 3, 4, 5].map(n => `<button class="est${n <= mine ? ' on' : ''}" role="radio" aria-checked="${n === mine}" aria-label="${n} de 5" data-n="${n}">${svgIcone('estrela', 4)}</button>`).join('')}</div>
-  <p class="mini">${r && r.qtd ? `Média ${r.media.toFixed(1).replace('.', ',')} em ${r.qtd} ${r.qtd === 1 ? 'voto' : 'votos'}.` : 'Ainda sem votos: seja o primeiro.'} ${mine ? 'Seu voto foi salvo.' : ''}</p>`;
-  alvo.querySelectorAll('.est').forEach(b => b.onclick = async () => {
-    const n = +b.dataset.n; minhas[c.id] = n; desenhaAval(c);
-    try { await nuvem.avaliar(c.id, n); resumo = await nuvem.resumo(true); desenhaAval(c); } catch { alvo.insertAdjacentHTML('beforeend', '<p class="erro">Não consegui salvar o voto agora.</p>'); }
-  });
-}
-
+// ---- comentários ----
 async function carregaComentarios(c) {
   const alvo = document.getElementById('coment'); if (!alvo) return;
   const lista = await nuvem.comentarios(c.id);
@@ -198,9 +215,10 @@ function rota() {
   window.scrollTo(0, 0);
   if (h[0] === 'b' && h[1]) telaBaralho(h[1]);
   else if (h[0] === 'carta' && h[1]) telaCarta(h[1]);
+  else if (h[0] === 'comentarios' && h[1]) telaComentarios(h[1]);
   else if (h[0] === 'enviar') telaEnviar();
   else telaHome();
 }
 addEventListener('hashchange', rota);
 rota();
-Promise.all([nuvem.resumo(), nuvem.minhasNotas()]).then(([r, m]) => { resumo = r; minhas = m; if (/^#\/(b|carta)\//.test(location.hash)) { const al = document.getElementById('aval'); if (al && porId[location.hash.split('/')[2]]) desenhaAval(porId[location.hash.split('/')[2]]); } });
+Promise.all([nuvem.resumo(), nuvem.minhasNotas()]).then(([r, m]) => { resumo = r; minhas = m; if (/^#\/carta\//.test(location.hash) && versoAberto) desenhaCarta(); if (/^#\/b\//.test(location.hash)) rota(); });

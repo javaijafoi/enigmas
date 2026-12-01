@@ -93,3 +93,45 @@ textarea{min-height:128px;resize:vertical}
 .migalha{font-size:16px;margin:8px 0}
 @media(max-width:480px){.nav a{padding:8px 12px;font-size:16px}.nav{gap:8px}.topo{gap:8px}.carta{padding:24px 16px 32px}.carta .txt{font-size:20px}h1{font-size:16px}.btn{width:100%}}
 @media print{body{background:#fff;color:#000}.topo,.acoes,.rodape{display:none}}
+
+/* ===== modo jogo: tudo numa tela só ===== */
+.jogo{display:flex;flex-direction:column;gap:12px;min-height:calc(100dvh - 72px);padding-bottom:16px}
+.jogo .bar{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.jogo .bar .btn{padding:4px 16px;margin:0;box-shadow:none;font-size:16px}
+.jogo .carta{flex:1;max-width:640px;margin:0 auto;display:flex;flex-direction:column;justify-content:center;overflow:auto;padding:24px 24px 24px}
+.jogo .carta .ic{margin:0 auto 12px}
+.jogo .carta .tit{margin:0 0 16px}
+.jogo .carta .txt{font-size:22px}
+.jogo .carta .txt.m{font-size:24px}.jogo .carta .txt.g{font-size:20px}
+.jogo .carta .rod{margin-top:16px}
+.jogo .carta.verso{justify-content:flex-start}
+.barra{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;max-width:640px;margin:0 auto}
+.barra .btn{margin:0;padding:12px 8px;font-size:16px;flex-direction:column;gap:4px;box-shadow:0 4px 0 var(--laranja)}
+.barra .btn.sec{box-shadow:0 4px 0 var(--noite)}
+.barra .btn small{font-size:14px;font-weight:400}
+.jogo .estrelas{justify-content:center;margin:0}
+.jogo .dica{margin:12px 0 0}
+.modal{position:fixed;inset:0;z-index:60;background:rgba(14,18,48,.92);display:flex;align-items:center;justify-content:center;padding:16px}
+.caixa{background:var(--anil);border:4px solid var(--ouro);padding:24px;max-width:400px;width:100%;text-align:center}
+.caixa h2{margin-top:0}.caixa .acoes{justify-content:center}.caixa .btn{width:auto}
+.home{display:flex;flex-direction:column;gap:12px;min-height:calc(100dvh - 72px);padding-bottom:16px}
+.home h1{margin:0;font-size:24px}
+.home .lede{font-size:18px;margin:0}
+.home .decks{grid-template-columns:1fr 1fr;gap:16px;margin:4px 0;flex:1;align-content:start}
+.home .deck{padding:16px;box-shadow:4px 4px 0 var(--df)}
+.home .deck .ic{margin-bottom:8px}
+.home .deck h3{font-size:16px;margin:0 0 4px}
+.home .deck .pub{margin:0;font-size:16px}
+.home .deck p:not(.pub){display:none}
+.home .deck .num{font-size:14px}
+.home .extra{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}
+.home .extra input{max-width:128px}
+.home .extra .btn{margin:0;padding:8px 16px}
+.home .mini a{margin-right:16px}
+@media(min-width:880px){.home .decks{grid-template-columns:repeat(5,1fr)}.home .deck p:not(.pub){display:block}.home .deck{padding:24px}}
+@media(max-width:480px){.nav a:first-child{display:none}.topo{padding:8px 16px}.logo{font-size:16px}.nav a{padding:4px 12px}.jogo .carta{padding:16px 16px}.jogo .carta .ic{width:40px;height:40px}.home h1{font-size:16px}.home .lede{font-size:16px}main{padding-bottom:16px}.rodape{display:none}.btn{width:auto}.barra .btn{width:100%}}
+
+@media(max-width:879px){.home .deck{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:12px}.home .deck .ic{grid-row:1/4;margin:0}.home .deck h3,.home .deck .pub,.home .deck .num{grid-column:2}}
+.home .extra label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.home .extra{align-items:center}
+@media(max-width:480px){.topo{flex-wrap:nowrap}.logo span{display:none}.nav{flex-wrap:nowrap}.nav a{font-size:16px;padding:4px 12px}main{padding-bottom:48px}.jogo,.home{min-height:calc(100dvh - 120px)}.jogo .bar .btn{padding:4px 12px}.home .lede{font-size:16px}}
