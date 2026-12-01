@@ -99,6 +99,19 @@ ${deckCards}
 <noscript><p class="aviso">O jogo precisa de JavaScript para sortear cartas. Cada enigma também tem uma página própria, sem a explicação, nos baralhos acima.</p></noscript>`,
 }));
 
+// ---------- exemplos de perguntas (usado em Como jogar e nos convites) ----------
+const exemplosPerguntas = `<h2>Exemplo de partida</h2>
+<p class="mini">Carta: "Dois homens atravessam uma praça sob chuva forte, sem guarda-chuva, chapéu ou capuz, e nenhum fio de cabelo deles se molha."</p>
+<ul class="dialogo">
+<li><b>Mesa:</b> Eles estavam protegidos de outro jeito? <span>Mestre: <b>Não.</b></span></li>
+<li><b>Mesa:</b> Tem a ver com o corpo deles? <span>Mestre: <b>Sim.</b></span></li>
+<li><b>Mesa:</b> É algo que eles têm na cabeça? <span>Mestre: <b>Não importa, mas esquentou!</b></span></li>
+<li><b>Mesa:</b> Eles são carecas? <span>Mestre: <b>Sim! Era isso.</b></span></li></ul>
+<h2>Que tipo de pergunta fazer</h2>
+<p><b>Boas perguntas</b> se respondem com sim ou não e abrem caminho: "A pessoa morreu?", "Foi de propósito?", "Alguém mais estava lá?", "Aconteceu de dia?", "Tem a ver com o lugar onde estavam?", "O objeto é importante?", "A pessoa sabia o que ia acontecer?".</p>
+<p><b>Perguntas que não valem</b> são as abertas: "O que aconteceu?", "Por quê?", "Onde estavam?". Troque por uma de sim ou não.</p>
+<p><b>Truque:</b> comece largo (quem, onde, quando, de propósito ou acidente) e vá afunilando. Se a mesa travar, o mestre pode dar uma dica.</p>`;
+
 // ---------- como jogar ----------
 w('como-jogar/index.html', pagina({
   caminho: '/como-jogar/', titulo: 'Como jogar enigmas de pensamento lateral · Pico Enigmas',
@@ -115,6 +128,7 @@ w('como-jogar/index.html', pagina({
 <li><p><b>Mostre a frente.</b> O mestre lê a situação em voz alta ou usa o botão de tela cheia, que mostra só a frente da carta aos outros.</p></li>
 <li><p><b>Perguntem.</b> A mesa faz perguntas que se respondem com <b>sim</b>, <b>não</b> ou <b>não importa</b>. Perguntas abertas como "o que aconteceu?" não valem.</p></li>
 <li><p><b>Descubram.</b> Quando alguém contar a explicação certa (ou a mesa desistir), o mestre lê o verso. Há dicas para ajudar se a mesa travar.</p></li></ol>
+${exemplosPerguntas}
 <h2>Dicas para o mestre</h2>
 <p>Responda só o que foi perguntado. Se a mesa estiver longe, diga "não importa" ou use uma dica. Se estiver perto, diga "esquentou". Em partidas longas, deixe cada pessoa fazer uma pergunta por vez.</p>
 <h2>Baralhos</h2>
@@ -148,8 +162,9 @@ for (const h of HISTORIAS) {
     corpo: `<div style="--d:${b.cor};--df:${b.fundo}"><p class="migalha"><a href="/">Baralhos</a> › <a href="/baralho/${b.id}/">${esc(b.nome)}</a> › ${esc(h.titulo)}</p>
 <article class="carta">${svgIcone(h.icone, 8)}<h1 class="tit" style="font-size:16px;margin-top:0">${esc(semAcento(h.titulo))}</h1><p class="txt">${esc(h.frente)}</p><div class="rod"><span>${esc(b.nome)} · Nº ${num(h.id)} · ${ORIGEM_NOME[h.origem || 'original']}</span><span>${['Fácil', 'Médio', 'Difícil'][h.dif - 1]}</span></div></article>
 <p class="mini" style="margin-top:24px">Link curto para compartilhar: <b>enigmas.javaijafoi.dev/${num(h.id)}</b></p>
-<p>Quer descobrir a resposta? Chame alguém para ser o mestre: ele lê a explicação e responde às suas perguntas com sim ou não.</p>
-<div class="acoes"><a class="btn" href="/#/carta/${h.id}">Jogar este enigma</a><a class="btn sec" href="/como-jogar/">Como jogar</a></div></div>`,
+<h2>Como jogar</h2>
+<p>Alguém (o mestre) tem a explicação e só responde <b>sim</b>, <b>não</b> ou <b>não importa</b>. Você faz perguntas de sim ou não até descobrir o que aconteceu. Exemplos: "Foi de propósito?", "Alguém mais estava lá?", "Tem a ver com o lugar?".</p>
+<div class="acoes"><a class="btn" href="/#/b/${b.id}">Jogar o baralho ${esc(b.nome)}</a><a class="btn sec" href="/">Todos os baralhos</a><a class="btn sec" href="/como-jogar/">Regras e exemplos</a></div></div>`,
   }));
 }
 
