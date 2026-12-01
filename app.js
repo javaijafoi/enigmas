@@ -91,7 +91,7 @@ function telaCarta(id) {
 const tam = t => t.length <= 110 ? 'm' : t.length > 230 ? 'g' : '';
 function desenhaCarta() {
   const c = cartaAtual, b = deckDe(c.baralho);
-  const topo = `<div class="bar"><a class="btn sec" href="#/b/${c.baralho}">‹ ${esc(b.nome)}</a><span class="mini">Nº ${c.n}</span><button class="btn sec" data-acao="compartilhar" aria-label="Compartilhar">↗ Link</button></div>`;
+  const topo = `<div class="bar"><a class="btn sec" href="#/b/${c.baralho}">‹ ${esc(b.nome)}</a><span class="mini">Nº ${c.n}</span><button class="btn sec" data-acao="compartilhar" aria-label="Convidar um amigo pelo WhatsApp">📲 Convidar</button></div>`;
   if (!versoAberto) {
     $app.innerHTML = `<div class="jogo" style="${estilo(c.baralho)}">${topo}
     <article class="carta" aria-label="Frente da carta">${svgIcone(c.icone, 6)}<h1 class="tit" style="font-size:16px">${esc(semAcento(c.titulo))}</h1>
@@ -167,10 +167,11 @@ async function abrirTela(c) {
   try { wake = await navigator.wakeLock?.request('screen'); } catch {}
 }
 
-async function compartilhar(c) {
+function compartilhar(c) {
+  // convite: só a frente da carta (o link curto leva à página sem o verso)
   const url = location.origin + '/' + c.n;
-  try { if (navigator.share) return await navigator.share({ title: c.titulo + ' · Pico Enigmas', text: 'Consegue descobrir o que aconteceu?', url }); } catch { return; }
-  try { await navigator.clipboard.writeText(url); alert('Link copiado!'); } catch { prompt('Copie o link:', url); }
+  const txt = `Consegue descobrir o que aconteceu? "${c.titulo}": ${c.frente}\n\nFaça perguntas de sim ou não. Abra a carta e veja como jogar: ${url}`;
+  window.open('https://wa.me/?text=' + encodeURIComponent(txt), '_blank', 'noopener');
 }
 
 // ---- comentários ----

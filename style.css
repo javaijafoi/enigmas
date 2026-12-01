@@ -140,3 +140,5 @@ textarea{min-height:128px;resize:vertical}
 .selo .ic,.carta .selo .ic,.jogo .carta .selo .ic{width:20px!important;height:20px!important;margin:0!important}
 .lista .selo{font-size:12px}.lista .selo .ic{width:20px;height:20px}
 @media(max-width:480px){.lista .selo{font-size:0;gap:0}}
+
+.dialogo{list-style:none;padding:0;margin:8px 0}.dialogo li{padding:8px 0;border-bottom:2px solid var(--line,#333)}.dialogo li span{display:block;opacity:.9}
