@@ -1,0 +1,303 @@
+# Pico Enigmas：すべての状況
+
+> 水平思考クイズ 72 問（https://enigmas.javaijafoi.dev/ja/）。ここには各カードの表だけを載せ、真相はゲーム内にあります。出題者は「はい」「いいえ」「関係ありません」だけで答えます。
+
+## 暗闇デッキ（ダーク）
+ダークな物語：奇妙な死、犯罪、悲劇。ウミガメのスープ系。中高生と大人向け。
+
+### 砂の中の溺死 (No. 3333, オリジナル)
+空に雲ひとつない日、男が砂漠の真ん中で溺れて死んだ。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/drowned-in-the-sand/
+
+### 新しい電池 (No. 2155, オリジナル)
+その部屋は1994年から鍵がかかったままだった。足跡もなく、ドアにも跡はない。それでもマルレーネは、先週誰かが入ったと気づいた。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/a-new-battery/
+
+### すり減ったキー (No. 2455, オリジナル)
+誰かが入力するところを見たわけでもないのに、泥棒はテンキーを見ただけで金庫の暗証番号の4つの数字を知った。どうやって？
+https://enigmas.javaijafoi.dev/ja/riddle/tired-keys/
+
+### お医者さんはいますか？ (No. 2007, オリジナル)
+満員の列車で誰かが叫んだ。「お医者さんはいませんか？」車内にいた唯一の医師はそれを聞いたが、立ち上がらなかった。誰も彼を責めなかった。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/is-there-a-doctor/
+
+### アホウドリのスープ (No. 8514, ネットの定番)
+男が海辺のレストランに入り、アホウドリのスープを注文した。ひと口飲むと黙り込み、勘定を払って桟橋の先まで歩き、海に身を投げた。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/albatross-soup/
+
+### 開かなかったリュック (No. 7829, ネットの定番)
+何もない野原で男の死体が見つかった。まわりには誰もおらず、争った跡もない。背中に閉じたままのリュックがあるだけ。何があった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-unopened-pack/
+
+### 葬儀のあとで (No. 5431, ネットの定番)
+ある葬儀で、女性はすてきな男性に出会ったが、彼は連絡先も残さずに去った。数日後、彼女は自分の姉を殺した。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/after-the-funeral/
+
+### 夕食前の一枚 (No. 9488, ネットの定番)
+男が妻を「撃ち」、数分間ある液体に浸し、それから紐に吊るした。そのあと二人は腕を組み、笑顔で夕食に出かけた。誰もけがをしていない。どういうこと？
+https://enigmas.javaijafoi.dev/ja/riddle/the-shot-before-dinner/
+
+### 床の水たまり (No. 7914, ネットの定番)
+がらんとした倉庫の真ん中で、男が首を吊って死んでいた。椅子も箱もはしごも、踏み台になるものは何もない。ただ床に、ちょうど足の真下に、水たまりがあるだけ。どうやって上がった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-puddle-on-the-floor/
+
+### 新しい牛乳 (No. 7215, オリジナル)
+シダさんは一人暮らしで、家の鍵は彼女しか持っていない。1か月の旅行の前に冷蔵庫を空にした。帰ってきて冷蔵庫を開けると、賞味期限が翌週の牛乳パックがあった。彼女は外へ飛び出して警察を呼んだ。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-fresh-milk/
+
+## ミステリーデッキ（軽め・大人向け）
+ばかばかしかったり巧妙だったりする日常の状況で、重い悲劇はなし。水平思考の定番と知恵の話。
+
+### 砂漠のマッチ (No. 3485, ネットの定番)
+砂漠の真ん中で男の死体が見つかった。全裸で、握った手には折れたマッチ棒が半分。死体のまわりに足跡はない。何があった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-match-in-the-desert/
+
+### 森の中のダイバー (No. 1187, ネットの定番)
+大きな山火事のあと、消防士たちは焼けた森の真ん中で男の死体を見つけた。ウェットスーツにフィン、ボンベを背負っている。いちばん近い海でも何キロも先だ。どうやってそこへ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-diver-in-the-forest/
+
+### 冷たいジュース (No. 3538, ネットの定番)
+暑い日のピクニックで、4人の友人が同じピッチャーからジュースを順番に飲んだ。最初の人は何ともなく、最後の人は中毒で病院へ運ばれた。ジュースもピッチャーもコップもきれいだった。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/the-iced-juice/
+
+### 外科医 (No. 3346, ネットの定番)
+父と息子が自動車事故にあった。父はその場で死亡。重傷の少年は病院へ急いで運ばれ、当直の外科医は彼を見て言った。「この子の手術はできない。私の息子だから」。どういうこと？
+https://enigmas.javaijafoi.dev/ja/riddle/the-surgeon/
+
+### あべこべの競馬 (No. 3467, ネットの定番)
+年老いた王は二人の息子のどちらかを選ぶため、隣町までの競馬を告げた。最後に着いた者が王位を継ぐ。二人とも動かず、誰も先に行きたがらない。賢者が一言ささやくと、二人は全速力で駆け出した。何と言った？
+https://enigmas.javaijafoi.dev/ja/riddle/the-backwards-race/
+
+### 飲み込んだ紙 (No. 1941, ネットの定番)
+王は、無実と知っている囚人を有罪にすると決めた。公正に見せるため、袋の中の2枚の紙「自由」と「死」から1枚引かせることにした。だが両方に「死」と書いておいた。囚人はそれに気づき、1枚引いて飲み込み、「残ったほうを見てください」と言った。なぜそれで助かった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-swallowed-note/
+
+### 短くなる線 (No. 2366, ネットの定番)
+アクバル帝は宮廷の床に一本の線を引き、廷臣たちに挑んだ。「消さずに、触れずに、この線を短くしてみよ」。誰もわからなかったが、いちばん賢い側近ビールバルが立ち上がった。彼は何をした？
+https://enigmas.javaijafoi.dev/ja/riddle/the-shorter-line/
+
+### 一休さんの橋 (No. 2320, ネットの定番)
+ある村で、金持ちが小坊主の一休に自分の橋を渡らせまいと、「このはしわたるべからず」という立て札を立てた。一休は立て札に逆らわずに橋を渡りきり、金持ちは文句を言えなかった。どうやって？
+https://enigmas.javaijafoi.dev/ja/riddle/ikkyu-s-bridge/
+
+### ナスレッディンのトラ (No. 1603, ネットの定番)
+賢者ナスレッディンは、トラなど一度も出たことのない広場で、自分のまわりの地面にパンくずをまいていた。隣人がわけを尋ねると、その答えに隣人は言葉を失った。何と答えた？
+https://enigmas.javaijafoi.dev/ja/riddle/nasreddin-s-tigers/
+
+### 盗まれた手紙 (No. 2659, 物語からの翻案)
+ある大臣が都合の悪い手紙を盗んで隠した。警察は何か月も彼の家を捜索し、家具を分解し、クッションに針を刺し、床板を一枚一枚虫眼鏡で調べた。何も出ない。素人探偵が入ってきて、あたりを見回し、手紙を持って出ていった。どこにあった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-purloined-letter/
+
+### 国境の飛行機 (No. 6668, オリジナル)
+飛行機がブラジルとウルグアイの国境ちょうどに墜落した。生存者はどちらの国に埋葬される？
+https://enigmas.javaijafoi.dev/ja/riddle/the-plane-on-the-border/
+
+### 3つのスイッチ (No. 4999, ネットの定番)
+閉めきった部屋の外にスイッチが3つあり、そのうち1つだけが中の電球をつける。ドアから中は見えず、部屋に入れるのは1回だけ。正しいスイッチをどう見つける？
+https://enigmas.javaijafoi.dev/ja/riddle/the-three-switches/
+
+### ラベルの違う箱 (No. 2626, ネットの定番)
+3つの箱に「りんご」「みかん」「りんごとみかん」のラベルが貼ってある。ラベルはすべて間違っている。1つの箱から中を見ずに果物を1つだけ取り出して、3つの箱の中身を当てたい。どの箱から取る？
+https://enigmas.javaijafoi.dev/ja/riddle/the-mislabelled-boxes/
+
+### 盲人のちょうちん (No. 5599, ネットの定番)
+毎晩、目の見えない男が火のともったちょうちんを持って町を横切る。それで何かが見えるわけではない。なぜ持っている？
+https://enigmas.javaijafoi.dev/ja/riddle/the-blind-man-s-lantern/
+
+### 街灯の下の鍵 (No. 1447, ネットの定番)
+ナスレッディンが街灯の下で四つんばいになって何かを探していた。隣人が手伝おうと立ち止まった。「何をなくしたの？」「鍵だよ」「どこで？」「家の中で」。それでも二人は通りで探し続けた。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-key-under-the-streetlight/
+
+### ソロモンの裁き (No. 8512, ネットの定番)
+二人の女が同じ赤ん坊を取り合い、どちらも自分が母親だと誓った。王は剣を持ってこさせ、子どもを半分に切って一人に半分ずつ与えると告げた。そうして本当の母親を見抜いた。どうやって？
+https://enigmas.javaijafoi.dev/ja/riddle/the-judgement-of-solomon/
+
+### 船のはしご (No. 6196, ネットの定番)
+浮かんでいる船の側面に縄ばしごが下がっている。段は10段で、そのうち4段が水の下。潮は1時間に50センチ満ち、段の間隔は25センチ。2時間後、水の下にある段はいくつ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-ship-s-ladder/
+
+### 吠えなかった犬 (No. 3122, 物語からの翻案)
+ある夜、犬が見張る馬小屋から競走馬が盗まれたが、犬が吠えるのを聞いた者はいなかった。探偵は、犬が黙っていたことこそ犯人の証拠だと言った。どういうこと？
+https://enigmas.javaijafoi.dev/ja/riddle/the-dog-that-did-not-bark/
+
+### 見えない男 (No. 2917, 物語からの翻案)
+4人が建物の2つしかない入口を見張っていて、誰も入らなかったと誓った。それでも中で男が殺され、犯人は皆の目の前を歩いて出ていった。なぜ誰も彼を見なかった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-invisible-man/
+
+### 息子の写真 (No. 2055, ネットの定番)
+男が写真を指さして言った。「私には兄弟も姉妹もいないが、この男の父親は私の父の息子だ」。誰の写真？
+https://enigmas.javaijafoi.dev/ja/riddle/the-photo-of-the-son/
+
+## ファンタジーデッキ（SF・ファンタジー・超常）
+宇宙船、ロボット、ドラゴン、魔法、幽霊。各カードのバッジで SF、ファンタジー、超常のどれかがわかります。
+
+### 娘より若い (No. 3563, オリジナル)
+宇宙飛行士のテオが旅から帰ると、5歳で置いてきた娘のほうが彼より年上になっていた。誰も嘘をついていないし、メイクでもない。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/younger-than-his-daughter/
+
+### コピー完了 (No. 7952, オリジナル)
+画面に「転送は正常に完了しました」と表示された。まだ出発ブースにいたフリオは、ひざから崩れ落ちた。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/copy-complete/
+
+### 太陽を見ない十夜 (No. 9505, オリジナル)
+月面基地で、アイコは日の出を見ないまま十回続けて寝ては起きたが、何もおかしなことはなかった。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/ten-nights-without-sun/
+
+### 古いバックアップ (No. 6571, オリジナル)
+記憶のバックアップから復元されたマルタは、どこも悪くないまま目覚めた。夫は泣きながら彼女を抱きしめたが、彼女は見知らぬ人を見るように彼を見た。処置に失敗はなかった。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/old-backup/
+
+### 落ち続けた半年 (No. 9639, オリジナル)
+宇宙飛行士が半年のあいだ休みなく落ち続けたのに、けがもせず、地面にぶつかりもしなかった。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/six-months-of-falling/
+
+### 返された硬貨 (No. 6561, オリジナル)
+死者の川を渡るため、旅人は渡し守に硬貨を払った。渡し守は硬貨を返し、彼を家へ帰した。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-returned-coin/
+
+### 白紙の巻物 (No. 5186, オリジナル)
+王は敵国から白紙の巻物を受け取り、それで国を救った。どうやって？
+https://enigmas.javaijafoi.dev/ja/riddle/the-blank-scroll/
+
+### 存在しない村 (No. 3642, オリジナル)
+王室の地図職人は、自分の地図に実在しない村を描いた。何年もあと、ライバルの地図に同じ村を見つけた彼は、にっこりして衛兵を呼んだ。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-village-that-does-not-exist/
+
+### 兵士と生き物 (No. 8043, 物語からの翻案)
+敵意に満ちた惑星で、地球の兵士がひとり塹壕を守っている。こちらへ這ってくる生き物を見て、彼は撃った。近くで見て、その体に感じたのは嫌悪だった。青白い肌、腕が2本と脚が2本だけ。なぜそれが彼を打ちのめす？
+https://enigmas.javaijafoi.dev/ja/riddle/the-soldier-and-the-creature/
+
+### 誰もいない家 (No. 4345, 物語からの翻案)
+人のいない町で、スマートハウスはいつもの一日を続けている。家族を起こし、朝食を出し、誕生日を知らせ、詩を朗読する。外壁のペンキには、男、女、子ども二人の黒い影が浮かんでいる。彼らは誰で、なぜ家は動き続けるのか？
+https://enigmas.javaijafoi.dev/ja/riddle/the-house-with-nobody/
+
+### 九十億の名前 (No. 5708, 物語からの翻案)
+山の僧たちが、聖なる言語の文字の組み合わせをすべて書き出すためにコンピューターを借りた。ばかげていると思った西洋の技術者二人は、終わる前に立ち去ろうとする。山を下りる途中、二人は空を見上げて黙り込んだ。何を見た？
+https://enigmas.javaijafoi.dev/ja/riddle/the-nine-billion-names/
+
+### 夜が来るとき (No. 8216, 物語からの翻案)
+6つの太陽がある世界では、決して暗くならない。学者たちは夜が来ると警告するが、多くの人は笑う。夜が来ると、数時間のうちに群衆は狂い、町を焼き、恐怖に叫んだ。原因は？
+https://enigmas.javaijafoi.dev/ja/riddle/when-night-comes/
+
+### 月の信号 (No. 7616, 物語からの翻案)
+探検隊が月で、何百万年も前の水晶のピラミッドを見つけた。周囲には何も通さない力場がある。ついにそれを破ったとき、彼らは、それこそがピラミッドの待っていたことだと気づいた。何のためのものだった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-signal-on-the-moon/
+
+### 鼓動する心臓 (No. 3289, 物語からの翻案)
+騒音の通報を受けた三人の警官がある家を訪ねると、落ち着いた男がにこやかに迎え、座るよう勧めた。一時間話したあと、男は震えながら立ち上がり、罪を自白した。彼には何が聞こえていた？
+https://enigmas.javaijafoi.dev/ja/riddle/the-beating-heart/
+
+### 壁の中の叫び (No. 5132, 物語からの翻案)
+男はれんがの壁の向こうに犯罪を隠し、警察が何も見つけずに帰ろうとすると、得意げに杖で壁をたたいた。すると中から、子どもの泣き声のような恐ろしい叫びが返ってきた。叫んだのは何？
+https://enigmas.javaijafoi.dev/ja/riddle/the-cry-in-the-wall/
+
+### ドアをたたく音 (No. 3865, 物語からの翻案)
+地球最後の人間が、部屋にひとりで座っている。突然、ドアをノックする音がした。なぜそれが恐ろしい？
+https://enigmas.javaijafoi.dev/ja/riddle/the-knock-on-the-door/
+
+### コンピューターの答え (No. 6460, 物語からの翻案)
+ある文明がすべてのコンピューターをつないで一台の巨大な機械にし、最初の質問をした。「神は存在するか？」。機械が短い一文で答えると、質問した男は飛びのいてスイッチを切ろうとしたが、できなかった。答えは何？
+https://enigmas.javaijafoi.dev/ja/riddle/the-computer-s-answer/
+
+### 歩行者 (No. 9582, 物語からの翻案)
+未来の町で、男が夜、人のいない通りを歩いている。無人のパトカーが彼を止め、治療センターへ連れていった。彼の罪は何？
+https://enigmas.javaijafoi.dev/ja/riddle/the-pedestrian/
+
+### 自分自身の息子 (No. 2278, 物語からの翻案)
+ある男は、自分は自分自身の父であり、母であり、息子であり、娘だったと言う。狂っているわけでも嘘をついているわけでもない。どうしてそれが本当でありうる？
+https://enigmas.javaijafoi.dev/ja/riddle/his-own-son/
+
+### 消えたろうそく (No. 4384, オリジナル)
+宇宙ステーションで、宇宙飛行士がまわりに空気がたっぷりある場所でろうそくに火をつけた。炎は丸く青っぽくなり、すぐにひとりでに消えた。何が起きた？
+https://enigmas.javaijafoi.dev/ja/riddle/the-candle-that-went-out/
+
+### 2人の門番 (No. 1425, ネットの定番)
+洞窟に扉が2つある。1つは宝へ、もう1つはドラゴンへ続く。それぞれに門番がいる。一人は必ず本当のことを言い、もう一人は必ず嘘をつくが、どちらがどちらかはわからない。質問できるのは一人に一度だけ。何と聞く？
+https://enigmas.javaijafoi.dev/ja/riddle/the-two-guards/
+
+### 服も着ず裸でもなく (No. 8756, ネットの定番)
+王は粉屋の娘を呼び出し、服を着ても裸でもなく、歩きでも馬でもなく、昼でも夜でもなく来るよう命じた。娘はすべてやってのけた。どうやって？
+https://enigmas.javaijafoi.dev/ja/riddle/neither-dressed-nor-naked/
+
+## あそびデッキ（子ども向け）
+怖くない、軽くて楽しいなぞなぞ。子どもと一緒に（考えるのが好きな大人とも）。
+
+### ペンキ塗りと床 (No. 6475, オリジナル)
+トムは居間の床全体にペンキを塗り、塗り終わると窓から出るしかなかった。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-painter-and-the-floor/
+
+### サプライズ！ (No. 3504, オリジナル)
+レオは誰もいないはずの自宅から声が聞こえたので警察を呼んだ。警官が中に入ると、全員が拍手した。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/surprise/
+
+### 40歳で10回目 (No. 1834, オリジナル)
+トムは10回目の誕生日を祝った。彼は40歳だ。誰も嘘をついていない。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/ten-at-forty/
+
+### 白紙で満点 (No. 1185, オリジナル)
+ベアは白紙の答案を出して満点を取った。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/full-marks-for-a-blank-test/
+
+### 停電 (No. 5278, オリジナル)
+町じゅうが停電したとき、おばあちゃんだけは懐中電灯もろうそくもなしで本を読み続けた。どうやって？
+https://enigmas.javaijafoi.dev/ja/riddle/the-blackout/
+
+### 森に明かりなし (No. 7340, オリジナル)
+夜の森で道に迷ったニナは、わざと懐中電灯を消した。それで助かった。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/no-light-in-the-forest/
+
+### 影がない (No. 2576, オリジナル)
+正午、強い日ざしの中で、探検家は地面を見下ろしたが、自分の影が見えなかった。彼はほほえんだ。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/no-shadow/
+
+### 10階と7階のボタン (No. 6318, ネットの定番)
+10階に住む男がいる。毎日エレベーターで下の通りへ降りる。帰りは、雨の日は10階まで直行し、そうでない日は7階まで上がって残りを階段で上る。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/ten-floors-seven-buttons/
+
+### しゃっくり (No. 5063, ネットの定番)
+男がバーに入って水を一杯頼んだ。バーテンダーは水を出す代わりに、彼に銃を向けた。男は礼を言って出ていった。なぜ？
+https://enigmas.javaijafoi.dev/ja/riddle/the-hiccups/
+
+### 破産だ！ (No. 8649, ネットの定番)
+男が車を押してホテルまで行き、「破産だ！」と叫んだ。そんなに本物のお金を持っていたことはないが、その瞬間すべてを失った。どういうこと？
+https://enigmas.javaijafoi.dev/ja/riddle/i-m-bankrupt/
+
+### 左に3回 (No. 8312, ネットの定番)
+男が家を出て、左に3回曲がり、家に戻ってきた。そこではマスクをした2人の男が彼を待っていた。2人は誰？
+https://enigmas.javaijafoi.dev/ja/riddle/three-left-turns/
+
+### 象の重さ (No. 4149, ネットの定番)
+およそ1800年前の中国で、ある人が支配者に巨大な象を贈り、皆その重さを知りたがった。どんなはかりも象を載せられない。6歳の少年が、象を切り分けずに問題を解いた。どうやって？
+https://enigmas.javaijafoi.dev/ja/riddle/the-weight-of-the-elephant/
+
+### 割れたかめ (No. 3511, ネットの定番)
+子どもたちが庭で遊んでいると、一人の男の子が水でいっぱいの大きなかめに落ちた。ほかの子は大人を呼びに走った。一人だけ残ったが、友だちを引き上げるほど背も力もなかった。彼はどうやって友だちを助けた？
+https://enigmas.javaijafoi.dev/ja/riddle/the-broken-jar/
+
+### クマの色 (No. 6582, ネットの定番)
+探検家が南へ1km歩き、向きを変えて東へ1km、また向きを変えて北へ1km歩いた。ちょうど出発点に戻ると、クマがいた。クマは何色？
+https://enigmas.javaijafoi.dev/ja/riddle/the-colour-of-the-bear/
+
+### 双子ではない二人の息子 (No. 7038, ネットの定番)
+ある女性が同じ日に二人の息子を産んだ。父も母も同じなのに、二人は双子ではない。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/two-sons-but-not-twins/
+
+### 雨の中のはげ頭 (No. 7517, ネットの定番)
+二人の男が、傘も帽子もフードもなしに土砂降りの広場を横切ったが、頭の毛は一本も濡れなかった。どうして？
+https://enigmas.javaijafoi.dev/ja/riddle/bald-in-the-rain/
+
+### 屋根の上のおんどり (No. 9620, ネットの定番)
+おんどりが、両側に傾いた屋根のてっぺんでちょうど卵を産んだ。卵はどちら側に転がった？
+https://enigmas.javaijafoi.dev/ja/riddle/the-rooster-on-the-roof/
+
+### 煙の出ない列車 (No. 1362, ネットの定番)
+電車が時速100kmで北へ走っていて、南から強い風が吹いている。煙はどちらへ流れる？
+https://enigmas.javaijafoi.dev/ja/riddle/the-train-with-no-smoke/
+
+### 箱舟 (No. 7029, ネットの定番)
+モーセは箱舟に、それぞれの動物を何匹ずつ乗せた？
+https://enigmas.javaijafoi.dev/ja/riddle/the-ark/
+
+### 2枚の硬貨 (No. 7955, ネットの定番)
+合わせて30セントになる硬貨を2枚持っている。そのうち1枚は25セント硬貨ではない。2枚の硬貨は何？
+https://enigmas.javaijafoi.dev/ja/riddle/the-two-coins/

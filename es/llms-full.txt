@@ -1,0 +1,303 @@
+# Pico Enigmas: todas las situaciones
+
+> 72 acertijos de pensamiento lateral (https://enigmas.javaijafoi.dev/es/). Aquí solo aparece el frente de cada carta; las explicaciones quedan en el juego. Quien dirige solo responde sí, no o no importa.
+
+## Baraja Tinieblas (Fuerte)
+Historias fuertes: muertes extrañas, crímenes y tragedias. La familia de la sopa de albatros. Para adolescentes y adultos.
+
+### Ahogado en la arena (N.º 3333, Original)
+Un día sin una sola nube en el cielo, un hombre murió ahogado en medio del desierto. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/ahogado-en-la-arena/
+
+### Pila nueva (N.º 2155, Original)
+La sala estaba cerrada con llave desde 1994. Sin huellas y sin marcas en la puerta. Aun así, Marlene supo que alguien había entrado la semana pasada. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/pila-nueva/
+
+### Teclas cansadas (N.º 2455, Original)
+Sin ver a nadie teclear, el ladrón descubrió los cuatro números de la clave de la caja fuerte mirando solo el teclado. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/teclas-cansadas/
+
+### ¿Hay algún médico? (N.º 2007, Original)
+En un tren lleno alguien gritó: "¿Hay algún médico aquí?". El único médico a bordo lo oyó, no se levantó, y nadie lo culpó. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/hay-algun-medico/
+
+### Sopa de albatros (N.º 8514, Clásica de internet)
+Un hombre entra en un restaurante junto al mar y pide sopa de albatros. Prueba una cucharada, se queda callado, paga la cuenta y camina hasta el final del muelle, desde donde se tira al mar. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/sopa-de-albatros/
+
+### La mochila cerrada (N.º 7829, Clásica de internet)
+Encuentran a un hombre muerto en un campo abierto. No hay nadie cerca, ninguna señal de pelea, solo una mochila cerrada a su espalda. ¿Qué pasó?
+https://enigmas.javaijafoi.dev/es/acertijo/la-mochila-cerrada/
+
+### Después del funeral (N.º 5431, Clásica de internet)
+En un funeral, una mujer conoce a un hombre encantador, pero él se va sin dejar ningún contacto. Pocos días después, ella mata a su propia hermana. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/despues-del-funeral/
+
+### El disparo antes de cenar (N.º 9488, Clásica de internet)
+Un hombre dispara a su esposa, la sumerge en un líquido durante unos minutos y después la cuelga de una cuerda. Luego los dos salen del brazo a cenar, sonriendo. Nadie salió herido. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-disparo-antes-de-cenar/
+
+### El charco en el suelo (N.º 7914, Clásica de internet)
+Encuentran a un hombre ahorcado en medio de un almacén vacío. No hay silla, caja, escalera ni nada a lo que pudiera haberse subido. Solo un charco de agua en el suelo, justo bajo sus pies. ¿Cómo llegó ahí arriba?
+https://enigmas.javaijafoi.dev/es/acertijo/el-charco-en-el-suelo/
+
+### La leche nueva (N.º 7215, Original)
+Doña Cida vive sola, y solo ella tiene la llave de la casa. Antes de viajar un mes, vació la nevera. Al volver, la abrió, vio un cartón de leche que caducaba la semana siguiente y salió corriendo a llamar a la policía. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/la-leche-nueva/
+
+## Baraja Misterio (Adulto ligero)
+Situaciones cotidianas, tontas o ingeniosas, sin tragedias pesadas. Clásicos de pensamiento lateral y cuentos de sabiduría.
+
+### La cerilla en el desierto (N.º 3485, Clásica de internet)
+Encuentran a un hombre muerto en medio del desierto, completamente desnudo y con media cerilla en la mano cerrada. No hay huellas alrededor del cuerpo. ¿Qué pasó?
+https://enigmas.javaijafoi.dev/es/acertijo/la-cerilla-en-el-desierto/
+
+### El buzo en el bosque (N.º 1187, Clásica de internet)
+Después de un gran incendio, los bomberos encuentran a un hombre muerto en medio del bosque quemado. Lleva traje de neopreno, aletas y botella de aire. El mar más cercano está a kilómetros. ¿Cómo llegó allí?
+https://enigmas.javaijafoi.dev/es/acertijo/el-buzo-en-el-bosque/
+
+### El zumo helado (N.º 3538, Clásica de internet)
+En un picnic con calor, cuatro amigos bebieron zumo de la misma jarra, uno tras otro. El primero estaba bien; el último acabó en el hospital, envenenado. El zumo, la jarra y los vasos estaban limpios. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-zumo-helado/
+
+### El cirujano (N.º 3346, Clásica de internet)
+Un padre y su hijo sufren un accidente de coche. El padre muere en el acto. El niño, gravemente herido, es llevado al hospital, donde el cirujano de guardia lo mira y dice: "No puedo operar, este niño es mi hijo." ¿Cómo es posible?
+https://enigmas.javaijafoi.dev/es/acertijo/el-cirujano/
+
+### La carrera al revés (N.º 3467, Clásica de internet)
+Un viejo rey, para elegir entre sus dos hijos, anunció una carrera a caballo hasta la ciudad vecina: el último en llegar heredaría el trono. Los dos se quedaron quietos, nadie quería adelantarse. Un sabio les susurró tres palabras y salieron al galope. ¿Qué palabras fueron?
+https://enigmas.javaijafoi.dev/es/acertijo/la-carrera-al-reves/
+
+### El papel tragado (N.º 1941, Clásica de internet)
+Un rey decidió condenar a un prisionero que sabía inocente. Para parecer justo, le dejó sacar de una bolsa uno de dos papeles, "libre" o "muerte". Pero escribió "muerte" en los dos. El prisionero se dio cuenta, sacó un papel, se lo tragó y dijo: "Miren el que queda." ¿Por qué eso lo salvó?
+https://enigmas.javaijafoi.dev/es/acertijo/el-papel-tragado/
+
+### La línea más corta (N.º 2366, Clásica de internet)
+El emperador Akbar trazó una línea en el suelo de la corte y desafió a sus cortesanos: "Hagan que esta línea sea más corta sin borrarla ni tocarla." Nadie supo cómo, hasta que Birbal, el consejero más listo, se levantó. ¿Qué hizo?
+https://enigmas.javaijafoi.dev/es/acertijo/la-linea-mas-corta/
+
+### El puente de Ikkyu (N.º 2320, Clásica de internet)
+En una aldea japonesa, un hombre rico quiso impedir que el pequeño monje Ikkyu usara su puente y colgó un cartel: "Kono hashi wataru bekarazu". Ikkyu cruzó el puente entero sin desobedecer el cartel, y el rico no pudo quejarse. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-puente-de-ikkyu/
+
+### Los tigres de Nasreddín (N.º 1603, Clásica de internet)
+El sabio Nasreddín, en una plaza donde nunca hubo un solo tigre, tiraba migas de pan al suelo a su alrededor. Un vecino le preguntó por qué, y la respuesta lo dejó sin argumentos. ¿Cuál fue?
+https://enigmas.javaijafoi.dev/es/acertijo/los-tigres-de-nasreddin/
+
+### La carta robada (N.º 2659, Adaptada de un cuento)
+Un ministro roba una carta comprometedora y la esconde. La policía registra su piso durante meses: abre muebles, agujerea cojines, examina cada tabla del suelo con lupa. Nada. Un detective aficionado entra, mira alrededor y sale con la carta. ¿Dónde estaba?
+https://enigmas.javaijafoi.dev/es/acertijo/la-carta-robada/
+
+### El avión en la frontera (N.º 6668, Original)
+Un avión cae justo en la frontera entre Brasil y Uruguay. ¿En cuál de los dos países entierran a los supervivientes?
+https://enigmas.javaijafoi.dev/es/acertijo/el-avion-en-la-frontera/
+
+### Los tres interruptores (N.º 4999, Clásica de internet)
+Fuera de una habitación cerrada hay tres interruptores, y solo uno enciende la bombilla de dentro. No ves nada desde la puerta y solo puedes entrar una vez. ¿Cómo descubres cuál es el interruptor correcto?
+https://enigmas.javaijafoi.dev/es/acertijo/los-tres-interruptores/
+
+### Las cajas mal etiquetadas (N.º 2626, Clásica de internet)
+Tres cajas tienen etiquetas: "manzanas", "naranjas" y "manzanas y naranjas". Todas las etiquetas están mal. Puedes sacar una fruta de una sola caja, sin mirar dentro, para descubrir el contenido de las tres. ¿De qué caja la sacas?
+https://enigmas.javaijafoi.dev/es/acertijo/las-cajas-mal-etiquetadas/
+
+### El ciego del farol (N.º 5599, Clásica de internet)
+Cada noche un ciego cruza la ciudad llevando un farol encendido. No ve nada con él. ¿Por qué lo lleva?
+https://enigmas.javaijafoi.dev/es/acertijo/el-ciego-del-farol/
+
+### La llave bajo la farola (N.º 1447, Clásica de internet)
+Nasreddín gateaba por la calle, bajo una farola, buscando algo. Un vecino se paró a ayudar: "¿Qué perdiste?" "Mi llave." "¿Dónde?" "Dentro de casa." Aun así, los dos siguieron buscando en la calle. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/la-llave-bajo-la-farola/
+
+### El juicio de Salomón (N.º 8512, Clásica de internet)
+Dos mujeres se disputaban el mismo bebé, y cada una juraba ser la madre. El rey mandó traer una espada y anunció que partiría al niño por la mitad, una mitad para cada una. Así descubrió quién era la verdadera madre. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-juicio-de-salomon/
+
+### La escala del barco (N.º 6196, Clásica de internet)
+Un barco a flote tiene una escala de cuerda colgada del costado, con 10 peldaños, 4 de ellos bajo el agua. La marea sube 50 centímetros por hora y hay 25 centímetros entre peldaño y peldaño. Al cabo de dos horas, ¿cuántos peldaños estarán bajo el agua?
+https://enigmas.javaijafoi.dev/es/acertijo/la-escala-del-barco/
+
+### El perro que no ladró (N.º 3122, Adaptada de un cuento)
+Una noche robaron un caballo de carreras de un establo vigilado por un perro al que nadie oyó ladrar. El detective dijo que el silencio del perro era la prueba de quién había sido. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-perro-que-no-ladro/
+
+### El hombre invisible (N.º 2917, Adaptada de un cuento)
+Cuatro personas vigilaban las dos únicas entradas de un edificio y juraron que nadie entró. Aun así, mataron a un hombre dentro, y el asesino salió a la vista de todos. ¿Cómo es que nadie lo vio?
+https://enigmas.javaijafoi.dev/es/acertijo/el-hombre-invisible/
+
+### La foto del hijo (N.º 2055, Clásica de internet)
+Un hombre señala una foto y dice: "No tengo hermanos ni hermanas, pero el padre de este hombre es el hijo de mi padre." ¿De quién es la foto?
+https://enigmas.javaijafoi.dev/es/acertijo/la-foto-del-hijo/
+
+## Baraja Fantástico (Ciencia ficción, fantasía y sobrenatural)
+Naves, robots, dragones, magia y fantasmas. Cada carta lleva un sello que dice si es ciencia ficción, fantasía o sobrenatural.
+
+### Más joven que su hija (N.º 3563, Original)
+El astronauta Theo volvió de un viaje y su hija, a la que dejó con 5 años, era mayor que él. Nadie mintió ni usó maquillaje. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/mas-joven-que-su-hija/
+
+### Copia completada (N.º 7952, Original)
+La pantalla decía "Transporte completado con éxito". Julio, todavía en la cabina de salida, cayó de rodillas. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/copia-completada/
+
+### Diez noches sin sol (N.º 9505, Original)
+En la colonia lunar, Aiko durmió y despertó diez veces seguidas sin ver salir el sol, y todo era normal. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/diez-noches-sin-sol/
+
+### Copia de seguridad antigua (N.º 6571, Original)
+Tras ser restaurada a partir de una copia de seguridad de su memoria, Marta despertó perfecta. Su marido la abrazó llorando; ella lo miró como a un desconocido. Nada falló en el procedimiento. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/copia-de-seguridad-antigua/
+
+### Seis meses cayendo (N.º 9639, Original)
+Durante seis meses un astronauta cayó sin parar y nunca se hizo daño ni llegó al suelo. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/seis-meses-cayendo/
+
+### La moneda devuelta (N.º 6561, Original)
+Para cruzar el río de los muertos, el viajero pagó una moneda al barquero. El barquero se la devolvió y lo mandó de vuelta. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/la-moneda-devuelta/
+
+### El pergamino en blanco (N.º 5186, Original)
+El rey recibió del reino rival un pergamino en blanco y, con él, salvó su reino. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-pergamino-en-blanco/
+
+### El pueblo que no existe (N.º 3642, Original)
+El cartógrafo del reino dibujó en su mapa un pueblo que no existe. Años después vio el mismo pueblo en el mapa de un rival y llamó a los guardias, sonriendo. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/el-pueblo-que-no-existe/
+
+### El soldado y la criatura (N.º 8043, Adaptada de un cuento)
+Solo en un planeta hostil, un soldado terrícola vigila una trinchera. Al ver una criatura que se arrastra hacia él, dispara. Cuando la mira de cerca, lo que siente al ver su cuerpo es asco: piel pálida, solo dos brazos y dos piernas. ¿Por qué eso lo derrumba?
+https://enigmas.javaijafoi.dev/es/acertijo/el-soldado-y-la-criatura/
+
+### La casa sin nadie (N.º 4345, Adaptada de un cuento)
+En una ciudad desierta, una casa inteligente sigue con su día: despierta a la familia, sirve el desayuno, recuerda un cumpleaños, lee un poema en voz alta. En la pared exterior aparecen siluetas oscuras en la pintura: un hombre, una mujer y dos niños. ¿Quiénes son y por qué la casa sigue adelante?
+https://enigmas.javaijafoi.dev/es/acertijo/la-casa-sin-nadie/
+
+### Los nueve mil millones de nombres (N.º 5708, Adaptada de un cuento)
+Unos monjes de una montaña alquilan un ordenador para listar todas las combinaciones posibles de letras de una lengua sagrada. Dos técnicos occidentales, creyendo que es una tontería, intentan irse antes de que termine. Al bajar, miran al cielo y se quedan en silencio. ¿Qué vieron?
+https://enigmas.javaijafoi.dev/es/acertijo/los-nueve-mil-millones-de-nombres/
+
+### Cuando llega la noche (N.º 8216, Adaptada de un cuento)
+En un mundo con seis soles nunca oscurece. Unos sabios avisan de que llegará una noche, y mucha gente se burla. Cuando llega, en pocas horas multitudes enloquecen, queman ciudades y gritan de pánico. ¿Cuál era la causa?
+https://enigmas.javaijafoi.dev/es/acertijo/cuando-llega-la-noche/
+
+### La señal en la Luna (N.º 7616, Adaptada de un cuento)
+Unos exploradores encuentran en la Luna una pirámide de cristal de millones de años, rodeada por un campo de fuerza que nada atraviesa. Cuando por fin la rompen, se dan cuenta de que era justo lo que ella esperaba. ¿Para qué servía?
+https://enigmas.javaijafoi.dev/es/acertijo/la-senal-en-la-luna/
+
+### El corazón que late (N.º 3289, Adaptada de un cuento)
+Tres policías van a una casa tras una queja por ruido y encuentran a un hombre tranquilo, que los recibe sonriendo y los invita a sentarse. Charlan durante una hora, y entonces el hombre se levanta, temblando, y confiesa un crimen. ¿Qué estaba oyendo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-corazon-que-late/
+
+### El maullido en la pared (N.º 5132, Adaptada de un cuento)
+Un hombre esconde un crimen tras una pared de ladrillos y, cuando la policía se va sin encontrar nada, presume golpeando la pared con su bastón. En respuesta, se oye dentro un grito terrible, como el llanto de un niño. ¿Qué gritaba?
+https://enigmas.javaijafoi.dev/es/acertijo/el-maullido-en-la-pared/
+
+### Llaman a la puerta (N.º 3865, Adaptada de un cuento)
+El último ser humano de la Tierra está solo en una habitación. De repente, alguien llama a la puerta. ¿Por qué da miedo?
+https://enigmas.javaijafoi.dev/es/acertijo/llaman-a-la-puerta/
+
+### La respuesta del ordenador (N.º 6460, Adaptada de un cuento)
+Una civilización conecta todos sus ordenadores en una máquina gigante y hace la primera pregunta: "¿Existe Dios?". La máquina responde con una frase corta que hace que el hombre que preguntó salte hacia atrás e intente apagarla, sin éxito. ¿Cuál fue la respuesta?
+https://enigmas.javaijafoi.dev/es/acertijo/la-respuesta-del-ordenador/
+
+### El peatón (N.º 9582, Adaptada de un cuento)
+En una ciudad del futuro, un hombre camina de noche por las calles vacías. Un coche patrulla sin conductor lo detiene y lo lleva a un centro de tratamiento. ¿Cuál era su delito?
+https://enigmas.javaijafoi.dev/es/acertijo/el-peaton/
+
+### Hijo de sí mismo (N.º 2278, Adaptada de un cuento)
+Un hombre afirma que fue su propio padre, su propia madre, su propio hijo y su propia hija. No está loco ni miente. ¿Cómo puede ser verdad?
+https://enigmas.javaijafoi.dev/es/acertijo/hijo-de-si-mismo/
+
+### La vela que se apagó (N.º 4384, Original)
+En la estación espacial, el astronauta encendió una vela con mucho aire alrededor. La llama se volvió redonda y azulada y se apagó sola en un instante. ¿Qué pasó?
+https://enigmas.javaijafoi.dev/es/acertijo/la-vela-que-se-apago/
+
+### Los dos guardianes (N.º 1425, Clásica de internet)
+En una cueva hay dos puertas: una lleva al tesoro y la otra al dragón. Cada una tiene un guardián. Uno siempre dice la verdad y el otro siempre miente, pero no sabes cuál es cuál. Solo puedes hacer una pregunta, a uno de ellos. ¿Cuál?
+https://enigmas.javaijafoi.dev/es/acertijo/los-dos-guardianes/
+
+### Ni vestida ni desnuda (N.º 8756, Clásica de internet)
+Un rey mandó llamar a la hija del molinero y exigió que viniera ni vestida ni desnuda, ni a pie ni a caballo, ni de día ni de noche. Ella lo cumplió todo. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/ni-vestida-ni-desnuda/
+
+## Baraja Juego (Infantil)
+Acertijos ligeros y divertidos, sin sustos, para jugar con niños (y adultos a los que les gusta pensar).
+
+### El pintor y el suelo (N.º 6475, Original)
+Tomás pintó el suelo de todo el salón y, cuando terminó, tuvo que salir por la ventana. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/el-pintor-y-el-suelo/
+
+### ¡Sorpresa! (N.º 3504, Original)
+Leo oyó voces dentro de su casa vacía y llamó a la policía. Cuando los policías entraron, todos aplaudieron. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/sorpresa/
+
+### Diez años a los cuarenta (N.º 1834, Original)
+Tomás celebró su décimo cumpleaños y tiene 40 años. Nadie mintió. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/diez-anos-a-los-cuarenta/
+
+### Un diez en blanco (N.º 1185, Original)
+Bea entregó el examen en blanco y sacó un 10. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/un-diez-en-blanco/
+
+### El apagón (N.º 5278, Original)
+Cuando se fue la luz en toda la ciudad, solo la abuela siguió leyendo su libro, sin linterna ni vela. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-apagon/
+
+### Sin luz en el bosque (N.º 7340, Original)
+Perdida en el bosque de noche, Nina apagó la linterna a propósito y así se salvó. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/sin-luz-en-el-bosque/
+
+### Sin sombra (N.º 2576, Original)
+A mediodía, a pleno sol, el explorador miró al suelo y no vio su propia sombra. Sonrió. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/sin-sombra/
+
+### Diez pisos, siete botones (N.º 6318, Clásica de internet)
+Un hombre vive en el décimo piso. Cada día baja en ascensor hasta la calle. Al volver, los días de lluvia sube directo hasta el décimo; los demás días, sube hasta el séptimo y hace el resto a pie por la escalera. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/diez-pisos-siete-botones/
+
+### El hipo (N.º 5063, Clásica de internet)
+Un hombre entra en un bar y pide un vaso de agua. El camarero, en lugar de servirle, le apunta con un arma. El hombre le da las gracias y se va. ¿Por qué?
+https://enigmas.javaijafoi.dev/es/acertijo/el-hipo/
+
+### ¡Estoy en bancarrota! (N.º 8649, Clásica de internet)
+Un hombre empuja su coche hasta la puerta de un hotel y grita: "¡Estoy en bancarrota!". Nunca tuvo tanto dinero de verdad, pero en ese instante lo perdió todo. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/estoy-en-bancarrota/
+
+### Tres giros a la izquierda (N.º 8312, Clásica de internet)
+Un hombre sale de casa, gira tres veces a la izquierda y vuelve a casa. Allí encuentra a dos hombres con máscara esperándolo. ¿Quiénes son?
+https://enigmas.javaijafoi.dev/es/acertijo/tres-giros-a-la-izquierda/
+
+### El peso del elefante (N.º 4149, Clásica de internet)
+Hace casi 1.800 años, en China, alguien regaló al gobernante un elefante enorme, y todos quisieron saber cuánto pesaba. No había balanza que lo aguantara. Un niño de seis años resolvió el problema sin cortar ni dividir al animal. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-peso-del-elefante/
+
+### La tinaja rota (N.º 3511, Clásica de internet)
+Unos niños jugaban en el jardín cuando uno cayó dentro de una enorme tinaja llena de agua. Los demás salieron corriendo a llamar a los adultos. Uno se quedó, pero no tenía altura ni fuerza para sacar a su amigo. ¿Qué hizo para salvarlo?
+https://enigmas.javaijafoi.dev/es/acertijo/la-tinaja-rota/
+
+### El color del oso (N.º 6582, Clásica de internet)
+Un explorador camina 1 km hacia el sur, gira y camina 1 km hacia el este, gira otra vez y camina 1 km hacia el norte. Llega exactamente al punto de partida y ve un oso. ¿De qué color es el oso?
+https://enigmas.javaijafoi.dev/es/acertijo/el-color-del-oso/
+
+### Dos hijos, pero no gemelos (N.º 7038, Clásica de internet)
+Una mujer tuvo dos hijos el mismo día, del mismo padre y de la misma madre, pero no son gemelos. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/dos-hijos-pero-no-gemelos/
+
+### Calvos bajo la lluvia (N.º 7517, Clásica de internet)
+Dos hombres cruzan una plaza bajo una lluvia fuerte, sin paraguas, sin sombrero y sin capucha, y no se les moja ni un pelo. ¿Cómo?
+https://enigmas.javaijafoi.dev/es/acertijo/calvos-bajo-la-lluvia/
+
+### El gallo del tejado (N.º 9620, Clásica de internet)
+Un gallo puso un huevo justo en la cumbrera de un tejado a dos aguas. ¿Hacia qué lado rodó el huevo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-gallo-del-tejado/
+
+### El tren sin humo (N.º 1362, Clásica de internet)
+Un tren eléctrico va hacia el norte a 100 km por hora, con un viento fuerte que sopla del sur. ¿Hacia dónde va su humo?
+https://enigmas.javaijafoi.dev/es/acertijo/el-tren-sin-humo/
+
+### El arca (N.º 7029, Clásica de internet)
+¿Cuántos animales de cada especie llevó Moisés en el arca?
+https://enigmas.javaijafoi.dev/es/acertijo/el-arca/
+
+### Las dos monedas (N.º 7955, Clásica de internet)
+Tengo dos monedas que suman 30 céntimos. Una de ellas no es de 25 céntimos. ¿Qué monedas son?
+https://enigmas.javaijafoi.dev/es/acertijo/las-dos-monedas/

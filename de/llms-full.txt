@@ -1,0 +1,303 @@
+# Pico Enigmas: alle Situationen
+
+> 72 Querdenker-Rätsel (https://enigmas.javaijafoi.dev/de/). Hier steht nur die Vorderseite jeder Karte; die Lösungen bleiben im Spiel. Die Spielleitung antwortet nur mit Ja, Nein oder Unwichtig.
+
+## Deck Finsternis (Düster)
+Düstere Geschichten: seltsame Todesfälle, Verbrechen und Tragödien. Die Familie der Albatros-Suppe. Für Jugendliche und Erwachsene.
+
+### Ertrunken im Sand (Nr. 3333, Original)
+An einem Tag ohne eine einzige Wolke am Himmel ertrank ein Mann mitten in der Wüste. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/ertrunken-im-sand/
+
+### Neue Batterie (Nr. 2155, Original)
+Der Raum war seit 1994 verschlossen. Keine Fußspuren, keine Spuren an der Tür. Trotzdem wusste Marlene, dass letzte Woche jemand drin gewesen war. Woher?
+https://enigmas.javaijafoi.dev/de/raetsel/neue-batterie/
+
+### Müde Tasten (Nr. 2455, Original)
+Ohne jemanden tippen zu sehen, fand der Dieb die vier Ziffern des Tresorcodes heraus, nur durch einen Blick auf die Tastatur. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/mude-tasten/
+
+### Ist ein Arzt an Bord? (Nr. 2007, Original)
+In einem vollen Zug rief jemand: „Ist hier ein Arzt?“. Der einzige Arzt an Bord hörte es, stand nicht auf, und niemand machte ihm einen Vorwurf. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/ist-ein-arzt-an-bord/
+
+### Albatros-Suppe (Nr. 8514, Internet-Klassiker)
+Ein Mann betritt ein Restaurant am Meer und bestellt Albatros-Suppe. Er probiert einen Löffel, verstummt, bezahlt und geht ans Ende des Stegs, von wo er sich ins Meer stürzt. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/albatros-suppe/
+
+### Der geschlossene Rucksack (Nr. 7829, Internet-Klassiker)
+Auf einem offenen Feld wird ein Mann tot aufgefunden. Niemand ist in der Nähe, keine Kampfspuren, nur ein geschlossener Rucksack auf seinem Rücken. Was ist passiert?
+https://enigmas.javaijafoi.dev/de/raetsel/der-geschlossene-rucksack/
+
+### Nach der Beerdigung (Nr. 5431, Internet-Klassiker)
+Bei einer Beerdigung lernt eine Frau einen charmanten Mann kennen, doch er geht, ohne einen Kontakt zu hinterlassen. Wenige Tage später tötet sie ihre eigene Schwester. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/nach-der-beerdigung/
+
+### Der Schuss vor dem Abendessen (Nr. 9488, Internet-Klassiker)
+Ein Mann schießt auf seine Frau, taucht sie einige Minuten in eine Flüssigkeit und hängt sie dann an einer Leine auf. Danach gehen beide Arm in Arm lächelnd zum Abendessen. Niemand wurde verletzt. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/der-schuss-vor-dem-abendessen/
+
+### Die Pfütze auf dem Boden (Nr. 7914, Internet-Klassiker)
+Mitten in einer leeren Lagerhalle wird ein Mann erhängt aufgefunden. Kein Stuhl, keine Kiste, keine Leiter, nichts, worauf er hätte steigen können. Nur eine Wasserpfütze auf dem Boden, genau unter seinen Füßen. Wie kam er hinauf?
+https://enigmas.javaijafoi.dev/de/raetsel/die-pfutze-auf-dem-boden/
+
+### Die frische Milch (Nr. 7215, Original)
+Frau Cida lebt allein, und nur sie hat den Hausschlüssel. Vor einer einmonatigen Reise leerte sie den Kühlschrank. Bei der Rückkehr öffnete sie ihn, sah eine Packung Milch, die erst in der folgenden Woche ablief, und rannte hinaus, um die Polizei zu rufen. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/die-frische-milch/
+
+## Deck Mysterium (Leicht, für Erwachsene)
+Alltagssituationen, albern oder raffiniert, ohne schwere Tragödien. Klassiker des Querdenkens und Weisheitsgeschichten.
+
+### Das Streichholz in der Wüste (Nr. 3485, Internet-Klassiker)
+Mitten in der Wüste wird ein Mann tot aufgefunden, völlig nackt, mit einem halben Streichholz in der geschlossenen Hand. Um die Leiche gibt es keine Fußspuren. Was ist passiert?
+https://enigmas.javaijafoi.dev/de/raetsel/das-streichholz-in-der-wuste/
+
+### Der Taucher im Wald (Nr. 1187, Internet-Klassiker)
+Nach einem großen Waldbrand finden Feuerwehrleute mitten im verbrannten Wald einen toten Mann. Er trägt einen Taucheranzug, Flossen und eine Pressluftflasche. Das nächste Meer ist kilometerweit entfernt. Wie kam er dorthin?
+https://enigmas.javaijafoi.dev/de/raetsel/der-taucher-im-wald/
+
+### Der eisgekühlte Saft (Nr. 3538, Internet-Klassiker)
+Bei einem Picknick in der Hitze tranken vier Freunde nacheinander Saft aus demselben Krug. Dem Ersten ging es gut, der Letzte landete vergiftet im Krankenhaus. Saft, Krug und Gläser waren sauber. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/der-eisgekuhlte-saft/
+
+### Der Chirurg (Nr. 3346, Internet-Klassiker)
+Ein Vater und sein Sohn haben einen Autounfall. Der Vater stirbt sofort. Der schwer verletzte Junge kommt ins Krankenhaus, wo die diensthabende Person aus der Chirurgie ihn ansieht und sagt: „Ich kann nicht operieren, das ist mein Sohn.“ Wie ist das möglich?
+https://enigmas.javaijafoi.dev/de/raetsel/der-chirurg/
+
+### Das umgekehrte Rennen (Nr. 3467, Internet-Klassiker)
+Ein alter König kündigte, um zwischen seinen zwei Söhnen zu wählen, ein Pferderennen bis zur Nachbarstadt an: Wer als Letzter ankäme, sollte den Thron erben. Beide blieben stehen, keiner wollte vorne sein. Ein Weiser flüsterte ihnen zwei Wörter zu, und sie galoppierten los. Welche Wörter?
+https://enigmas.javaijafoi.dev/de/raetsel/das-umgekehrte-rennen/
+
+### Der verschluckte Zettel (Nr. 1941, Internet-Klassiker)
+Ein König wollte einen Gefangenen verurteilen, den er für unschuldig hielt. Um gerecht zu wirken, ließ er ihn einen von zwei Zetteln aus einem Beutel ziehen: „frei“ oder „Tod“. Doch er schrieb auf beide „Tod“. Der Gefangene ahnte es, zog einen Zettel, verschluckte ihn und sagte: „Seht euch den übrigen an.“ Warum rettete ihn das?
+https://enigmas.javaijafoi.dev/de/raetsel/der-verschluckte-zettel/
+
+### Die kürzere Linie (Nr. 2366, Internet-Klassiker)
+Kaiser Akbar zog eine Linie auf den Boden des Hofes und forderte die Höflinge heraus: „Macht diese Linie kürzer, ohne sie zu wischen oder zu berühren.“ Niemand wusste wie, bis Birbal, sein klügster Berater, aufstand. Was tat er?
+https://enigmas.javaijafoi.dev/de/raetsel/die-kurzere-linie/
+
+### Ikkyus Brücke (Nr. 2320, Internet-Klassiker)
+In einem japanischen Dorf wollte ein reicher Mann dem kleinen Mönch Ikkyu verbieten, seine Brücke zu benutzen, und hängte ein Schild auf: „Kono hashi wataru bekarazu“. Ikkyu überquerte die ganze Brücke, ohne dem Schild zu widersprechen, und der Reiche konnte sich nicht beschweren. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/ikkyus-brucke/
+
+### Nasreddins Tiger (Nr. 1603, Internet-Klassiker)
+Der weise Nasreddin streute auf einem Platz, auf dem es nie auch nur einen Tiger gab, Brotkrumen rings um sich. Ein Nachbar fragte warum, und die Antwort ließ ihn sprachlos zurück. Wie lautete sie?
+https://enigmas.javaijafoi.dev/de/raetsel/nasreddins-tiger/
+
+### Der entwendete Brief (Nr. 2659, Nach einer Erzählung)
+Ein Minister stiehlt einen kompromittierenden Brief und versteckt ihn. Die Polizei durchsucht monatelang seine Wohnung: öffnet Möbel, sticht Kissen auf, untersucht jede Diele mit der Lupe. Nichts. Ein Amateurdetektiv kommt herein, sieht sich um und geht mit dem Brief. Wo war er?
+https://enigmas.javaijafoi.dev/de/raetsel/der-entwendete-brief/
+
+### Das Flugzeug an der Grenze (Nr. 6668, Original)
+Ein Flugzeug stürzt genau auf der Grenze zwischen Brasilien und Uruguay ab. In welchem der beiden Länder werden die Überlebenden begraben?
+https://enigmas.javaijafoi.dev/de/raetsel/das-flugzeug-an-der-grenze/
+
+### Die drei Schalter (Nr. 4999, Internet-Klassiker)
+Vor einem geschlossenen Raum gibt es drei Schalter, und nur einer schaltet die Lampe drinnen ein. Durch die Tür sieht man nichts, und man darf den Raum nur einmal betreten. Wie findet man den richtigen Schalter?
+https://enigmas.javaijafoi.dev/de/raetsel/die-drei-schalter/
+
+### Die falsch beschrifteten Kisten (Nr. 2626, Internet-Klassiker)
+Drei Kisten sind beschriftet: „Äpfel“, „Orangen“ und „Äpfel und Orangen“. Alle Etiketten sind falsch. Du darfst aus nur einer Kiste eine Frucht nehmen, ohne hineinzuschauen, um den Inhalt aller drei herauszufinden. Aus welcher Kiste nimmst du sie?
+https://enigmas.javaijafoi.dev/de/raetsel/die-falsch-beschrifteten-kisten/
+
+### Der Blinde mit der Laterne (Nr. 5599, Internet-Klassiker)
+Jede Nacht durchquert ein Blinder die Stadt mit einer brennenden Laterne. Er sieht damit nichts. Warum trägt er sie?
+https://enigmas.javaijafoi.dev/de/raetsel/der-blinde-mit-der-laterne/
+
+### Der Schlüssel unter der Laterne (Nr. 1447, Internet-Klassiker)
+Nasreddin kroch auf der Straße unter einer Straßenlaterne herum und suchte etwas. Ein Nachbar half: „Was hast du verloren?“ „Meinen Schlüssel.“ „Wo?“ „Im Haus.“ Trotzdem suchten beide weiter auf der Straße. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/der-schlussel-unter-der-laterne/
+
+### Das Urteil Salomos (Nr. 8512, Internet-Klassiker)
+Zwei Frauen stritten um dasselbe Baby, und jede schwor, die Mutter zu sein. Der König ließ ein Schwert bringen und verkündete, er werde das Kind teilen, eine Hälfte für jede. So fand er heraus, wer die wahre Mutter war. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/das-urteil-salomos/
+
+### Die Strickleiter am Schiff (Nr. 6196, Internet-Klassiker)
+An der Bordwand eines schwimmenden Schiffes hängt eine Strickleiter mit 10 Sprossen, 4 davon unter Wasser. Die Flut steigt um 50 Zentimeter pro Stunde, und die Sprossen liegen 25 Zentimeter auseinander. Wie viele Sprossen sind nach zwei Stunden unter Wasser?
+https://enigmas.javaijafoi.dev/de/raetsel/die-strickleiter-am-schiff/
+
+### Der Hund, der nicht bellte (Nr. 3122, Nach einer Erzählung)
+In einer Nacht wurde ein Rennpferd aus einem Stall gestohlen, den ein Hund bewachte, den niemand bellen hörte. Der Detektiv sagte, das Schweigen des Hundes beweise, wer es war. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/der-hund-der-nicht-bellte/
+
+### Der unsichtbare Mann (Nr. 2917, Nach einer Erzählung)
+Vier Personen bewachten die einzigen zwei Eingänge eines Gebäudes und schworen, niemand sei hineingegangen. Trotzdem wurde drinnen ein Mann getötet, und der Mörder ging vor aller Augen hinaus. Wie konnte ihn niemand sehen?
+https://enigmas.javaijafoi.dev/de/raetsel/der-unsichtbare-mann/
+
+### Das Foto des Sohnes (Nr. 2055, Internet-Klassiker)
+Ein Mann zeigt auf ein Foto und sagt: „Ich habe weder Brüder noch Schwestern, aber der Vater dieses Mannes ist der Sohn meines Vaters.“ Wen zeigt das Foto?
+https://enigmas.javaijafoi.dev/de/raetsel/das-foto-des-sohnes/
+
+## Deck Fantastisch (Science-Fiction, Fantasy und Übernatürliches)
+Raumschiffe, Roboter, Drachen, Magie und Spuk. Jede Karte trägt ein Abzeichen: Science-Fiction, Fantasy oder Übernatürliches.
+
+### Jünger als seine Tochter (Nr. 3563, Original)
+Astronaut Theo kam von einer Reise zurück, und seine Tochter, die er mit 5 Jahren zurückgelassen hatte, war älter als er. Niemand hat gelogen oder Make-up benutzt. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/junger-als-seine-tochter/
+
+### Kopie abgeschlossen (Nr. 7952, Original)
+Auf dem Bildschirm stand „Transport erfolgreich abgeschlossen“. Julio, noch in der Abflugkabine, sank auf die Knie. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/kopie-abgeschlossen/
+
+### Zehn Nächte ohne Sonne (Nr. 9505, Original)
+In der Mondkolonie schlief Aiko zehnmal hintereinander ein und wachte auf, ohne die Sonne aufgehen zu sehen, und alles war normal. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/zehn-nachte-ohne-sonne/
+
+### Altes Backup (Nr. 6571, Original)
+Nach der Wiederherstellung aus einem Gedächtnis-Backup wachte Marta völlig gesund auf. Ihr Mann umarmte sie weinend; sie sah ihn an wie einen Fremden. Beim Eingriff ging nichts schief. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/altes-backup/
+
+### Sechs Monate im Fall (Nr. 9639, Original)
+Sechs Monate lang fiel ein Astronaut ununterbrochen, ohne sich je zu verletzen oder auf dem Boden aufzukommen. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/sechs-monate-im-fall/
+
+### Die zurückgegebene Münze (Nr. 6561, Original)
+Um den Fluss der Toten zu überqueren, gab der Reisende dem Fährmann eine Münze. Der Fährmann gab sie ihm zurück und schickte ihn heim. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/die-zuruckgegebene-munze/
+
+### Die leere Schriftrolle (Nr. 5186, Original)
+Der König erhielt vom feindlichen Reich eine leere Schriftrolle und rettete damit sein Reich. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/die-leere-schriftrolle/
+
+### Das Dorf, das es nicht gibt (Nr. 3642, Original)
+Der Kartograf des Reiches zeichnete ein Dorf in seine Karte, das es nicht gibt. Jahre später sah er dasselbe Dorf auf der Karte eines Rivalen und rief lächelnd die Wachen. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/das-dorf-das-es-nicht-gibt/
+
+### Der Soldat und die Kreatur (Nr. 8043, Nach einer Erzählung)
+Allein auf einem feindlichen Planeten bewacht ein Soldat von der Erde einen Schützengraben. Als er eine Kreatur auf sich zukriechen sieht, schießt er. Als er sie aus der Nähe betrachtet, empfindet er beim Anblick ihres Körpers Ekel: blasse Haut, nur zwei Arme und zwei Beine. Warum bricht ihn das?
+https://enigmas.javaijafoi.dev/de/raetsel/der-soldat-und-die-kreatur/
+
+### Das Haus ohne Menschen (Nr. 4345, Nach einer Erzählung)
+In einer menschenleeren Stadt geht ein smartes Haus seinem Tag nach: Es weckt die Familie, macht Frühstück, erinnert an einen Geburtstag, liest ein Gedicht vor. Auf der Außenwand zeichnen sich dunkle Silhouetten in der Farbe ab: ein Mann, eine Frau und zwei Kinder. Wer sind sie, und warum macht das Haus weiter?
+https://enigmas.javaijafoi.dev/de/raetsel/das-haus-ohne-menschen/
+
+### Die neun Milliarden Namen (Nr. 5708, Nach einer Erzählung)
+Mönche auf einem Berg mieten einen Computer, um alle möglichen Buchstabenkombinationen einer heiligen Sprache aufzulisten. Zwei westliche Techniker halten das für Unsinn und wollen vor dem Ende abreisen. Beim Abstieg blicken sie zum Himmel und verstummen. Was sahen sie?
+https://enigmas.javaijafoi.dev/de/raetsel/die-neun-milliarden-namen/
+
+### Wenn die Nacht kommt (Nr. 8216, Nach einer Erzählung)
+Auf einer Welt mit sechs Sonnen wird es nie dunkel. Gelehrte warnen, dass eine Nacht kommen wird, und viele spotten. Als sie kommt, werden binnen Stunden Menschenmassen wahnsinnig, brennen Städte nieder und schreien vor Angst. Was war der Grund?
+https://enigmas.javaijafoi.dev/de/raetsel/wenn-die-nacht-kommt/
+
+### Das Signal auf dem Mond (Nr. 7616, Nach einer Erzählung)
+Forscher finden auf dem Mond eine Millionen Jahre alte Kristallpyramide, umgeben von einem Kraftfeld, das nichts durchdringt. Als sie es endlich durchbrechen, merken sie, dass genau das erwartet wurde. Wozu diente sie?
+https://enigmas.javaijafoi.dev/de/raetsel/das-signal-auf-dem-mond/
+
+### Das schlagende Herz (Nr. 3289, Nach einer Erzählung)
+Drei Polizisten kommen nach einer Lärmbeschwerde zu einem Haus und treffen einen ruhigen Mann, der sie lächelnd hereinbittet. Sie reden eine Stunde, dann steht der Mann zitternd auf und gesteht ein Verbrechen. Was hörte er?
+https://enigmas.javaijafoi.dev/de/raetsel/das-schlagende-herz/
+
+### Der Schrei in der Wand (Nr. 5132, Nach einer Erzählung)
+Ein Mann verbirgt ein Verbrechen hinter einer Ziegelmauer, und als die Polizei unverrichteter Dinge gehen will, prahlt er und klopft mit dem Stock an die Wand. Als Antwort ertönt von drinnen ein schrecklicher Schrei, wie das Weinen eines Kindes. Was schrie da?
+https://enigmas.javaijafoi.dev/de/raetsel/der-schrei-in-der-wand/
+
+### Es klopft an der Tür (Nr. 3865, Nach einer Erzählung)
+Der letzte Mensch auf der Erde sitzt allein in einem Zimmer. Plötzlich klopft es an der Tür. Warum ist das unheimlich?
+https://enigmas.javaijafoi.dev/de/raetsel/es-klopft-an-der-tur/
+
+### Die Antwort des Computers (Nr. 6460, Nach einer Erzählung)
+Eine Zivilisation verbindet alle ihre Computer zu einer riesigen Maschine und stellt die erste Frage: „Gibt es einen Gott?“. Die Maschine antwortet mit einem kurzen Satz, bei dem der Fragende zurückspringt und versucht, sie abzuschalten, vergeblich. Wie lautete die Antwort?
+https://enigmas.javaijafoi.dev/de/raetsel/die-antwort-des-computers/
+
+### Der Fußgänger (Nr. 9582, Nach einer Erzählung)
+In einer Stadt der Zukunft geht ein Mann nachts durch leere Straßen. Ein fahrerloser Streifenwagen hält ihn an und bringt ihn in eine Behandlungsanstalt. Was war sein Verbrechen?
+https://enigmas.javaijafoi.dev/de/raetsel/der-fussganger/
+
+### Sein eigener Sohn (Nr. 2278, Nach einer Erzählung)
+Ein Mann behauptet, er sei sein eigener Vater, seine eigene Mutter, sein eigener Sohn und seine eigene Tochter gewesen. Er ist weder verrückt noch lügt er. Wie kann das stimmen?
+https://enigmas.javaijafoi.dev/de/raetsel/sein-eigener-sohn/
+
+### Die Kerze, die ausging (Nr. 4384, Original)
+Auf der Raumstation zündete der Astronaut eine Kerze an, mit viel Luft drumherum. Die Flamme wurde rund und bläulich und erlosch nach wenigen Augenblicken von selbst. Was war passiert?
+https://enigmas.javaijafoi.dev/de/raetsel/die-kerze-die-ausging/
+
+### Die zwei Wächter (Nr. 1425, Internet-Klassiker)
+In einer Höhle gibt es zwei Türen: Eine führt zum Schatz, die andere zum Drachen. Vor jeder steht ein Wächter. Einer sagt immer die Wahrheit, der andere lügt immer, aber du weißt nicht, wer wer ist. Du darfst nur eine Frage stellen, an einen von ihnen. Welche?
+https://enigmas.javaijafoi.dev/de/raetsel/die-zwei-wachter/
+
+### Weder bekleidet noch nackt (Nr. 8756, Internet-Klassiker)
+Ein König ließ die Müllerstochter rufen und verlangte, sie solle weder bekleidet noch nackt kommen, weder zu Fuß noch zu Pferd, weder bei Tag noch bei Nacht. Sie erfüllte alles. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/weder-bekleidet-noch-nackt/
+
+## Deck Spielplatz (Für Kinder)
+Leichte, lustige Rätsel ohne Grusel, zum Spielen mit Kindern (und Erwachsenen, die gern nachdenken).
+
+### Der Maler und der Boden (Nr. 6475, Original)
+Tom strich den Boden des ganzen Wohnzimmers und musste danach durchs Fenster hinaus. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/der-maler-und-der-boden/
+
+### Überraschung! (Nr. 3504, Original)
+Leo hörte Stimmen in seinem leeren Haus und rief die Polizei. Als die Beamten hineingingen, klatschten alle. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/uberraschung/
+
+### Zehn mit vierzig (Nr. 1834, Original)
+Thomas feierte seinen zehnten Geburtstag, und er ist 40 Jahre alt. Niemand hat gelogen. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/zehn-mit-vierzig/
+
+### Bestnote für ein leeres Blatt (Nr. 1185, Original)
+Bea gab ihre Prüfung leer ab und bekam die Bestnote. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/bestnote-fur-ein-leeres-blatt/
+
+### Der Stromausfall (Nr. 5278, Original)
+Als in der ganzen Stadt der Strom ausfiel, las nur Oma weiter in ihrem Buch, ohne Taschenlampe oder Kerze. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/der-stromausfall/
+
+### Kein Licht im Wald (Nr. 7340, Original)
+Nachts im Wald verirrt, schaltete Nina ihre Taschenlampe absichtlich aus, und genau so wurde sie gerettet. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/kein-licht-im-wald/
+
+### Ohne Schatten (Nr. 2576, Original)
+Mittags, in praller Sonne, sah der Forscher auf den Boden und konnte seinen Schatten nicht sehen. Er lächelte. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/ohne-schatten/
+
+### Zehn Stockwerke, sieben Knöpfe (Nr. 6318, Internet-Klassiker)
+Ein Mann wohnt im zehnten Stock. Jeden Tag fährt er mit dem Aufzug hinunter auf die Straße. Auf dem Rückweg fährt er an Regentagen direkt in den zehnten; an anderen Tagen bis in den siebten und geht den Rest zu Fuß über die Treppe. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/zehn-stockwerke-sieben-knopfe/
+
+### Der Schluckauf (Nr. 5063, Internet-Klassiker)
+Ein Mann betritt eine Bar und bittet um ein Glas Wasser. Statt ihn zu bedienen, richtet der Barkeeper eine Waffe auf ihn. Der Mann bedankt sich und geht. Warum?
+https://enigmas.javaijafoi.dev/de/raetsel/der-schluckauf/
+
+### Ich bin pleite! (Nr. 8649, Internet-Klassiker)
+Ein Mann schiebt sein Auto bis vor ein Hotel und ruft: „Ich bin pleite!“. Er hatte nie so viel echtes Geld, aber in diesem Moment verlor er alles. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/ich-bin-pleite/
+
+### Dreimal links abbiegen (Nr. 8312, Internet-Klassiker)
+Ein Mann verlässt sein Zuhause, biegt dreimal links ab und kommt wieder nach Hause. Dort warten zwei maskierte Männer auf ihn. Wer sind sie?
+https://enigmas.javaijafoi.dev/de/raetsel/dreimal-links-abbiegen/
+
+### Das Gewicht des Elefanten (Nr. 4149, Internet-Klassiker)
+Vor fast 1800 Jahren schenkte jemand in China dem Herrscher einen riesigen Elefanten, und alle wollten wissen, wie viel er wog. Keine Waage hielt ihn aus. Ein sechsjähriger Junge löste das Problem, ohne das Tier zu zerteilen. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/das-gewicht-des-elefanten/
+
+### Der zerbrochene Krug (Nr. 3511, Internet-Klassiker)
+Kinder spielten im Garten, als ein Junge in einen riesigen, mit Wasser gefüllten Krug fiel. Die anderen rannten los, um Erwachsene zu holen. Einer blieb, aber er war weder groß noch stark genug, um den Freund herauszuziehen. Was tat er, um ihn zu retten?
+https://enigmas.javaijafoi.dev/de/raetsel/der-zerbrochene-krug/
+
+### Die Farbe des Bären (Nr. 6582, Internet-Klassiker)
+Ein Forscher geht 1 km nach Süden, dreht sich und geht 1 km nach Osten, dreht sich wieder und geht 1 km nach Norden. Er kommt genau dort an, wo er losgegangen ist, und sieht einen Bären. Welche Farbe hat der Bär?
+https://enigmas.javaijafoi.dev/de/raetsel/die-farbe-des-baren/
+
+### Zwei Söhne, aber keine Zwillinge (Nr. 7038, Internet-Klassiker)
+Eine Frau bekam am selben Tag zwei Söhne, vom selben Vater und von derselben Mutter, aber sie sind keine Zwillinge. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/zwei-sohne-aber-keine-zwillinge/
+
+### Glatzen im Regen (Nr. 7517, Internet-Klassiker)
+Zwei Männer überqueren bei starkem Regen einen Platz, ohne Schirm, ohne Hut und ohne Kapuze, und kein einziges Haar auf ihrem Kopf wird nass. Wie?
+https://enigmas.javaijafoi.dev/de/raetsel/glatzen-im-regen/
+
+### Der Hahn auf dem Dach (Nr. 9620, Internet-Klassiker)
+Ein Hahn legte ein Ei genau auf den First eines Satteldachs. Auf welche Seite rollte das Ei?
+https://enigmas.javaijafoi.dev/de/raetsel/der-hahn-auf-dem-dach/
+
+### Der Zug ohne Rauch (Nr. 1362, Internet-Klassiker)
+Ein Elektrozug fährt mit 100 km/h nach Norden, bei starkem Wind aus Süden. In welche Richtung zieht sein Rauch?
+https://enigmas.javaijafoi.dev/de/raetsel/der-zug-ohne-rauch/
+
+### Die Arche (Nr. 7029, Internet-Klassiker)
+Wie viele Tiere jeder Art nahm Moses mit auf die Arche?
+https://enigmas.javaijafoi.dev/de/raetsel/die-arche/
+
+### Die zwei Münzen (Nr. 7955, Internet-Klassiker)
+Ich habe zwei Münzen, die zusammen 30 Cent ergeben. Eine davon ist keine 25-Cent-Münze. Welche Münzen sind es?
+https://enigmas.javaijafoi.dev/de/raetsel/die-zwei-munzen/

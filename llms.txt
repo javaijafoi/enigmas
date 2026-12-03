@@ -92,3 +92,14 @@ Sem cadastro. Notas e comentários são anônimos. Cada carta tem um selo de ori
 - [Texto completo das frentes](https://enigmas.javaijafoi.dev/llms-full.txt): todas as situações, por baralho, sem as explicações.
 - [Código](https://github.com/javaijafoi/enigmas): HTML e JavaScript puro, sem build.
 - [Portfólio do autor](https://javaijafoi.dev): outros projetos.
+
+## Outras línguas
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

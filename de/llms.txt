@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> Kartenspiel mit Querdenker-Rätseln im Browser: Vorne erzählt die Karte eine seltsame Situation, hinten steht die Lösung, und die Spielleitung antwortet nur mit Ja oder Nein. 72 Geschichten in vier Decks (36 Internet-Klassiker in eigenen Worten, 14 Adaptionen von Erzählungen, Büchern oder Filmen und 22 Originalgeschichten), mit Bewertungen, Kommentaren und Einsendungen, in zehn Sprachen. Gemacht von Peter (@javaijafoi), São Paulo, Brasilien.
+
+Ohne Anmeldung. Bewertungen und Kommentare sind anonym. Jede Karte hat ein Herkunfts-Abzeichen (Internet-Klassiker in eigenen Worten, nach einer Erzählung, original oder aus der Community). Namen, Texte und Grafik stammen aus keinem kommerziellen Spiel. Die Rätselseiten zeigen nur die Vorderseite; die Rückseite bleibt im Spiel.
+
+## So geht’s
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/de/): Deck wählen, Karte ziehen, Vorderseite im Vollbild zeigen und die Rückseite für sich behalten.
+- [Spielregeln](https://enigmas.javaijafoi.dev/de/spielregeln/): Regeln in vier Schritten.
+
+## Decks
+- [Finsternis (Düster)](https://enigmas.javaijafoi.dev/de/deck/finsternis/): Düstere Geschichten: seltsame Todesfälle, Verbrechen und Tragödien. Die Familie der Albatros-Suppe. Für Jugendliche und Erwachsene.
+- [Mysterium (Leicht, für Erwachsene)](https://enigmas.javaijafoi.dev/de/deck/mysterium/): Alltagssituationen, albern oder raffiniert, ohne schwere Tragödien. Klassiker des Querdenkens und Weisheitsgeschichten.
+- [Fantastisch (Science-Fiction, Fantasy und Übernatürliches)](https://enigmas.javaijafoi.dev/de/deck/fantastisch/): Raumschiffe, Roboter, Drachen, Magie und Spuk. Jede Karte trägt ein Abzeichen: Science-Fiction, Fantasy oder Übernatürliches.
+- [Spielplatz (Für Kinder)](https://enigmas.javaijafoi.dev/de/deck/spielplatz/): Leichte, lustige Rätsel ohne Grusel, zum Spielen mit Kindern (und Erwachsenen, die gern nachdenken).
+
+## Rätsel (nur die Situation, ohne Lösung)
+- [Ertrunken im Sand](https://enigmas.javaijafoi.dev/de/raetsel/ertrunken-im-sand/) (Nr. 3333, Kurzlink https://enigmas.javaijafoi.dev/de/3333)
+- [Neue Batterie](https://enigmas.javaijafoi.dev/de/raetsel/neue-batterie/) (Nr. 2155, Kurzlink https://enigmas.javaijafoi.dev/de/2155)
+- [Müde Tasten](https://enigmas.javaijafoi.dev/de/raetsel/mude-tasten/) (Nr. 2455, Kurzlink https://enigmas.javaijafoi.dev/de/2455)
+- [Ist ein Arzt an Bord?](https://enigmas.javaijafoi.dev/de/raetsel/ist-ein-arzt-an-bord/) (Nr. 2007, Kurzlink https://enigmas.javaijafoi.dev/de/2007)
+- [Das Streichholz in der Wüste](https://enigmas.javaijafoi.dev/de/raetsel/das-streichholz-in-der-wuste/) (Nr. 3485, Kurzlink https://enigmas.javaijafoi.dev/de/3485)
+- [Der Taucher im Wald](https://enigmas.javaijafoi.dev/de/raetsel/der-taucher-im-wald/) (Nr. 1187, Kurzlink https://enigmas.javaijafoi.dev/de/1187)
+- [Albatros-Suppe](https://enigmas.javaijafoi.dev/de/raetsel/albatros-suppe/) (Nr. 8514, Kurzlink https://enigmas.javaijafoi.dev/de/8514)
+- [Der geschlossene Rucksack](https://enigmas.javaijafoi.dev/de/raetsel/der-geschlossene-rucksack/) (Nr. 7829, Kurzlink https://enigmas.javaijafoi.dev/de/7829)
+- [Nach der Beerdigung](https://enigmas.javaijafoi.dev/de/raetsel/nach-der-beerdigung/) (Nr. 5431, Kurzlink https://enigmas.javaijafoi.dev/de/5431)
+- [Der eisgekühlte Saft](https://enigmas.javaijafoi.dev/de/raetsel/der-eisgekuhlte-saft/) (Nr. 3538, Kurzlink https://enigmas.javaijafoi.dev/de/3538)
+- [Der Chirurg](https://enigmas.javaijafoi.dev/de/raetsel/der-chirurg/) (Nr. 3346, Kurzlink https://enigmas.javaijafoi.dev/de/3346)
+- [Der Schuss vor dem Abendessen](https://enigmas.javaijafoi.dev/de/raetsel/der-schuss-vor-dem-abendessen/) (Nr. 9488, Kurzlink https://enigmas.javaijafoi.dev/de/9488)
+- [Jünger als seine Tochter](https://enigmas.javaijafoi.dev/de/raetsel/junger-als-seine-tochter/) (Nr. 3563, Kurzlink https://enigmas.javaijafoi.dev/de/3563)
+- [Kopie abgeschlossen](https://enigmas.javaijafoi.dev/de/raetsel/kopie-abgeschlossen/) (Nr. 7952, Kurzlink https://enigmas.javaijafoi.dev/de/7952)
+- [Zehn Nächte ohne Sonne](https://enigmas.javaijafoi.dev/de/raetsel/zehn-nachte-ohne-sonne/) (Nr. 9505, Kurzlink https://enigmas.javaijafoi.dev/de/9505)
+- [Altes Backup](https://enigmas.javaijafoi.dev/de/raetsel/altes-backup/) (Nr. 6571, Kurzlink https://enigmas.javaijafoi.dev/de/6571)
+- [Sechs Monate im Fall](https://enigmas.javaijafoi.dev/de/raetsel/sechs-monate-im-fall/) (Nr. 9639, Kurzlink https://enigmas.javaijafoi.dev/de/9639)
+- [Die zurückgegebene Münze](https://enigmas.javaijafoi.dev/de/raetsel/die-zuruckgegebene-munze/) (Nr. 6561, Kurzlink https://enigmas.javaijafoi.dev/de/6561)
+- [Die leere Schriftrolle](https://enigmas.javaijafoi.dev/de/raetsel/die-leere-schriftrolle/) (Nr. 5186, Kurzlink https://enigmas.javaijafoi.dev/de/5186)
+- [Das Dorf, das es nicht gibt](https://enigmas.javaijafoi.dev/de/raetsel/das-dorf-das-es-nicht-gibt/) (Nr. 3642, Kurzlink https://enigmas.javaijafoi.dev/de/3642)
+- [Das umgekehrte Rennen](https://enigmas.javaijafoi.dev/de/raetsel/das-umgekehrte-rennen/) (Nr. 3467, Kurzlink https://enigmas.javaijafoi.dev/de/3467)
+- [Der verschluckte Zettel](https://enigmas.javaijafoi.dev/de/raetsel/der-verschluckte-zettel/) (Nr. 1941, Kurzlink https://enigmas.javaijafoi.dev/de/1941)
+- [Die kürzere Linie](https://enigmas.javaijafoi.dev/de/raetsel/die-kurzere-linie/) (Nr. 2366, Kurzlink https://enigmas.javaijafoi.dev/de/2366)
+- [Ikkyus Brücke](https://enigmas.javaijafoi.dev/de/raetsel/ikkyus-brucke/) (Nr. 2320, Kurzlink https://enigmas.javaijafoi.dev/de/2320)
+- [Nasreddins Tiger](https://enigmas.javaijafoi.dev/de/raetsel/nasreddins-tiger/) (Nr. 1603, Kurzlink https://enigmas.javaijafoi.dev/de/1603)
+- [Der Maler und der Boden](https://enigmas.javaijafoi.dev/de/raetsel/der-maler-und-der-boden/) (Nr. 6475, Kurzlink https://enigmas.javaijafoi.dev/de/6475)
+- [Überraschung!](https://enigmas.javaijafoi.dev/de/raetsel/uberraschung/) (Nr. 3504, Kurzlink https://enigmas.javaijafoi.dev/de/3504)
+- [Zehn mit vierzig](https://enigmas.javaijafoi.dev/de/raetsel/zehn-mit-vierzig/) (Nr. 1834, Kurzlink https://enigmas.javaijafoi.dev/de/1834)
+- [Bestnote für ein leeres Blatt](https://enigmas.javaijafoi.dev/de/raetsel/bestnote-fur-ein-leeres-blatt/) (Nr. 1185, Kurzlink https://enigmas.javaijafoi.dev/de/1185)
+- [Der Stromausfall](https://enigmas.javaijafoi.dev/de/raetsel/der-stromausfall/) (Nr. 5278, Kurzlink https://enigmas.javaijafoi.dev/de/5278)
+- [Kein Licht im Wald](https://enigmas.javaijafoi.dev/de/raetsel/kein-licht-im-wald/) (Nr. 7340, Kurzlink https://enigmas.javaijafoi.dev/de/7340)
+- [Ohne Schatten](https://enigmas.javaijafoi.dev/de/raetsel/ohne-schatten/) (Nr. 2576, Kurzlink https://enigmas.javaijafoi.dev/de/2576)
+- [Zehn Stockwerke, sieben Knöpfe](https://enigmas.javaijafoi.dev/de/raetsel/zehn-stockwerke-sieben-knopfe/) (Nr. 6318, Kurzlink https://enigmas.javaijafoi.dev/de/6318)
+- [Der Schluckauf](https://enigmas.javaijafoi.dev/de/raetsel/der-schluckauf/) (Nr. 5063, Kurzlink https://enigmas.javaijafoi.dev/de/5063)
+- [Ich bin pleite!](https://enigmas.javaijafoi.dev/de/raetsel/ich-bin-pleite/) (Nr. 8649, Kurzlink https://enigmas.javaijafoi.dev/de/8649)
+- [Dreimal links abbiegen](https://enigmas.javaijafoi.dev/de/raetsel/dreimal-links-abbiegen/) (Nr. 8312, Kurzlink https://enigmas.javaijafoi.dev/de/8312)
+- [Das Gewicht des Elefanten](https://enigmas.javaijafoi.dev/de/raetsel/das-gewicht-des-elefanten/) (Nr. 4149, Kurzlink https://enigmas.javaijafoi.dev/de/4149)
+- [Der zerbrochene Krug](https://enigmas.javaijafoi.dev/de/raetsel/der-zerbrochene-krug/) (Nr. 3511, Kurzlink https://enigmas.javaijafoi.dev/de/3511)
+- [Die Farbe des Bären](https://enigmas.javaijafoi.dev/de/raetsel/die-farbe-des-baren/) (Nr. 6582, Kurzlink https://enigmas.javaijafoi.dev/de/6582)
+- [Zwei Söhne, aber keine Zwillinge](https://enigmas.javaijafoi.dev/de/raetsel/zwei-sohne-aber-keine-zwillinge/) (Nr. 7038, Kurzlink https://enigmas.javaijafoi.dev/de/7038)
+- [Glatzen im Regen](https://enigmas.javaijafoi.dev/de/raetsel/glatzen-im-regen/) (Nr. 7517, Kurzlink https://enigmas.javaijafoi.dev/de/7517)
+- [Der Soldat und die Kreatur](https://enigmas.javaijafoi.dev/de/raetsel/der-soldat-und-die-kreatur/) (Nr. 8043, Kurzlink https://enigmas.javaijafoi.dev/de/8043)
+- [Das Haus ohne Menschen](https://enigmas.javaijafoi.dev/de/raetsel/das-haus-ohne-menschen/) (Nr. 4345, Kurzlink https://enigmas.javaijafoi.dev/de/4345)
+- [Die neun Milliarden Namen](https://enigmas.javaijafoi.dev/de/raetsel/die-neun-milliarden-namen/) (Nr. 5708, Kurzlink https://enigmas.javaijafoi.dev/de/5708)
+- [Wenn die Nacht kommt](https://enigmas.javaijafoi.dev/de/raetsel/wenn-die-nacht-kommt/) (Nr. 8216, Kurzlink https://enigmas.javaijafoi.dev/de/8216)
+- [Das Signal auf dem Mond](https://enigmas.javaijafoi.dev/de/raetsel/das-signal-auf-dem-mond/) (Nr. 7616, Kurzlink https://enigmas.javaijafoi.dev/de/7616)
+- [Der entwendete Brief](https://enigmas.javaijafoi.dev/de/raetsel/der-entwendete-brief/) (Nr. 2659, Kurzlink https://enigmas.javaijafoi.dev/de/2659)
+- [Das schlagende Herz](https://enigmas.javaijafoi.dev/de/raetsel/das-schlagende-herz/) (Nr. 3289, Kurzlink https://enigmas.javaijafoi.dev/de/3289)
+- [Der Schrei in der Wand](https://enigmas.javaijafoi.dev/de/raetsel/der-schrei-in-der-wand/) (Nr. 5132, Kurzlink https://enigmas.javaijafoi.dev/de/5132)
+- [Es klopft an der Tür](https://enigmas.javaijafoi.dev/de/raetsel/es-klopft-an-der-tur/) (Nr. 3865, Kurzlink https://enigmas.javaijafoi.dev/de/3865)
+- [Die Antwort des Computers](https://enigmas.javaijafoi.dev/de/raetsel/die-antwort-des-computers/) (Nr. 6460, Kurzlink https://enigmas.javaijafoi.dev/de/6460)
+- [Der Fußgänger](https://enigmas.javaijafoi.dev/de/raetsel/der-fussganger/) (Nr. 9582, Kurzlink https://enigmas.javaijafoi.dev/de/9582)
+- [Sein eigener Sohn](https://enigmas.javaijafoi.dev/de/raetsel/sein-eigener-sohn/) (Nr. 2278, Kurzlink https://enigmas.javaijafoi.dev/de/2278)
+- [Die Pfütze auf dem Boden](https://enigmas.javaijafoi.dev/de/raetsel/die-pfutze-auf-dem-boden/) (Nr. 7914, Kurzlink https://enigmas.javaijafoi.dev/de/7914)
+- [Die frische Milch](https://enigmas.javaijafoi.dev/de/raetsel/die-frische-milch/) (Nr. 7215, Kurzlink https://enigmas.javaijafoi.dev/de/7215)
+- [Das Flugzeug an der Grenze](https://enigmas.javaijafoi.dev/de/raetsel/das-flugzeug-an-der-grenze/) (Nr. 6668, Kurzlink https://enigmas.javaijafoi.dev/de/6668)
+- [Die drei Schalter](https://enigmas.javaijafoi.dev/de/raetsel/die-drei-schalter/) (Nr. 4999, Kurzlink https://enigmas.javaijafoi.dev/de/4999)
+- [Die falsch beschrifteten Kisten](https://enigmas.javaijafoi.dev/de/raetsel/die-falsch-beschrifteten-kisten/) (Nr. 2626, Kurzlink https://enigmas.javaijafoi.dev/de/2626)
+- [Der Blinde mit der Laterne](https://enigmas.javaijafoi.dev/de/raetsel/der-blinde-mit-der-laterne/) (Nr. 5599, Kurzlink https://enigmas.javaijafoi.dev/de/5599)
+- [Der Schlüssel unter der Laterne](https://enigmas.javaijafoi.dev/de/raetsel/der-schlussel-unter-der-laterne/) (Nr. 1447, Kurzlink https://enigmas.javaijafoi.dev/de/1447)
+- [Das Urteil Salomos](https://enigmas.javaijafoi.dev/de/raetsel/das-urteil-salomos/) (Nr. 8512, Kurzlink https://enigmas.javaijafoi.dev/de/8512)
+- [Die Strickleiter am Schiff](https://enigmas.javaijafoi.dev/de/raetsel/die-strickleiter-am-schiff/) (Nr. 6196, Kurzlink https://enigmas.javaijafoi.dev/de/6196)
+- [Der Hund, der nicht bellte](https://enigmas.javaijafoi.dev/de/raetsel/der-hund-der-nicht-bellte/) (Nr. 3122, Kurzlink https://enigmas.javaijafoi.dev/de/3122)
+- [Der unsichtbare Mann](https://enigmas.javaijafoi.dev/de/raetsel/der-unsichtbare-mann/) (Nr. 2917, Kurzlink https://enigmas.javaijafoi.dev/de/2917)
+- [Das Foto des Sohnes](https://enigmas.javaijafoi.dev/de/raetsel/das-foto-des-sohnes/) (Nr. 2055, Kurzlink https://enigmas.javaijafoi.dev/de/2055)
+- [Der Hahn auf dem Dach](https://enigmas.javaijafoi.dev/de/raetsel/der-hahn-auf-dem-dach/) (Nr. 9620, Kurzlink https://enigmas.javaijafoi.dev/de/9620)
+- [Der Zug ohne Rauch](https://enigmas.javaijafoi.dev/de/raetsel/der-zug-ohne-rauch/) (Nr. 1362, Kurzlink https://enigmas.javaijafoi.dev/de/1362)
+- [Die Arche](https://enigmas.javaijafoi.dev/de/raetsel/die-arche/) (Nr. 7029, Kurzlink https://enigmas.javaijafoi.dev/de/7029)
+- [Die zwei Münzen](https://enigmas.javaijafoi.dev/de/raetsel/die-zwei-munzen/) (Nr. 7955, Kurzlink https://enigmas.javaijafoi.dev/de/7955)
+- [Die Kerze, die ausging](https://enigmas.javaijafoi.dev/de/raetsel/die-kerze-die-ausging/) (Nr. 4384, Kurzlink https://enigmas.javaijafoi.dev/de/4384)
+- [Die zwei Wächter](https://enigmas.javaijafoi.dev/de/raetsel/die-zwei-wachter/) (Nr. 1425, Kurzlink https://enigmas.javaijafoi.dev/de/1425)
+- [Weder bekleidet noch nackt](https://enigmas.javaijafoi.dev/de/raetsel/weder-bekleidet-noch-nackt/) (Nr. 8756, Kurzlink https://enigmas.javaijafoi.dev/de/8756)
+
+## Links
+- [Volltext der Vorderseiten](https://enigmas.javaijafoi.dev/de/llms-full.txt): alle Situationen nach Deck, ohne Lösungen.
+- [Code](https://github.com/javaijafoi/enigmas): reines HTML und JavaScript, ohne Build.
+- [Portfolio des Autors](https://javaijafoi.dev): weitere Projekte.
+
+## Andere Sprachen
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> Jeu de cartes d’énigmes de pensée latérale dans le navigateur : le recto raconte une situation étrange, le verso garde l’explication, et le meneur ne répond que par oui ou non. 72 histoires en quatre paquets (36 classiques d’Internet racontées avec nos propres mots, 14 adaptées de nouvelles, de livres ou de films et 22 originales), avec notes, commentaires et envoi d’histoires, en dix langues. Créé par Peter (@javaijafoi), São Paulo, Brésil.
+
+Sans inscription. Notes et commentaires anonymes. Chaque carte a un badge d’origine (classique d’Internet racontée avec nos propres mots, adaptée d’un récit, originale ou de la communauté). Noms, textes et illustrations ne proviennent d’aucun jeu commercial. Les pages des énigmes ne montrent que le recto ; le verso reste dans le jeu.
+
+## Utilisation
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/fr/): choisissez un paquet, tirez une carte, montrez le recto en plein écran et gardez le verso.
+- [Comment jouer](https://enigmas.javaijafoi.dev/fr/comment-jouer/): règles en quatre étapes.
+
+## Paquets
+- [Ténèbres (Sombre)](https://enigmas.javaijafoi.dev/fr/paquet/tenebres/): Histoires sombres : morts étranges, crimes et tragédies. La famille de la soupe d’albatros. Pour ados et adultes.
+- [Mystère (Adulte léger)](https://enigmas.javaijafoi.dev/fr/paquet/mystere/): Situations du quotidien, absurdes ou astucieuses, sans grande tragédie. Classiques de la pensée latérale et contes de sagesse.
+- [Fantastique (Science-fiction, fantasy et surnaturel)](https://enigmas.javaijafoi.dev/fr/paquet/fantastique/): Vaisseaux, robots, dragons, magie et fantômes. Chaque carte porte un badge : science-fiction, fantasy ou surnaturel.
+- [Récré (Enfants)](https://enigmas.javaijafoi.dev/fr/paquet/recre/): Énigmes légères et drôles, sans frayeur, à jouer avec les enfants (et les adultes qui aiment réfléchir).
+
+## Énigmes (situation seule, sans l’explication)
+- [Noyé dans le sable](https://enigmas.javaijafoi.dev/fr/enigme/noye-dans-le-sable/) (n° 3333, lien court https://enigmas.javaijafoi.dev/fr/3333)
+- [Pile neuve](https://enigmas.javaijafoi.dev/fr/enigme/pile-neuve/) (n° 2155, lien court https://enigmas.javaijafoi.dev/fr/2155)
+- [Touches usées](https://enigmas.javaijafoi.dev/fr/enigme/touches-usees/) (n° 2455, lien court https://enigmas.javaijafoi.dev/fr/2455)
+- [Y a-t-il un médecin ?](https://enigmas.javaijafoi.dev/fr/enigme/y-a-t-il-un-medecin/) (n° 2007, lien court https://enigmas.javaijafoi.dev/fr/2007)
+- [L’allumette dans le désert](https://enigmas.javaijafoi.dev/fr/enigme/l-allumette-dans-le-desert/) (n° 3485, lien court https://enigmas.javaijafoi.dev/fr/3485)
+- [Le plongeur dans la forêt](https://enigmas.javaijafoi.dev/fr/enigme/le-plongeur-dans-la-foret/) (n° 1187, lien court https://enigmas.javaijafoi.dev/fr/1187)
+- [La soupe d’albatros](https://enigmas.javaijafoi.dev/fr/enigme/la-soupe-d-albatros/) (n° 8514, lien court https://enigmas.javaijafoi.dev/fr/8514)
+- [Le sac fermé](https://enigmas.javaijafoi.dev/fr/enigme/le-sac-ferme/) (n° 7829, lien court https://enigmas.javaijafoi.dev/fr/7829)
+- [Après l’enterrement](https://enigmas.javaijafoi.dev/fr/enigme/apres-l-enterrement/) (n° 5431, lien court https://enigmas.javaijafoi.dev/fr/5431)
+- [Le jus glacé](https://enigmas.javaijafoi.dev/fr/enigme/le-jus-glace/) (n° 3538, lien court https://enigmas.javaijafoi.dev/fr/3538)
+- [Le chirurgien](https://enigmas.javaijafoi.dev/fr/enigme/le-chirurgien/) (n° 3346, lien court https://enigmas.javaijafoi.dev/fr/3346)
+- [Le tir avant le dîner](https://enigmas.javaijafoi.dev/fr/enigme/le-tir-avant-le-diner/) (n° 9488, lien court https://enigmas.javaijafoi.dev/fr/9488)
+- [Plus jeune que sa fille](https://enigmas.javaijafoi.dev/fr/enigme/plus-jeune-que-sa-fille/) (n° 3563, lien court https://enigmas.javaijafoi.dev/fr/3563)
+- [Copie terminée](https://enigmas.javaijafoi.dev/fr/enigme/copie-terminee/) (n° 7952, lien court https://enigmas.javaijafoi.dev/fr/7952)
+- [Dix nuits sans soleil](https://enigmas.javaijafoi.dev/fr/enigme/dix-nuits-sans-soleil/) (n° 9505, lien court https://enigmas.javaijafoi.dev/fr/9505)
+- [Vieille sauvegarde](https://enigmas.javaijafoi.dev/fr/enigme/vieille-sauvegarde/) (n° 6571, lien court https://enigmas.javaijafoi.dev/fr/6571)
+- [Six mois de chute](https://enigmas.javaijafoi.dev/fr/enigme/six-mois-de-chute/) (n° 9639, lien court https://enigmas.javaijafoi.dev/fr/9639)
+- [La pièce rendue](https://enigmas.javaijafoi.dev/fr/enigme/la-piece-rendue/) (n° 6561, lien court https://enigmas.javaijafoi.dev/fr/6561)
+- [Le parchemin blanc](https://enigmas.javaijafoi.dev/fr/enigme/le-parchemin-blanc/) (n° 5186, lien court https://enigmas.javaijafoi.dev/fr/5186)
+- [Le village qui n’existe pas](https://enigmas.javaijafoi.dev/fr/enigme/le-village-qui-n-existe-pas/) (n° 3642, lien court https://enigmas.javaijafoi.dev/fr/3642)
+- [La course à l’envers](https://enigmas.javaijafoi.dev/fr/enigme/la-course-a-l-envers/) (n° 3467, lien court https://enigmas.javaijafoi.dev/fr/3467)
+- [Le papier avalé](https://enigmas.javaijafoi.dev/fr/enigme/le-papier-avale/) (n° 1941, lien court https://enigmas.javaijafoi.dev/fr/1941)
+- [La ligne plus courte](https://enigmas.javaijafoi.dev/fr/enigme/la-ligne-plus-courte/) (n° 2366, lien court https://enigmas.javaijafoi.dev/fr/2366)
+- [Le pont d’Ikkyu](https://enigmas.javaijafoi.dev/fr/enigme/le-pont-d-ikkyu/) (n° 2320, lien court https://enigmas.javaijafoi.dev/fr/2320)
+- [Les tigres de Nasreddin](https://enigmas.javaijafoi.dev/fr/enigme/les-tigres-de-nasreddin/) (n° 1603, lien court https://enigmas.javaijafoi.dev/fr/1603)
+- [Le peintre et le sol](https://enigmas.javaijafoi.dev/fr/enigme/le-peintre-et-le-sol/) (n° 6475, lien court https://enigmas.javaijafoi.dev/fr/6475)
+- [Surprise !](https://enigmas.javaijafoi.dev/fr/enigme/surprise/) (n° 3504, lien court https://enigmas.javaijafoi.dev/fr/3504)
+- [Dix ans à quarante ans](https://enigmas.javaijafoi.dev/fr/enigme/dix-ans-a-quarante-ans/) (n° 1834, lien court https://enigmas.javaijafoi.dev/fr/1834)
+- [Copie blanche, note parfaite](https://enigmas.javaijafoi.dev/fr/enigme/copie-blanche-note-parfaite/) (n° 1185, lien court https://enigmas.javaijafoi.dev/fr/1185)
+- [La panne de courant](https://enigmas.javaijafoi.dev/fr/enigme/la-panne-de-courant/) (n° 5278, lien court https://enigmas.javaijafoi.dev/fr/5278)
+- [Sans lumière dans la forêt](https://enigmas.javaijafoi.dev/fr/enigme/sans-lumiere-dans-la-foret/) (n° 7340, lien court https://enigmas.javaijafoi.dev/fr/7340)
+- [Sans ombre](https://enigmas.javaijafoi.dev/fr/enigme/sans-ombre/) (n° 2576, lien court https://enigmas.javaijafoi.dev/fr/2576)
+- [Dix étages, sept boutons](https://enigmas.javaijafoi.dev/fr/enigme/dix-etages-sept-boutons/) (n° 6318, lien court https://enigmas.javaijafoi.dev/fr/6318)
+- [Le hoquet](https://enigmas.javaijafoi.dev/fr/enigme/le-hoquet/) (n° 5063, lien court https://enigmas.javaijafoi.dev/fr/5063)
+- [Je suis ruiné !](https://enigmas.javaijafoi.dev/fr/enigme/je-suis-ruine/) (n° 8649, lien court https://enigmas.javaijafoi.dev/fr/8649)
+- [Trois virages à gauche](https://enigmas.javaijafoi.dev/fr/enigme/trois-virages-a-gauche/) (n° 8312, lien court https://enigmas.javaijafoi.dev/fr/8312)
+- [Le poids de l’éléphant](https://enigmas.javaijafoi.dev/fr/enigme/le-poids-de-l-elephant/) (n° 4149, lien court https://enigmas.javaijafoi.dev/fr/4149)
+- [La jarre brisée](https://enigmas.javaijafoi.dev/fr/enigme/la-jarre-brisee/) (n° 3511, lien court https://enigmas.javaijafoi.dev/fr/3511)
+- [La couleur de l’ours](https://enigmas.javaijafoi.dev/fr/enigme/la-couleur-de-l-ours/) (n° 6582, lien court https://enigmas.javaijafoi.dev/fr/6582)
+- [Deux fils, mais pas jumeaux](https://enigmas.javaijafoi.dev/fr/enigme/deux-fils-mais-pas-jumeaux/) (n° 7038, lien court https://enigmas.javaijafoi.dev/fr/7038)
+- [Chauves sous la pluie](https://enigmas.javaijafoi.dev/fr/enigme/chauves-sous-la-pluie/) (n° 7517, lien court https://enigmas.javaijafoi.dev/fr/7517)
+- [Le soldat et la créature](https://enigmas.javaijafoi.dev/fr/enigme/le-soldat-et-la-creature/) (n° 8043, lien court https://enigmas.javaijafoi.dev/fr/8043)
+- [La maison sans personne](https://enigmas.javaijafoi.dev/fr/enigme/la-maison-sans-personne/) (n° 4345, lien court https://enigmas.javaijafoi.dev/fr/4345)
+- [Les neuf milliards de noms](https://enigmas.javaijafoi.dev/fr/enigme/les-neuf-milliards-de-noms/) (n° 5708, lien court https://enigmas.javaijafoi.dev/fr/5708)
+- [Quand vient la nuit](https://enigmas.javaijafoi.dev/fr/enigme/quand-vient-la-nuit/) (n° 8216, lien court https://enigmas.javaijafoi.dev/fr/8216)
+- [Le signal sur la Lune](https://enigmas.javaijafoi.dev/fr/enigme/le-signal-sur-la-lune/) (n° 7616, lien court https://enigmas.javaijafoi.dev/fr/7616)
+- [La lettre volée](https://enigmas.javaijafoi.dev/fr/enigme/la-lettre-volee/) (n° 2659, lien court https://enigmas.javaijafoi.dev/fr/2659)
+- [Le cœur qui bat](https://enigmas.javaijafoi.dev/fr/enigme/le-c-ur-qui-bat/) (n° 3289, lien court https://enigmas.javaijafoi.dev/fr/3289)
+- [Le cri dans le mur](https://enigmas.javaijafoi.dev/fr/enigme/le-cri-dans-le-mur/) (n° 5132, lien court https://enigmas.javaijafoi.dev/fr/5132)
+- [On frappe à la porte](https://enigmas.javaijafoi.dev/fr/enigme/on-frappe-a-la-porte/) (n° 3865, lien court https://enigmas.javaijafoi.dev/fr/3865)
+- [La réponse de l’ordinateur](https://enigmas.javaijafoi.dev/fr/enigme/la-reponse-de-l-ordinateur/) (n° 6460, lien court https://enigmas.javaijafoi.dev/fr/6460)
+- [Le piéton](https://enigmas.javaijafoi.dev/fr/enigme/le-pieton/) (n° 9582, lien court https://enigmas.javaijafoi.dev/fr/9582)
+- [Fils de lui-même](https://enigmas.javaijafoi.dev/fr/enigme/fils-de-lui-meme/) (n° 2278, lien court https://enigmas.javaijafoi.dev/fr/2278)
+- [La flaque au sol](https://enigmas.javaijafoi.dev/fr/enigme/la-flaque-au-sol/) (n° 7914, lien court https://enigmas.javaijafoi.dev/fr/7914)
+- [Le lait frais](https://enigmas.javaijafoi.dev/fr/enigme/le-lait-frais/) (n° 7215, lien court https://enigmas.javaijafoi.dev/fr/7215)
+- [L’avion à la frontière](https://enigmas.javaijafoi.dev/fr/enigme/l-avion-a-la-frontiere/) (n° 6668, lien court https://enigmas.javaijafoi.dev/fr/6668)
+- [Les trois interrupteurs](https://enigmas.javaijafoi.dev/fr/enigme/les-trois-interrupteurs/) (n° 4999, lien court https://enigmas.javaijafoi.dev/fr/4999)
+- [Les boîtes mal étiquetées](https://enigmas.javaijafoi.dev/fr/enigme/les-boites-mal-etiquetees/) (n° 2626, lien court https://enigmas.javaijafoi.dev/fr/2626)
+- [L’aveugle à la lanterne](https://enigmas.javaijafoi.dev/fr/enigme/l-aveugle-a-la-lanterne/) (n° 5599, lien court https://enigmas.javaijafoi.dev/fr/5599)
+- [La clé sous le réverbère](https://enigmas.javaijafoi.dev/fr/enigme/la-cle-sous-le-reverbere/) (n° 1447, lien court https://enigmas.javaijafoi.dev/fr/1447)
+- [Le jugement de Salomon](https://enigmas.javaijafoi.dev/fr/enigme/le-jugement-de-salomon/) (n° 8512, lien court https://enigmas.javaijafoi.dev/fr/8512)
+- [L’échelle du navire](https://enigmas.javaijafoi.dev/fr/enigme/l-echelle-du-navire/) (n° 6196, lien court https://enigmas.javaijafoi.dev/fr/6196)
+- [Le chien qui n’a pas aboyé](https://enigmas.javaijafoi.dev/fr/enigme/le-chien-qui-n-a-pas-aboye/) (n° 3122, lien court https://enigmas.javaijafoi.dev/fr/3122)
+- [L’homme invisible](https://enigmas.javaijafoi.dev/fr/enigme/l-homme-invisible/) (n° 2917, lien court https://enigmas.javaijafoi.dev/fr/2917)
+- [La photo du fils](https://enigmas.javaijafoi.dev/fr/enigme/la-photo-du-fils/) (n° 2055, lien court https://enigmas.javaijafoi.dev/fr/2055)
+- [Le coq sur le toit](https://enigmas.javaijafoi.dev/fr/enigme/le-coq-sur-le-toit/) (n° 9620, lien court https://enigmas.javaijafoi.dev/fr/9620)
+- [Le train sans fumée](https://enigmas.javaijafoi.dev/fr/enigme/le-train-sans-fumee/) (n° 1362, lien court https://enigmas.javaijafoi.dev/fr/1362)
+- [L’arche](https://enigmas.javaijafoi.dev/fr/enigme/l-arche/) (n° 7029, lien court https://enigmas.javaijafoi.dev/fr/7029)
+- [Les deux pièces](https://enigmas.javaijafoi.dev/fr/enigme/les-deux-pieces/) (n° 7955, lien court https://enigmas.javaijafoi.dev/fr/7955)
+- [La bougie qui s’est éteinte](https://enigmas.javaijafoi.dev/fr/enigme/la-bougie-qui-s-est-eteinte/) (n° 4384, lien court https://enigmas.javaijafoi.dev/fr/4384)
+- [Les deux gardiens](https://enigmas.javaijafoi.dev/fr/enigme/les-deux-gardiens/) (n° 1425, lien court https://enigmas.javaijafoi.dev/fr/1425)
+- [Ni habillée ni nue](https://enigmas.javaijafoi.dev/fr/enigme/ni-habillee-ni-nue/) (n° 8756, lien court https://enigmas.javaijafoi.dev/fr/8756)
+
+## Liens
+- [Texte complet des rectos](https://enigmas.javaijafoi.dev/fr/llms-full.txt): toutes les situations, par paquet, sans les explications.
+- [Code](https://github.com/javaijafoi/enigmas): HTML et JavaScript purs, sans compilation.
+- [Portfolio de l’auteur](https://javaijafoi.dev): autres projets.
+
+## Autres langues
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> लैटरल थिंकिंग पहेलियों का ब्राउज़र कार्ड गेम: कार्ड के सामने एक अजीब स्थिति, पीछे उसका जवाब, और खेल चलाने वाला सिर्फ़ हाँ या ना कहता है। चार गड्डियों में 72 कहानियाँ (36 इंटरनेट क्लासिक अपने शब्दों में, 14 किसी कहानी, किताब या फ़िल्म से रूपांतरित और 22 मौलिक), रेटिंग, टिप्पणियों और कहानी भेजने की सुविधा के साथ, दस भाषाओं में। Peter (@javaijafoi), साओ पाउलो, ब्राज़ील द्वारा बनाया गया।
+
+कोई साइन-अप नहीं। रेटिंग और टिप्पणियाँ गुमनाम हैं। हर कार्ड पर स्रोत का बैज है (अपने शब्दों में इंटरनेट क्लासिक, कहानी से रूपांतरित, मौलिक या समुदाय से)। नाम, पाठ और कला किसी व्यावसायिक खेल से नहीं लिए गए। हर पहेली के पेज पर सिर्फ़ सामने वाला हिस्सा है; पिछला हिस्सा खेल के अंदर रहता है।
+
+## कैसे इस्तेमाल करें
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/hi/): गड्डी चुनें, कार्ड निकालें, सामने वाला हिस्सा पूरी स्क्रीन पर दिखाएँ और पिछला छिपाकर रखें।
+- [कैसे खेलें](https://enigmas.javaijafoi.dev/hi/how-to-play/): चार क़दमों में नियम।
+
+## गड्डियाँ
+- [अँधेरा (डरावनी)](https://enigmas.javaijafoi.dev/hi/deck/darkness/): डरावनी कहानियाँ: अजीब मौतें, अपराध और त्रासदियाँ। अल्बाट्रॉस सूप वाला अंदाज़। किशोरों और बड़ों के लिए।
+- [रहस्य (हल्की, बड़ों के लिए)](https://enigmas.javaijafoi.dev/hi/deck/mystery/): रोज़मर्रा की स्थितियाँ, मज़ेदार या चालाक, बिना भारी त्रासदी के। लैटरल थिंकिंग के क्लासिक और समझदारी की कहानियाँ।
+- [अद्भुत (साइंस-फ़िक्शन, फ़ैंटेसी और अलौकिक)](https://enigmas.javaijafoi.dev/hi/deck/fantastic/): अंतरिक्ष यान, रोबोट, ड्रैगन, जादू और भूत-प्रेत। हर कार्ड पर बैज बताता है कि वह साइंस-फ़िक्शन, फ़ैंटेसी या अलौकिक है।
+- [खेल (बच्चों के लिए)](https://enigmas.javaijafoi.dev/hi/deck/playtime/): हल्की, मज़ेदार पहेलियाँ, बिना डर के, बच्चों के साथ खेलने के लिए (और उन बड़ों के लिए जिन्हें सोचना पसंद है)।
+
+## पहेलियाँ (सिर्फ़ स्थिति, बिना जवाब)
+- [रेत में डूबा](https://enigmas.javaijafoi.dev/hi/riddle/drowned-in-the-sand/) (नं. 3333, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3333)
+- [नई बैटरी](https://enigmas.javaijafoi.dev/hi/riddle/a-new-battery/) (नं. 2155, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2155)
+- [घिसी हुई कुंजियाँ](https://enigmas.javaijafoi.dev/hi/riddle/tired-keys/) (नं. 2455, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2455)
+- [कोई डॉक्टर है?](https://enigmas.javaijafoi.dev/hi/riddle/is-there-a-doctor/) (नं. 2007, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2007)
+- [रेगिस्तान में तीली](https://enigmas.javaijafoi.dev/hi/riddle/the-match-in-the-desert/) (नं. 3485, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3485)
+- [जंगल में गोताख़ोर](https://enigmas.javaijafoi.dev/hi/riddle/the-diver-in-the-forest/) (नं. 1187, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1187)
+- [अल्बाट्रॉस सूप](https://enigmas.javaijafoi.dev/hi/riddle/albatross-soup/) (नं. 8514, छोटा लिंक https://enigmas.javaijafoi.dev/hi/8514)
+- [बंद थैला](https://enigmas.javaijafoi.dev/hi/riddle/the-unopened-pack/) (नं. 7829, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7829)
+- [अंतिम संस्कार के बाद](https://enigmas.javaijafoi.dev/hi/riddle/after-the-funeral/) (नं. 5431, छोटा लिंक https://enigmas.javaijafoi.dev/hi/5431)
+- [ठंडा जूस](https://enigmas.javaijafoi.dev/hi/riddle/the-iced-juice/) (नं. 3538, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3538)
+- [सर्जन](https://enigmas.javaijafoi.dev/hi/riddle/the-surgeon/) (नं. 3346, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3346)
+- [खाने से पहले का शॉट](https://enigmas.javaijafoi.dev/hi/riddle/the-shot-before-dinner/) (नं. 9488, छोटा लिंक https://enigmas.javaijafoi.dev/hi/9488)
+- [बेटी से छोटा](https://enigmas.javaijafoi.dev/hi/riddle/younger-than-his-daughter/) (नं. 3563, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3563)
+- [कॉपी पूरी हुई](https://enigmas.javaijafoi.dev/hi/riddle/copy-complete/) (नं. 7952, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7952)
+- [सूरज के बिना दस रातें](https://enigmas.javaijafoi.dev/hi/riddle/ten-nights-without-sun/) (नं. 9505, छोटा लिंक https://enigmas.javaijafoi.dev/hi/9505)
+- [पुराना बैकअप](https://enigmas.javaijafoi.dev/hi/riddle/old-backup/) (नं. 6571, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6571)
+- [छह महीने गिरते हुए](https://enigmas.javaijafoi.dev/hi/riddle/six-months-of-falling/) (नं. 9639, छोटा लिंक https://enigmas.javaijafoi.dev/hi/9639)
+- [लौटाया गया सिक्का](https://enigmas.javaijafoi.dev/hi/riddle/the-returned-coin/) (नं. 6561, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6561)
+- [कोरा चर्मपत्र](https://enigmas.javaijafoi.dev/hi/riddle/the-blank-scroll/) (नं. 5186, छोटा लिंक https://enigmas.javaijafoi.dev/hi/5186)
+- [जो गाँव है ही नहीं](https://enigmas.javaijafoi.dev/hi/riddle/the-village-that-does-not-exist/) (नं. 3642, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3642)
+- [उलटी दौड़](https://enigmas.javaijafoi.dev/hi/riddle/the-backwards-race/) (नं. 3467, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3467)
+- [निगली हुई पर्ची](https://enigmas.javaijafoi.dev/hi/riddle/the-swallowed-note/) (नं. 1941, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1941)
+- [छोटी लकीर](https://enigmas.javaijafoi.dev/hi/riddle/the-shorter-line/) (नं. 2366, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2366)
+- [इक्क्यू का पुल](https://enigmas.javaijafoi.dev/hi/riddle/ikkyu-s-bridge/) (नं. 2320, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2320)
+- [नसरुद्दीन के बाघ](https://enigmas.javaijafoi.dev/hi/riddle/nasreddin-s-tigers/) (नं. 1603, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1603)
+- [रंगसाज़ और फ़र्श](https://enigmas.javaijafoi.dev/hi/riddle/the-painter-and-the-floor/) (नं. 6475, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6475)
+- [सरप्राइज़!](https://enigmas.javaijafoi.dev/hi/riddle/surprise/) (नं. 3504, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3504)
+- [चालीस में दस](https://enigmas.javaijafoi.dev/hi/riddle/ten-at-forty/) (नं. 1834, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1834)
+- [ख़ाली पर्चे पर पूरे अंक](https://enigmas.javaijafoi.dev/hi/riddle/full-marks-for-a-blank-test/) (नं. 1185, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1185)
+- [बिजली चली गई](https://enigmas.javaijafoi.dev/hi/riddle/the-blackout/) (नं. 5278, छोटा लिंक https://enigmas.javaijafoi.dev/hi/5278)
+- [जंगल में बिना रोशनी](https://enigmas.javaijafoi.dev/hi/riddle/no-light-in-the-forest/) (नं. 7340, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7340)
+- [बिना परछाईं](https://enigmas.javaijafoi.dev/hi/riddle/no-shadow/) (नं. 2576, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2576)
+- [दस मंज़िलें, सात बटन](https://enigmas.javaijafoi.dev/hi/riddle/ten-floors-seven-buttons/) (नं. 6318, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6318)
+- [हिचकी](https://enigmas.javaijafoi.dev/hi/riddle/the-hiccups/) (नं. 5063, छोटा लिंक https://enigmas.javaijafoi.dev/hi/5063)
+- [मैं दिवालिया हो गया!](https://enigmas.javaijafoi.dev/hi/riddle/i-m-bankrupt/) (नं. 8649, छोटा लिंक https://enigmas.javaijafoi.dev/hi/8649)
+- [बाएँ तीन मोड़](https://enigmas.javaijafoi.dev/hi/riddle/three-left-turns/) (नं. 8312, छोटा लिंक https://enigmas.javaijafoi.dev/hi/8312)
+- [हाथी का वज़न](https://enigmas.javaijafoi.dev/hi/riddle/the-weight-of-the-elephant/) (नं. 4149, छोटा लिंक https://enigmas.javaijafoi.dev/hi/4149)
+- [टूटा मटका](https://enigmas.javaijafoi.dev/hi/riddle/the-broken-jar/) (नं. 3511, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3511)
+- [भालू का रंग](https://enigmas.javaijafoi.dev/hi/riddle/the-colour-of-the-bear/) (नं. 6582, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6582)
+- [दो बेटे, पर जुड़वाँ नहीं](https://enigmas.javaijafoi.dev/hi/riddle/two-sons-but-not-twins/) (नं. 7038, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7038)
+- [बारिश में गंजे](https://enigmas.javaijafoi.dev/hi/riddle/bald-in-the-rain/) (नं. 7517, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7517)
+- [सैनिक और प्राणी](https://enigmas.javaijafoi.dev/hi/riddle/the-soldier-and-the-creature/) (नं. 8043, छोटा लिंक https://enigmas.javaijafoi.dev/hi/8043)
+- [बिना किसी के घर](https://enigmas.javaijafoi.dev/hi/riddle/the-house-with-nobody/) (नं. 4345, छोटा लिंक https://enigmas.javaijafoi.dev/hi/4345)
+- [नौ अरब नाम](https://enigmas.javaijafoi.dev/hi/riddle/the-nine-billion-names/) (नं. 5708, छोटा लिंक https://enigmas.javaijafoi.dev/hi/5708)
+- [जब रात आती है](https://enigmas.javaijafoi.dev/hi/riddle/when-night-comes/) (नं. 8216, छोटा लिंक https://enigmas.javaijafoi.dev/hi/8216)
+- [चाँद पर संकेत](https://enigmas.javaijafoi.dev/hi/riddle/the-signal-on-the-moon/) (नं. 7616, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7616)
+- [चुराया हुआ पत्र](https://enigmas.javaijafoi.dev/hi/riddle/the-purloined-letter/) (नं. 2659, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2659)
+- [धड़कता दिल](https://enigmas.javaijafoi.dev/hi/riddle/the-beating-heart/) (नं. 3289, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3289)
+- [दीवार में चीख़](https://enigmas.javaijafoi.dev/hi/riddle/the-cry-in-the-wall/) (नं. 5132, छोटा लिंक https://enigmas.javaijafoi.dev/hi/5132)
+- [दरवाज़े पर दस्तक](https://enigmas.javaijafoi.dev/hi/riddle/the-knock-on-the-door/) (नं. 3865, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3865)
+- [कंप्यूटर का जवाब](https://enigmas.javaijafoi.dev/hi/riddle/the-computer-s-answer/) (नं. 6460, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6460)
+- [पैदल चलने वाला](https://enigmas.javaijafoi.dev/hi/riddle/the-pedestrian/) (नं. 9582, छोटा लिंक https://enigmas.javaijafoi.dev/hi/9582)
+- [अपना ही बेटा](https://enigmas.javaijafoi.dev/hi/riddle/his-own-son/) (नं. 2278, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2278)
+- [फ़र्श पर पानी](https://enigmas.javaijafoi.dev/hi/riddle/the-puddle-on-the-floor/) (नं. 7914, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7914)
+- [ताज़ा दूध](https://enigmas.javaijafoi.dev/hi/riddle/the-fresh-milk/) (नं. 7215, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7215)
+- [सीमा पर विमान](https://enigmas.javaijafoi.dev/hi/riddle/the-plane-on-the-border/) (नं. 6668, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6668)
+- [तीन स्विच](https://enigmas.javaijafoi.dev/hi/riddle/the-three-switches/) (नं. 4999, छोटा लिंक https://enigmas.javaijafoi.dev/hi/4999)
+- [ग़लत लेबल वाले डिब्बे](https://enigmas.javaijafoi.dev/hi/riddle/the-mislabelled-boxes/) (नं. 2626, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2626)
+- [अंधे की लालटेन](https://enigmas.javaijafoi.dev/hi/riddle/the-blind-man-s-lantern/) (नं. 5599, छोटा लिंक https://enigmas.javaijafoi.dev/hi/5599)
+- [लैंपपोस्ट के नीचे चाबी](https://enigmas.javaijafoi.dev/hi/riddle/the-key-under-the-streetlight/) (नं. 1447, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1447)
+- [सुलेमान का फ़ैसला](https://enigmas.javaijafoi.dev/hi/riddle/the-judgement-of-solomon/) (नं. 8512, छोटा लिंक https://enigmas.javaijafoi.dev/hi/8512)
+- [जहाज़ की सीढ़ी](https://enigmas.javaijafoi.dev/hi/riddle/the-ship-s-ladder/) (नं. 6196, छोटा लिंक https://enigmas.javaijafoi.dev/hi/6196)
+- [जो कुत्ता नहीं भौंका](https://enigmas.javaijafoi.dev/hi/riddle/the-dog-that-did-not-bark/) (नं. 3122, छोटा लिंक https://enigmas.javaijafoi.dev/hi/3122)
+- [अदृश्य आदमी](https://enigmas.javaijafoi.dev/hi/riddle/the-invisible-man/) (नं. 2917, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2917)
+- [बेटे की फ़ोटो](https://enigmas.javaijafoi.dev/hi/riddle/the-photo-of-the-son/) (नं. 2055, छोटा लिंक https://enigmas.javaijafoi.dev/hi/2055)
+- [छत पर मुर्गा](https://enigmas.javaijafoi.dev/hi/riddle/the-rooster-on-the-roof/) (नं. 9620, छोटा लिंक https://enigmas.javaijafoi.dev/hi/9620)
+- [धुएँ के बिना ट्रेन](https://enigmas.javaijafoi.dev/hi/riddle/the-train-with-no-smoke/) (नं. 1362, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1362)
+- [नाव](https://enigmas.javaijafoi.dev/hi/riddle/the-ark/) (नं. 7029, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7029)
+- [दो सिक्के](https://enigmas.javaijafoi.dev/hi/riddle/the-two-coins/) (नं. 7955, छोटा लिंक https://enigmas.javaijafoi.dev/hi/7955)
+- [बुझी मोमबत्ती](https://enigmas.javaijafoi.dev/hi/riddle/the-candle-that-went-out/) (नं. 4384, छोटा लिंक https://enigmas.javaijafoi.dev/hi/4384)
+- [दो पहरेदार](https://enigmas.javaijafoi.dev/hi/riddle/the-two-guards/) (नं. 1425, छोटा लिंक https://enigmas.javaijafoi.dev/hi/1425)
+- [न कपड़ों में, न बिना कपड़ों के](https://enigmas.javaijafoi.dev/hi/riddle/neither-dressed-nor-naked/) (नं. 8756, छोटा लिंक https://enigmas.javaijafoi.dev/hi/8756)
+
+## लिंक
+- [सभी सामने वाले हिस्सों का पूरा पाठ](https://enigmas.javaijafoi.dev/hi/llms-full.txt): हर स्थिति, गड्डी के अनुसार, बिना जवाब के।
+- [कोड](https://github.com/javaijafoi/enigmas): सादा HTML और JavaScript, बिना build के।
+- [लेखक का पोर्टफ़ोलियो](https://javaijafoi.dev): दूसरे प्रोजेक्ट।
+
+## दूसरी भाषाएँ
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

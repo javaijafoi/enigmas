@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> ブラウザで遊べる水平思考クイズ（ウミガメのスープ）のカードゲーム。カードの表に奇妙な状況、裏に真相があり、出題者は「はい」か「いいえ」だけで答えます。4つのデッキに 72 話（自分たちの言葉で語り直したネットの定番 36 話、短編・本・映画からの翻案 14 話、オリジナル 22 話）。評価、コメント、物語の投稿機能つき、10言語対応。制作は Peter（@javaijafoi、ブラジル・サンパウロ）。
+
+登録不要。評価とコメントは匿名。各カードに出どころのバッジ（自分たちの言葉で語り直したネットの定番、物語からの翻案、オリジナル、コミュニティ）があります。名前、文章、イラストはどの市販ゲームからも取っていません。各問題のページには表だけを載せ、裏はゲーム内にあります。
+
+## 使い方
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/ja/): デッキを選んでカードを引き、表を全画面で見せて、裏は隠しておく。
+- [遊び方](https://enigmas.javaijafoi.dev/ja/how-to-play/): 4ステップのルール。
+
+## デッキ
+- [暗闇 (ダーク)](https://enigmas.javaijafoi.dev/ja/deck/darkness/): ダークな物語：奇妙な死、犯罪、悲劇。ウミガメのスープ系。中高生と大人向け。
+- [ミステリー (軽め・大人向け)](https://enigmas.javaijafoi.dev/ja/deck/mystery/): ばかばかしかったり巧妙だったりする日常の状況で、重い悲劇はなし。水平思考の定番と知恵の話。
+- [ファンタジー (SF・ファンタジー・超常)](https://enigmas.javaijafoi.dev/ja/deck/fantastic/): 宇宙船、ロボット、ドラゴン、魔法、幽霊。各カードのバッジで SF、ファンタジー、超常のどれかがわかります。
+- [あそび (子ども向け)](https://enigmas.javaijafoi.dev/ja/deck/playtime/): 怖くない、軽くて楽しいなぞなぞ。子どもと一緒に（考えるのが好きな大人とも）。
+
+## 問題（状況のみ、解説なし）
+- [砂の中の溺死](https://enigmas.javaijafoi.dev/ja/riddle/drowned-in-the-sand/) (No. 3333、短縮リンク https://enigmas.javaijafoi.dev/ja/3333)
+- [新しい電池](https://enigmas.javaijafoi.dev/ja/riddle/a-new-battery/) (No. 2155、短縮リンク https://enigmas.javaijafoi.dev/ja/2155)
+- [すり減ったキー](https://enigmas.javaijafoi.dev/ja/riddle/tired-keys/) (No. 2455、短縮リンク https://enigmas.javaijafoi.dev/ja/2455)
+- [お医者さんはいますか？](https://enigmas.javaijafoi.dev/ja/riddle/is-there-a-doctor/) (No. 2007、短縮リンク https://enigmas.javaijafoi.dev/ja/2007)
+- [砂漠のマッチ](https://enigmas.javaijafoi.dev/ja/riddle/the-match-in-the-desert/) (No. 3485、短縮リンク https://enigmas.javaijafoi.dev/ja/3485)
+- [森の中のダイバー](https://enigmas.javaijafoi.dev/ja/riddle/the-diver-in-the-forest/) (No. 1187、短縮リンク https://enigmas.javaijafoi.dev/ja/1187)
+- [アホウドリのスープ](https://enigmas.javaijafoi.dev/ja/riddle/albatross-soup/) (No. 8514、短縮リンク https://enigmas.javaijafoi.dev/ja/8514)
+- [開かなかったリュック](https://enigmas.javaijafoi.dev/ja/riddle/the-unopened-pack/) (No. 7829、短縮リンク https://enigmas.javaijafoi.dev/ja/7829)
+- [葬儀のあとで](https://enigmas.javaijafoi.dev/ja/riddle/after-the-funeral/) (No. 5431、短縮リンク https://enigmas.javaijafoi.dev/ja/5431)
+- [冷たいジュース](https://enigmas.javaijafoi.dev/ja/riddle/the-iced-juice/) (No. 3538、短縮リンク https://enigmas.javaijafoi.dev/ja/3538)
+- [外科医](https://enigmas.javaijafoi.dev/ja/riddle/the-surgeon/) (No. 3346、短縮リンク https://enigmas.javaijafoi.dev/ja/3346)
+- [夕食前の一枚](https://enigmas.javaijafoi.dev/ja/riddle/the-shot-before-dinner/) (No. 9488、短縮リンク https://enigmas.javaijafoi.dev/ja/9488)
+- [娘より若い](https://enigmas.javaijafoi.dev/ja/riddle/younger-than-his-daughter/) (No. 3563、短縮リンク https://enigmas.javaijafoi.dev/ja/3563)
+- [コピー完了](https://enigmas.javaijafoi.dev/ja/riddle/copy-complete/) (No. 7952、短縮リンク https://enigmas.javaijafoi.dev/ja/7952)
+- [太陽を見ない十夜](https://enigmas.javaijafoi.dev/ja/riddle/ten-nights-without-sun/) (No. 9505、短縮リンク https://enigmas.javaijafoi.dev/ja/9505)
+- [古いバックアップ](https://enigmas.javaijafoi.dev/ja/riddle/old-backup/) (No. 6571、短縮リンク https://enigmas.javaijafoi.dev/ja/6571)
+- [落ち続けた半年](https://enigmas.javaijafoi.dev/ja/riddle/six-months-of-falling/) (No. 9639、短縮リンク https://enigmas.javaijafoi.dev/ja/9639)
+- [返された硬貨](https://enigmas.javaijafoi.dev/ja/riddle/the-returned-coin/) (No. 6561、短縮リンク https://enigmas.javaijafoi.dev/ja/6561)
+- [白紙の巻物](https://enigmas.javaijafoi.dev/ja/riddle/the-blank-scroll/) (No. 5186、短縮リンク https://enigmas.javaijafoi.dev/ja/5186)
+- [存在しない村](https://enigmas.javaijafoi.dev/ja/riddle/the-village-that-does-not-exist/) (No. 3642、短縮リンク https://enigmas.javaijafoi.dev/ja/3642)
+- [あべこべの競馬](https://enigmas.javaijafoi.dev/ja/riddle/the-backwards-race/) (No. 3467、短縮リンク https://enigmas.javaijafoi.dev/ja/3467)
+- [飲み込んだ紙](https://enigmas.javaijafoi.dev/ja/riddle/the-swallowed-note/) (No. 1941、短縮リンク https://enigmas.javaijafoi.dev/ja/1941)
+- [短くなる線](https://enigmas.javaijafoi.dev/ja/riddle/the-shorter-line/) (No. 2366、短縮リンク https://enigmas.javaijafoi.dev/ja/2366)
+- [一休さんの橋](https://enigmas.javaijafoi.dev/ja/riddle/ikkyu-s-bridge/) (No. 2320、短縮リンク https://enigmas.javaijafoi.dev/ja/2320)
+- [ナスレッディンのトラ](https://enigmas.javaijafoi.dev/ja/riddle/nasreddin-s-tigers/) (No. 1603、短縮リンク https://enigmas.javaijafoi.dev/ja/1603)
+- [ペンキ塗りと床](https://enigmas.javaijafoi.dev/ja/riddle/the-painter-and-the-floor/) (No. 6475、短縮リンク https://enigmas.javaijafoi.dev/ja/6475)
+- [サプライズ！](https://enigmas.javaijafoi.dev/ja/riddle/surprise/) (No. 3504、短縮リンク https://enigmas.javaijafoi.dev/ja/3504)
+- [40歳で10回目](https://enigmas.javaijafoi.dev/ja/riddle/ten-at-forty/) (No. 1834、短縮リンク https://enigmas.javaijafoi.dev/ja/1834)
+- [白紙で満点](https://enigmas.javaijafoi.dev/ja/riddle/full-marks-for-a-blank-test/) (No. 1185、短縮リンク https://enigmas.javaijafoi.dev/ja/1185)
+- [停電](https://enigmas.javaijafoi.dev/ja/riddle/the-blackout/) (No. 5278、短縮リンク https://enigmas.javaijafoi.dev/ja/5278)
+- [森に明かりなし](https://enigmas.javaijafoi.dev/ja/riddle/no-light-in-the-forest/) (No. 7340、短縮リンク https://enigmas.javaijafoi.dev/ja/7340)
+- [影がない](https://enigmas.javaijafoi.dev/ja/riddle/no-shadow/) (No. 2576、短縮リンク https://enigmas.javaijafoi.dev/ja/2576)
+- [10階と7階のボタン](https://enigmas.javaijafoi.dev/ja/riddle/ten-floors-seven-buttons/) (No. 6318、短縮リンク https://enigmas.javaijafoi.dev/ja/6318)
+- [しゃっくり](https://enigmas.javaijafoi.dev/ja/riddle/the-hiccups/) (No. 5063、短縮リンク https://enigmas.javaijafoi.dev/ja/5063)
+- [破産だ！](https://enigmas.javaijafoi.dev/ja/riddle/i-m-bankrupt/) (No. 8649、短縮リンク https://enigmas.javaijafoi.dev/ja/8649)
+- [左に3回](https://enigmas.javaijafoi.dev/ja/riddle/three-left-turns/) (No. 8312、短縮リンク https://enigmas.javaijafoi.dev/ja/8312)
+- [象の重さ](https://enigmas.javaijafoi.dev/ja/riddle/the-weight-of-the-elephant/) (No. 4149、短縮リンク https://enigmas.javaijafoi.dev/ja/4149)
+- [割れたかめ](https://enigmas.javaijafoi.dev/ja/riddle/the-broken-jar/) (No. 3511、短縮リンク https://enigmas.javaijafoi.dev/ja/3511)
+- [クマの色](https://enigmas.javaijafoi.dev/ja/riddle/the-colour-of-the-bear/) (No. 6582、短縮リンク https://enigmas.javaijafoi.dev/ja/6582)
+- [双子ではない二人の息子](https://enigmas.javaijafoi.dev/ja/riddle/two-sons-but-not-twins/) (No. 7038、短縮リンク https://enigmas.javaijafoi.dev/ja/7038)
+- [雨の中のはげ頭](https://enigmas.javaijafoi.dev/ja/riddle/bald-in-the-rain/) (No. 7517、短縮リンク https://enigmas.javaijafoi.dev/ja/7517)
+- [兵士と生き物](https://enigmas.javaijafoi.dev/ja/riddle/the-soldier-and-the-creature/) (No. 8043、短縮リンク https://enigmas.javaijafoi.dev/ja/8043)
+- [誰もいない家](https://enigmas.javaijafoi.dev/ja/riddle/the-house-with-nobody/) (No. 4345、短縮リンク https://enigmas.javaijafoi.dev/ja/4345)
+- [九十億の名前](https://enigmas.javaijafoi.dev/ja/riddle/the-nine-billion-names/) (No. 5708、短縮リンク https://enigmas.javaijafoi.dev/ja/5708)
+- [夜が来るとき](https://enigmas.javaijafoi.dev/ja/riddle/when-night-comes/) (No. 8216、短縮リンク https://enigmas.javaijafoi.dev/ja/8216)
+- [月の信号](https://enigmas.javaijafoi.dev/ja/riddle/the-signal-on-the-moon/) (No. 7616、短縮リンク https://enigmas.javaijafoi.dev/ja/7616)
+- [盗まれた手紙](https://enigmas.javaijafoi.dev/ja/riddle/the-purloined-letter/) (No. 2659、短縮リンク https://enigmas.javaijafoi.dev/ja/2659)
+- [鼓動する心臓](https://enigmas.javaijafoi.dev/ja/riddle/the-beating-heart/) (No. 3289、短縮リンク https://enigmas.javaijafoi.dev/ja/3289)
+- [壁の中の叫び](https://enigmas.javaijafoi.dev/ja/riddle/the-cry-in-the-wall/) (No. 5132、短縮リンク https://enigmas.javaijafoi.dev/ja/5132)
+- [ドアをたたく音](https://enigmas.javaijafoi.dev/ja/riddle/the-knock-on-the-door/) (No. 3865、短縮リンク https://enigmas.javaijafoi.dev/ja/3865)
+- [コンピューターの答え](https://enigmas.javaijafoi.dev/ja/riddle/the-computer-s-answer/) (No. 6460、短縮リンク https://enigmas.javaijafoi.dev/ja/6460)
+- [歩行者](https://enigmas.javaijafoi.dev/ja/riddle/the-pedestrian/) (No. 9582、短縮リンク https://enigmas.javaijafoi.dev/ja/9582)
+- [自分自身の息子](https://enigmas.javaijafoi.dev/ja/riddle/his-own-son/) (No. 2278、短縮リンク https://enigmas.javaijafoi.dev/ja/2278)
+- [床の水たまり](https://enigmas.javaijafoi.dev/ja/riddle/the-puddle-on-the-floor/) (No. 7914、短縮リンク https://enigmas.javaijafoi.dev/ja/7914)
+- [新しい牛乳](https://enigmas.javaijafoi.dev/ja/riddle/the-fresh-milk/) (No. 7215、短縮リンク https://enigmas.javaijafoi.dev/ja/7215)
+- [国境の飛行機](https://enigmas.javaijafoi.dev/ja/riddle/the-plane-on-the-border/) (No. 6668、短縮リンク https://enigmas.javaijafoi.dev/ja/6668)
+- [3つのスイッチ](https://enigmas.javaijafoi.dev/ja/riddle/the-three-switches/) (No. 4999、短縮リンク https://enigmas.javaijafoi.dev/ja/4999)
+- [ラベルの違う箱](https://enigmas.javaijafoi.dev/ja/riddle/the-mislabelled-boxes/) (No. 2626、短縮リンク https://enigmas.javaijafoi.dev/ja/2626)
+- [盲人のちょうちん](https://enigmas.javaijafoi.dev/ja/riddle/the-blind-man-s-lantern/) (No. 5599、短縮リンク https://enigmas.javaijafoi.dev/ja/5599)
+- [街灯の下の鍵](https://enigmas.javaijafoi.dev/ja/riddle/the-key-under-the-streetlight/) (No. 1447、短縮リンク https://enigmas.javaijafoi.dev/ja/1447)
+- [ソロモンの裁き](https://enigmas.javaijafoi.dev/ja/riddle/the-judgement-of-solomon/) (No. 8512、短縮リンク https://enigmas.javaijafoi.dev/ja/8512)
+- [船のはしご](https://enigmas.javaijafoi.dev/ja/riddle/the-ship-s-ladder/) (No. 6196、短縮リンク https://enigmas.javaijafoi.dev/ja/6196)
+- [吠えなかった犬](https://enigmas.javaijafoi.dev/ja/riddle/the-dog-that-did-not-bark/) (No. 3122、短縮リンク https://enigmas.javaijafoi.dev/ja/3122)
+- [見えない男](https://enigmas.javaijafoi.dev/ja/riddle/the-invisible-man/) (No. 2917、短縮リンク https://enigmas.javaijafoi.dev/ja/2917)
+- [息子の写真](https://enigmas.javaijafoi.dev/ja/riddle/the-photo-of-the-son/) (No. 2055、短縮リンク https://enigmas.javaijafoi.dev/ja/2055)
+- [屋根の上のおんどり](https://enigmas.javaijafoi.dev/ja/riddle/the-rooster-on-the-roof/) (No. 9620、短縮リンク https://enigmas.javaijafoi.dev/ja/9620)
+- [煙の出ない列車](https://enigmas.javaijafoi.dev/ja/riddle/the-train-with-no-smoke/) (No. 1362、短縮リンク https://enigmas.javaijafoi.dev/ja/1362)
+- [箱舟](https://enigmas.javaijafoi.dev/ja/riddle/the-ark/) (No. 7029、短縮リンク https://enigmas.javaijafoi.dev/ja/7029)
+- [2枚の硬貨](https://enigmas.javaijafoi.dev/ja/riddle/the-two-coins/) (No. 7955、短縮リンク https://enigmas.javaijafoi.dev/ja/7955)
+- [消えたろうそく](https://enigmas.javaijafoi.dev/ja/riddle/the-candle-that-went-out/) (No. 4384、短縮リンク https://enigmas.javaijafoi.dev/ja/4384)
+- [2人の門番](https://enigmas.javaijafoi.dev/ja/riddle/the-two-guards/) (No. 1425、短縮リンク https://enigmas.javaijafoi.dev/ja/1425)
+- [服も着ず裸でもなく](https://enigmas.javaijafoi.dev/ja/riddle/neither-dressed-nor-naked/) (No. 8756、短縮リンク https://enigmas.javaijafoi.dev/ja/8756)
+
+## リンク
+- [すべての表の全文](https://enigmas.javaijafoi.dev/ja/llms-full.txt): デッキごとのすべての状況、解説なし。
+- [コード](https://github.com/javaijafoi/enigmas): ビルド不要の素の HTML と JavaScript。
+- [作者のポートフォリオ](https://javaijafoi.dev): ほかのプロジェクト。
+
+## ほかの言語
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
