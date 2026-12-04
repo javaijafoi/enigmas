@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> Juego de cartas de acertijos de pensamiento lateral, en el navegador: el frente de la carta cuenta una situación extraña, el reverso guarda la explicación, y quien dirige solo responde sí o no. 72 historias en cuatro barajas (36 clásicas de internet recontadas con palabras propias, 14 adaptadas de cuentos, libros o películas y 22 originales), con notas, comentarios y envío de historias, en diez idiomas. Hecho por Peter (@javaijafoi), São Paulo, Brasil.
+
+Sin registro. Las notas y los comentarios son anónimos. Cada carta tiene un sello de origen (clásica de internet recontada con palabras propias, adaptada de un cuento, original o de la comunidad). Nombres, textos y arte no vienen de ningún juego comercial. Las páginas de cada acertijo muestran solo el frente; el reverso queda dentro del juego.
+
+## Cómo usarlo
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/es/): elige una baraja, saca una carta, muestra el frente a pantalla completa y guarda el reverso.
+- [Cómo jugar](https://enigmas.javaijafoi.dev/es/como-jugar/): reglas en cuatro pasos.
+
+## Barajas
+- [Tinieblas (Fuerte)](https://enigmas.javaijafoi.dev/es/baraja/tinieblas/): Historias fuertes: muertes extrañas, crímenes y tragedias. La familia de la sopa de albatros. Para adolescentes y adultos.
+- [Misterio (Adulto ligero)](https://enigmas.javaijafoi.dev/es/baraja/misterio/): Situaciones cotidianas, tontas o ingeniosas, sin tragedias pesadas. Clásicos de pensamiento lateral y cuentos de sabiduría.
+- [Fantástico (Ciencia ficción, fantasía y sobrenatural)](https://enigmas.javaijafoi.dev/es/baraja/fantastico/): Naves, robots, dragones, magia y fantasmas. Cada carta lleva un sello que dice si es ciencia ficción, fantasía o sobrenatural.
+- [Juego (Infantil)](https://enigmas.javaijafoi.dev/es/baraja/juego/): Acertijos ligeros y divertidos, sin sustos, para jugar con niños (y adultos a los que les gusta pensar).
+
+## Acertijos (solo la situación, sin la explicación)
+- [Ahogado en la arena](https://enigmas.javaijafoi.dev/es/acertijo/ahogado-en-la-arena/) (n.º 3333, enlace corto https://enigmas.javaijafoi.dev/es/3333)
+- [Pila nueva](https://enigmas.javaijafoi.dev/es/acertijo/pila-nueva/) (n.º 2155, enlace corto https://enigmas.javaijafoi.dev/es/2155)
+- [Teclas cansadas](https://enigmas.javaijafoi.dev/es/acertijo/teclas-cansadas/) (n.º 2455, enlace corto https://enigmas.javaijafoi.dev/es/2455)
+- [¿Hay algún médico?](https://enigmas.javaijafoi.dev/es/acertijo/hay-algun-medico/) (n.º 2007, enlace corto https://enigmas.javaijafoi.dev/es/2007)
+- [La cerilla en el desierto](https://enigmas.javaijafoi.dev/es/acertijo/la-cerilla-en-el-desierto/) (n.º 3485, enlace corto https://enigmas.javaijafoi.dev/es/3485)
+- [El buzo en el bosque](https://enigmas.javaijafoi.dev/es/acertijo/el-buzo-en-el-bosque/) (n.º 1187, enlace corto https://enigmas.javaijafoi.dev/es/1187)
+- [Sopa de albatros](https://enigmas.javaijafoi.dev/es/acertijo/sopa-de-albatros/) (n.º 8514, enlace corto https://enigmas.javaijafoi.dev/es/8514)
+- [La mochila cerrada](https://enigmas.javaijafoi.dev/es/acertijo/la-mochila-cerrada/) (n.º 7829, enlace corto https://enigmas.javaijafoi.dev/es/7829)
+- [Después del funeral](https://enigmas.javaijafoi.dev/es/acertijo/despues-del-funeral/) (n.º 5431, enlace corto https://enigmas.javaijafoi.dev/es/5431)
+- [El zumo helado](https://enigmas.javaijafoi.dev/es/acertijo/el-zumo-helado/) (n.º 3538, enlace corto https://enigmas.javaijafoi.dev/es/3538)
+- [El cirujano](https://enigmas.javaijafoi.dev/es/acertijo/el-cirujano/) (n.º 3346, enlace corto https://enigmas.javaijafoi.dev/es/3346)
+- [El disparo antes de cenar](https://enigmas.javaijafoi.dev/es/acertijo/el-disparo-antes-de-cenar/) (n.º 9488, enlace corto https://enigmas.javaijafoi.dev/es/9488)
+- [Más joven que su hija](https://enigmas.javaijafoi.dev/es/acertijo/mas-joven-que-su-hija/) (n.º 3563, enlace corto https://enigmas.javaijafoi.dev/es/3563)
+- [Copia completada](https://enigmas.javaijafoi.dev/es/acertijo/copia-completada/) (n.º 7952, enlace corto https://enigmas.javaijafoi.dev/es/7952)
+- [Diez noches sin sol](https://enigmas.javaijafoi.dev/es/acertijo/diez-noches-sin-sol/) (n.º 9505, enlace corto https://enigmas.javaijafoi.dev/es/9505)
+- [Copia de seguridad antigua](https://enigmas.javaijafoi.dev/es/acertijo/copia-de-seguridad-antigua/) (n.º 6571, enlace corto https://enigmas.javaijafoi.dev/es/6571)
+- [Seis meses cayendo](https://enigmas.javaijafoi.dev/es/acertijo/seis-meses-cayendo/) (n.º 9639, enlace corto https://enigmas.javaijafoi.dev/es/9639)
+- [La moneda devuelta](https://enigmas.javaijafoi.dev/es/acertijo/la-moneda-devuelta/) (n.º 6561, enlace corto https://enigmas.javaijafoi.dev/es/6561)
+- [El pergamino en blanco](https://enigmas.javaijafoi.dev/es/acertijo/el-pergamino-en-blanco/) (n.º 5186, enlace corto https://enigmas.javaijafoi.dev/es/5186)
+- [El pueblo que no existe](https://enigmas.javaijafoi.dev/es/acertijo/el-pueblo-que-no-existe/) (n.º 3642, enlace corto https://enigmas.javaijafoi.dev/es/3642)
+- [La carrera al revés](https://enigmas.javaijafoi.dev/es/acertijo/la-carrera-al-reves/) (n.º 3467, enlace corto https://enigmas.javaijafoi.dev/es/3467)
+- [El papel tragado](https://enigmas.javaijafoi.dev/es/acertijo/el-papel-tragado/) (n.º 1941, enlace corto https://enigmas.javaijafoi.dev/es/1941)
+- [La línea más corta](https://enigmas.javaijafoi.dev/es/acertijo/la-linea-mas-corta/) (n.º 2366, enlace corto https://enigmas.javaijafoi.dev/es/2366)
+- [El puente de Ikkyu](https://enigmas.javaijafoi.dev/es/acertijo/el-puente-de-ikkyu/) (n.º 2320, enlace corto https://enigmas.javaijafoi.dev/es/2320)
+- [Los tigres de Nasreddín](https://enigmas.javaijafoi.dev/es/acertijo/los-tigres-de-nasreddin/) (n.º 1603, enlace corto https://enigmas.javaijafoi.dev/es/1603)
+- [El pintor y el suelo](https://enigmas.javaijafoi.dev/es/acertijo/el-pintor-y-el-suelo/) (n.º 6475, enlace corto https://enigmas.javaijafoi.dev/es/6475)
+- [¡Sorpresa!](https://enigmas.javaijafoi.dev/es/acertijo/sorpresa/) (n.º 3504, enlace corto https://enigmas.javaijafoi.dev/es/3504)
+- [Diez años a los cuarenta](https://enigmas.javaijafoi.dev/es/acertijo/diez-anos-a-los-cuarenta/) (n.º 1834, enlace corto https://enigmas.javaijafoi.dev/es/1834)
+- [Un diez en blanco](https://enigmas.javaijafoi.dev/es/acertijo/un-diez-en-blanco/) (n.º 1185, enlace corto https://enigmas.javaijafoi.dev/es/1185)
+- [El apagón](https://enigmas.javaijafoi.dev/es/acertijo/el-apagon/) (n.º 5278, enlace corto https://enigmas.javaijafoi.dev/es/5278)
+- [Sin luz en el bosque](https://enigmas.javaijafoi.dev/es/acertijo/sin-luz-en-el-bosque/) (n.º 7340, enlace corto https://enigmas.javaijafoi.dev/es/7340)
+- [Sin sombra](https://enigmas.javaijafoi.dev/es/acertijo/sin-sombra/) (n.º 2576, enlace corto https://enigmas.javaijafoi.dev/es/2576)
+- [Diez pisos, siete botones](https://enigmas.javaijafoi.dev/es/acertijo/diez-pisos-siete-botones/) (n.º 6318, enlace corto https://enigmas.javaijafoi.dev/es/6318)
+- [El hipo](https://enigmas.javaijafoi.dev/es/acertijo/el-hipo/) (n.º 5063, enlace corto https://enigmas.javaijafoi.dev/es/5063)
+- [¡Estoy en bancarrota!](https://enigmas.javaijafoi.dev/es/acertijo/estoy-en-bancarrota/) (n.º 8649, enlace corto https://enigmas.javaijafoi.dev/es/8649)
+- [Tres giros a la izquierda](https://enigmas.javaijafoi.dev/es/acertijo/tres-giros-a-la-izquierda/) (n.º 8312, enlace corto https://enigmas.javaijafoi.dev/es/8312)
+- [El peso del elefante](https://enigmas.javaijafoi.dev/es/acertijo/el-peso-del-elefante/) (n.º 4149, enlace corto https://enigmas.javaijafoi.dev/es/4149)
+- [La tinaja rota](https://enigmas.javaijafoi.dev/es/acertijo/la-tinaja-rota/) (n.º 3511, enlace corto https://enigmas.javaijafoi.dev/es/3511)
+- [El color del oso](https://enigmas.javaijafoi.dev/es/acertijo/el-color-del-oso/) (n.º 6582, enlace corto https://enigmas.javaijafoi.dev/es/6582)
+- [Dos hijos, pero no gemelos](https://enigmas.javaijafoi.dev/es/acertijo/dos-hijos-pero-no-gemelos/) (n.º 7038, enlace corto https://enigmas.javaijafoi.dev/es/7038)
+- [Calvos bajo la lluvia](https://enigmas.javaijafoi.dev/es/acertijo/calvos-bajo-la-lluvia/) (n.º 7517, enlace corto https://enigmas.javaijafoi.dev/es/7517)
+- [El soldado y la criatura](https://enigmas.javaijafoi.dev/es/acertijo/el-soldado-y-la-criatura/) (n.º 8043, enlace corto https://enigmas.javaijafoi.dev/es/8043)
+- [La casa sin nadie](https://enigmas.javaijafoi.dev/es/acertijo/la-casa-sin-nadie/) (n.º 4345, enlace corto https://enigmas.javaijafoi.dev/es/4345)
+- [Los nueve mil millones de nombres](https://enigmas.javaijafoi.dev/es/acertijo/los-nueve-mil-millones-de-nombres/) (n.º 5708, enlace corto https://enigmas.javaijafoi.dev/es/5708)
+- [Cuando llega la noche](https://enigmas.javaijafoi.dev/es/acertijo/cuando-llega-la-noche/) (n.º 8216, enlace corto https://enigmas.javaijafoi.dev/es/8216)
+- [La señal en la Luna](https://enigmas.javaijafoi.dev/es/acertijo/la-senal-en-la-luna/) (n.º 7616, enlace corto https://enigmas.javaijafoi.dev/es/7616)
+- [La carta robada](https://enigmas.javaijafoi.dev/es/acertijo/la-carta-robada/) (n.º 2659, enlace corto https://enigmas.javaijafoi.dev/es/2659)
+- [El corazón que late](https://enigmas.javaijafoi.dev/es/acertijo/el-corazon-que-late/) (n.º 3289, enlace corto https://enigmas.javaijafoi.dev/es/3289)
+- [El maullido en la pared](https://enigmas.javaijafoi.dev/es/acertijo/el-maullido-en-la-pared/) (n.º 5132, enlace corto https://enigmas.javaijafoi.dev/es/5132)
+- [Llaman a la puerta](https://enigmas.javaijafoi.dev/es/acertijo/llaman-a-la-puerta/) (n.º 3865, enlace corto https://enigmas.javaijafoi.dev/es/3865)
+- [La respuesta del ordenador](https://enigmas.javaijafoi.dev/es/acertijo/la-respuesta-del-ordenador/) (n.º 6460, enlace corto https://enigmas.javaijafoi.dev/es/6460)
+- [El peatón](https://enigmas.javaijafoi.dev/es/acertijo/el-peaton/) (n.º 9582, enlace corto https://enigmas.javaijafoi.dev/es/9582)
+- [Hijo de sí mismo](https://enigmas.javaijafoi.dev/es/acertijo/hijo-de-si-mismo/) (n.º 2278, enlace corto https://enigmas.javaijafoi.dev/es/2278)
+- [El charco en el suelo](https://enigmas.javaijafoi.dev/es/acertijo/el-charco-en-el-suelo/) (n.º 7914, enlace corto https://enigmas.javaijafoi.dev/es/7914)
+- [La leche nueva](https://enigmas.javaijafoi.dev/es/acertijo/la-leche-nueva/) (n.º 7215, enlace corto https://enigmas.javaijafoi.dev/es/7215)
+- [El avión en la frontera](https://enigmas.javaijafoi.dev/es/acertijo/el-avion-en-la-frontera/) (n.º 6668, enlace corto https://enigmas.javaijafoi.dev/es/6668)
+- [Los tres interruptores](https://enigmas.javaijafoi.dev/es/acertijo/los-tres-interruptores/) (n.º 4999, enlace corto https://enigmas.javaijafoi.dev/es/4999)
+- [Las cajas mal etiquetadas](https://enigmas.javaijafoi.dev/es/acertijo/las-cajas-mal-etiquetadas/) (n.º 2626, enlace corto https://enigmas.javaijafoi.dev/es/2626)
+- [El ciego del farol](https://enigmas.javaijafoi.dev/es/acertijo/el-ciego-del-farol/) (n.º 5599, enlace corto https://enigmas.javaijafoi.dev/es/5599)
+- [La llave bajo la farola](https://enigmas.javaijafoi.dev/es/acertijo/la-llave-bajo-la-farola/) (n.º 1447, enlace corto https://enigmas.javaijafoi.dev/es/1447)
+- [El juicio de Salomón](https://enigmas.javaijafoi.dev/es/acertijo/el-juicio-de-salomon/) (n.º 8512, enlace corto https://enigmas.javaijafoi.dev/es/8512)
+- [La escala del barco](https://enigmas.javaijafoi.dev/es/acertijo/la-escala-del-barco/) (n.º 6196, enlace corto https://enigmas.javaijafoi.dev/es/6196)
+- [El perro que no ladró](https://enigmas.javaijafoi.dev/es/acertijo/el-perro-que-no-ladro/) (n.º 3122, enlace corto https://enigmas.javaijafoi.dev/es/3122)
+- [El hombre invisible](https://enigmas.javaijafoi.dev/es/acertijo/el-hombre-invisible/) (n.º 2917, enlace corto https://enigmas.javaijafoi.dev/es/2917)
+- [La foto del hijo](https://enigmas.javaijafoi.dev/es/acertijo/la-foto-del-hijo/) (n.º 2055, enlace corto https://enigmas.javaijafoi.dev/es/2055)
+- [El gallo del tejado](https://enigmas.javaijafoi.dev/es/acertijo/el-gallo-del-tejado/) (n.º 9620, enlace corto https://enigmas.javaijafoi.dev/es/9620)
+- [El tren sin humo](https://enigmas.javaijafoi.dev/es/acertijo/el-tren-sin-humo/) (n.º 1362, enlace corto https://enigmas.javaijafoi.dev/es/1362)
+- [El arca](https://enigmas.javaijafoi.dev/es/acertijo/el-arca/) (n.º 7029, enlace corto https://enigmas.javaijafoi.dev/es/7029)
+- [Las dos monedas](https://enigmas.javaijafoi.dev/es/acertijo/las-dos-monedas/) (n.º 7955, enlace corto https://enigmas.javaijafoi.dev/es/7955)
+- [La vela que se apagó](https://enigmas.javaijafoi.dev/es/acertijo/la-vela-que-se-apago/) (n.º 4384, enlace corto https://enigmas.javaijafoi.dev/es/4384)
+- [Los dos guardianes](https://enigmas.javaijafoi.dev/es/acertijo/los-dos-guardianes/) (n.º 1425, enlace corto https://enigmas.javaijafoi.dev/es/1425)
+- [Ni vestida ni desnuda](https://enigmas.javaijafoi.dev/es/acertijo/ni-vestida-ni-desnuda/) (n.º 8756, enlace corto https://enigmas.javaijafoi.dev/es/8756)
+
+## Enlaces
+- [Texto completo de los frentes](https://enigmas.javaijafoi.dev/es/llms-full.txt): todas las situaciones, por baraja, sin las explicaciones.
+- [Código](https://github.com/javaijafoi/enigmas): HTML y JavaScript puro, sin compilación.
+- [Portafolio del autor](https://javaijafoi.dev): otros proyectos.
+
+## Otros idiomas
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

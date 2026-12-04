@@ -11,6 +11,21 @@
   var KEY = 'sb_publishable_MJ29j25WCA42QkQedXvJew_2yrxz-2I';
   var left = ds.pos === 'left';
   var accent = ds.accent || '#ffd84a';
+  // Textos por língua (pelo <html lang>); português é o padrão.
+  var TXT = {
+    pt: ["Bug ou ideia?", "Avisar bug ou sugerir", "Conta o que aconteceu ou o que podia melhorar. É rápido.", "Achei um bug", "Tenho uma ideia", "Descreva aqui", "Mensagem", "Seu contato (opcional, se quiser resposta)", "Contato opcional", "Fechar", "Enviar", "Escreva um pouco mais.", "Aguarde alguns segundos.", "Enviando...", "Valeu! Recebi.", "Não deu para enviar. Tente de novo mais tarde."],
+    en: ["Bug or idea?", "Report a bug or suggest", "Tell us what happened or what could be better. It is quick.", "I found a bug", "I have an idea", "Describe it here", "Message", "Your contact (optional, if you want a reply)", "Optional contact", "Close", "Send", "Write a little more.", "Wait a few seconds.", "Sending...", "Thanks! Got it.", "Could not send. Try again later."],
+    es: ["¿Error o idea?", "Avisar de un error o sugerir", "Cuéntanos qué pasó o qué se puede mejorar. Es rápido.", "Encontré un error", "Tengo una idea", "Descríbelo aquí", "Mensaje", "Tu contacto (opcional, si quieres respuesta)", "Contacto opcional", "Cerrar", "Enviar", "Escribe un poco más.", "Espera unos segundos.", "Enviando...", "¡Gracias! Recibido.", "No se pudo enviar. Inténtalo más tarde."],
+    fr: ["Bug ou idée ?", "Signaler un bug ou suggérer", "Dis-nous ce qui s’est passé ou ce qui pourrait être mieux. C’est rapide.", "J’ai trouvé un bug", "J’ai une idée", "Décris-le ici", "Message", "Ton contact (facultatif, si tu veux une réponse)", "Contact facultatif", "Fermer", "Envoyer", "Écris un peu plus.", "Attends quelques secondes.", "Envoi...", "Merci ! Bien reçu.", "Envoi impossible. Réessaie plus tard."],
+    de: ["Fehler oder Idee?", "Fehler melden oder Vorschlag machen", "Erzähl, was passiert ist oder was besser sein könnte. Geht schnell.", "Ich habe einen Fehler gefunden", "Ich habe eine Idee", "Hier beschreiben", "Nachricht", "Dein Kontakt (optional, falls du eine Antwort willst)", "Kontakt optional", "Schließen", "Senden", "Schreib etwas mehr.", "Warte ein paar Sekunden.", "Wird gesendet...", "Danke! Angekommen.", "Senden fehlgeschlagen. Versuch es später noch einmal."],
+    ru: ["Ошибка или идея?", "Сообщить об ошибке или предложить", "Расскажите, что случилось или что можно улучшить. Это быстро.", "Я нашёл ошибку", "У меня есть идея", "Опишите здесь", "Сообщение", "Ваш контакт (необязательно, если нужен ответ)", "Контакт, необязательно", "Закрыть", "Отправить", "Напишите чуть подробнее.", "Подождите несколько секунд.", "Отправка...", "Спасибо! Получено.", "Не удалось отправить. Попробуйте позже."],
+    ar: ["خطأ أو فكرة؟", "الإبلاغ عن خطأ أو اقتراح", "أخبرنا بما حدث أو بما يمكن تحسينه. الأمر سريع.", "وجدت خطأ", "لديّ فكرة", "اكتب هنا", "الرسالة", "وسيلة تواصل (اختياري، إن أردت ردًا)", "تواصل اختياري", "إغلاق", "إرسال", "اكتب أكثر قليلًا.", "انتظر بضع ثوانٍ.", "جارٍ الإرسال...", "شكرًا! وصلت.", "تعذّر الإرسال. حاول لاحقًا."],
+    hi: ["बग या सुझाव?", "बग बताएँ या सुझाव दें", "बताएँ क्या हुआ या क्या बेहतर हो सकता है। जल्दी हो जाएगा।", "मुझे बग मिला", "मेरे पास एक सुझाव है", "यहाँ लिखें", "संदेश", "आपका संपर्क (वैकल्पिक, अगर जवाब चाहिए)", "वैकल्पिक संपर्क", "बंद करें", "भेजें", "थोड़ा और लिखें।", "कुछ सेकंड रुकें।", "भेजा जा रहा है...", "धन्यवाद! मिल गया।", "भेजा नहीं जा सका। बाद में फिर कोशिश करें।"],
+    zh: ["报错或建议？", "报告错误或提出建议", "说说发生了什么，或者哪里可以改进。很快的。", "我发现了错误", "我有个建议", "在这里描述", "留言", "你的联系方式（可选，如果需要回复）", "联系方式（可选）", "关闭", "发送", "请再多写一点。", "请稍等几秒。", "发送中...", "谢谢！已收到。", "发送失败，请稍后再试。"],
+    ja: ["不具合・アイデア", "不具合の報告・提案", "何が起きたか、どこを良くできるか教えてください。すぐ終わります。", "不具合を見つけた", "アイデアがある", "ここに書いてください", "メッセージ", "連絡先（任意、返信が欲しい場合）", "連絡先（任意）", "閉じる", "送信", "もう少し詳しく書いてください。", "数秒お待ちください。", "送信中...", "ありがとう！受け取りました。", "送信できませんでした。あとでもう一度お試しください。"]
+  };
+  var T = TXT[(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase()] || TXT.pt;
+  function h(s) { return s.replace(/[&<>"]/g, function (c) { return '&#' + c.charCodeAt(0) + ';'; }); }
 
   function ready(fn) {
     if (document.body) fn(); else document.addEventListener('DOMContentLoaded', fn);
@@ -44,15 +59,15 @@
       '.x{background:#33334a;color:#fff}' +
       '.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}' +
       '</style>' +
-      '<button class="fab" type="button" aria-haspopup="dialog">Bug ou ideia?</button>' +
+      '<button class="fab" type="button" aria-haspopup="dialog">' + h(T[0]) + '</button>' +
       '<div class="ov" role="dialog" aria-modal="true" aria-labelledby="ft"><div class="box">' +
-      '<h2 id="ft">Avisar bug ou sugerir</h2><p>Conta o que aconteceu ou o que podia melhorar. É rápido.</p>' +
-      '<div class="tabs"><button type="button" data-k="bug" aria-pressed="true">Achei um bug</button>' +
-      '<button type="button" data-k="sugestao" aria-pressed="false">Tenho uma ideia</button></div>' +
-      '<textarea maxlength="2000" placeholder="Descreva aqui" aria-label="Mensagem"></textarea>' +
+      '<h2 id="ft">' + h(T[1]) + '</h2><p>' + h(T[2]) + '</p>' +
+      '<div class="tabs"><button type="button" data-k="bug" aria-pressed="true">' + h(T[3]) + '</button>' +
+      '<button type="button" data-k="sugestao" aria-pressed="false">' + h(T[4]) + '</button></div>' +
+      '<textarea maxlength="2000" placeholder="' + h(T[5]) + '" aria-label="' + h(T[6]) + '"></textarea>' +
       '<input class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" name="site">' +
-      '<input class="ct" maxlength="200" placeholder="Seu contato (opcional, se quiser resposta)" aria-label="Contato opcional">' +
-      '<div class="row"><span class="msg" role="status"></span><button class="x" type="button">Fechar</button><button class="go" type="button">Enviar</button></div>' +
+      '<input class="ct" maxlength="200" placeholder="' + h(T[7]) + '" aria-label="' + h(T[8]) + '">' +
+      '<div class="row"><span class="msg" role="status"></span><button class="x" type="button">' + h(T[9]) + '</button><button class="go" type="button">' + h(T[10]) + '</button></div>' +
       '</div></div>';
 
     var $ = function (s) { return root.querySelector(s); };
@@ -86,11 +101,11 @@
 
     go.addEventListener('click', function () {
       var text = ta.value.trim();
-      if (text.length < 5) { msg.textContent = 'Escreva um pouco mais.'; return; }
+      if (text.length < 5) { msg.textContent = T[11]; return; }
       if (hp.value) { close(); return; }
       var last = 0; try { last = +localStorage.getItem('pico.fb.t') || 0; } catch (e) {}
-      if (Date.now() - last < 20000) { msg.textContent = 'Aguarde alguns segundos.'; return; }
-      go.disabled = true; msg.textContent = 'Enviando...';
+      if (Date.now() - last < 20000) { msg.textContent = T[12]; return; }
+      go.disabled = true; msg.textContent = T[13];
       var ac = window.AbortController ? new AbortController() : null;
       var tm = setTimeout(function () { if (ac) ac.abort(); }, 12000);
       fetch(URL_, {
@@ -107,11 +122,11 @@
         clearTimeout(tm);
         if (!r.ok) throw new Error(r.status);
         try { localStorage.setItem('pico.fb.t', String(Date.now())); } catch (e) {}
-        ta.value = ''; msg.textContent = 'Valeu! Recebi.';
+        ta.value = ''; msg.textContent = T[14];
         setTimeout(function () { close(); msg.textContent = ''; }, 1400);
       }).catch(function () {
         clearTimeout(tm);
-        msg.textContent = 'Não deu para enviar. Tente de novo mais tarde.';
+        msg.textContent = T[15];
       }).then(function () { go.disabled = false; });
     });
   });

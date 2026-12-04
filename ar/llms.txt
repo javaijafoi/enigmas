@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> لعبة بطاقات لألغاز التفكير الجانبي في المتصفح: وجه البطاقة يروي موقفًا غريبًا، والظهر يحفظ الحل، ومن يدير اللعبة يجيب بنعم أو لا فقط. 72 قصة في أربع مجموعات (36 من كلاسيكيات الإنترنت أعدنا روايتها بكلماتنا، و14 مقتبسة من قصص أو كتب أو أفلام، و22 أصلية)، مع تقييمات وتعليقات وإرسال قصص، بعشر لغات. من صنع Peter (@javaijafoi)، ساو باولو، البرازيل.
+
+بلا تسجيل. التقييمات والتعليقات مجهولة الهوية. لكل بطاقة شارة أصل (كلاسيكية من الإنترنت بكلماتنا، أو مقتبسة من قصة، أو أصلية، أو من المجتمع). الأسماء والنصوص والرسوم ليست من أي لعبة تجارية. صفحات الألغاز تعرض الوجه فقط، ويبقى الظهر داخل اللعبة.
+
+## طريقة الاستخدام
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/ar/): اختر مجموعة، واسحب بطاقة، واعرض الوجه بملء الشاشة واحتفظ بالظهر.
+- [طريقة اللعب](https://enigmas.javaijafoi.dev/ar/how-to-play/): القواعد في أربع خطوات.
+
+## المجموعات
+- [ظلام (قاسية)](https://enigmas.javaijafoi.dev/ar/deck/darkness/): قصص قاسية: ميتات غريبة وجرائم ومآسٍ. عائلة حساء القطرس. للمراهقين والكبار.
+- [غموض (خفيفة للكبار)](https://enigmas.javaijafoi.dev/ar/deck/mystery/): مواقف من الحياة اليومية، طريفة أو ذكية، بلا مآسٍ ثقيلة. كلاسيكيات التفكير الجانبي وحكايات الحكمة.
+- [خيال (خيال علمي وفانتازيا وما وراء الطبيعة)](https://enigmas.javaijafoi.dev/ar/deck/fantastic/): مركبات فضائية وروبوتات وتنانين وسحر وأشباح. على كل بطاقة شارة: خيال علمي أو فانتازيا أو ما وراء الطبيعة.
+- [لعب (للأطفال)](https://enigmas.javaijafoi.dev/ar/deck/playtime/): ألغاز خفيفة ومضحكة بلا تخويف، للعب مع الأطفال (ومع الكبار الذين يحبون التفكير).
+
+## الألغاز (الموقف فقط، بلا حل)
+- [غريق في الرمال](https://enigmas.javaijafoi.dev/ar/riddle/drowned-in-the-sand/) (رقم 3333، رابط مختصر https://enigmas.javaijafoi.dev/ar/3333)
+- [بطارية جديدة](https://enigmas.javaijafoi.dev/ar/riddle/a-new-battery/) (رقم 2155، رابط مختصر https://enigmas.javaijafoi.dev/ar/2155)
+- [أزرار متعبة](https://enigmas.javaijafoi.dev/ar/riddle/tired-keys/) (رقم 2455، رابط مختصر https://enigmas.javaijafoi.dev/ar/2455)
+- [هل من طبيب؟](https://enigmas.javaijafoi.dev/ar/riddle/is-there-a-doctor/) (رقم 2007، رابط مختصر https://enigmas.javaijafoi.dev/ar/2007)
+- [عود الثقاب في الصحراء](https://enigmas.javaijafoi.dev/ar/riddle/the-match-in-the-desert/) (رقم 3485، رابط مختصر https://enigmas.javaijafoi.dev/ar/3485)
+- [الغواص في الغابة](https://enigmas.javaijafoi.dev/ar/riddle/the-diver-in-the-forest/) (رقم 1187، رابط مختصر https://enigmas.javaijafoi.dev/ar/1187)
+- [حساء القطرس](https://enigmas.javaijafoi.dev/ar/riddle/albatross-soup/) (رقم 8514، رابط مختصر https://enigmas.javaijafoi.dev/ar/8514)
+- [الحقيبة المغلقة](https://enigmas.javaijafoi.dev/ar/riddle/the-unopened-pack/) (رقم 7829، رابط مختصر https://enigmas.javaijafoi.dev/ar/7829)
+- [بعد الجنازة](https://enigmas.javaijafoi.dev/ar/riddle/after-the-funeral/) (رقم 5431، رابط مختصر https://enigmas.javaijafoi.dev/ar/5431)
+- [العصير المثلّج](https://enigmas.javaijafoi.dev/ar/riddle/the-iced-juice/) (رقم 3538، رابط مختصر https://enigmas.javaijafoi.dev/ar/3538)
+- [الجرّاح](https://enigmas.javaijafoi.dev/ar/riddle/the-surgeon/) (رقم 3346، رابط مختصر https://enigmas.javaijafoi.dev/ar/3346)
+- [الطلقة قبل العشاء](https://enigmas.javaijafoi.dev/ar/riddle/the-shot-before-dinner/) (رقم 9488، رابط مختصر https://enigmas.javaijafoi.dev/ar/9488)
+- [أصغر من ابنته](https://enigmas.javaijafoi.dev/ar/riddle/younger-than-his-daughter/) (رقم 3563، رابط مختصر https://enigmas.javaijafoi.dev/ar/3563)
+- [اكتمل النسخ](https://enigmas.javaijafoi.dev/ar/riddle/copy-complete/) (رقم 7952، رابط مختصر https://enigmas.javaijafoi.dev/ar/7952)
+- [عشر ليالٍ بلا شمس](https://enigmas.javaijafoi.dev/ar/riddle/ten-nights-without-sun/) (رقم 9505، رابط مختصر https://enigmas.javaijafoi.dev/ar/9505)
+- [نسخة احتياطية قديمة](https://enigmas.javaijafoi.dev/ar/riddle/old-backup/) (رقم 6571، رابط مختصر https://enigmas.javaijafoi.dev/ar/6571)
+- [ستة أشهر من السقوط](https://enigmas.javaijafoi.dev/ar/riddle/six-months-of-falling/) (رقم 9639، رابط مختصر https://enigmas.javaijafoi.dev/ar/9639)
+- [العملة المردودة](https://enigmas.javaijafoi.dev/ar/riddle/the-returned-coin/) (رقم 6561، رابط مختصر https://enigmas.javaijafoi.dev/ar/6561)
+- [الرقّ الفارغ](https://enigmas.javaijafoi.dev/ar/riddle/the-blank-scroll/) (رقم 5186، رابط مختصر https://enigmas.javaijafoi.dev/ar/5186)
+- [القرية التي لا وجود لها](https://enigmas.javaijafoi.dev/ar/riddle/the-village-that-does-not-exist/) (رقم 3642، رابط مختصر https://enigmas.javaijafoi.dev/ar/3642)
+- [السباق المعكوس](https://enigmas.javaijafoi.dev/ar/riddle/the-backwards-race/) (رقم 3467، رابط مختصر https://enigmas.javaijafoi.dev/ar/3467)
+- [الورقة المبتلعة](https://enigmas.javaijafoi.dev/ar/riddle/the-swallowed-note/) (رقم 1941، رابط مختصر https://enigmas.javaijafoi.dev/ar/1941)
+- [الخط الأقصر](https://enigmas.javaijafoi.dev/ar/riddle/the-shorter-line/) (رقم 2366، رابط مختصر https://enigmas.javaijafoi.dev/ar/2366)
+- [جسر إيكيو](https://enigmas.javaijafoi.dev/ar/riddle/ikkyu-s-bridge/) (رقم 2320، رابط مختصر https://enigmas.javaijafoi.dev/ar/2320)
+- [نمور جحا](https://enigmas.javaijafoi.dev/ar/riddle/nasreddin-s-tigers/) (رقم 1603، رابط مختصر https://enigmas.javaijafoi.dev/ar/1603)
+- [الدهّان والأرضية](https://enigmas.javaijafoi.dev/ar/riddle/the-painter-and-the-floor/) (رقم 6475، رابط مختصر https://enigmas.javaijafoi.dev/ar/6475)
+- [مفاجأة!](https://enigmas.javaijafoi.dev/ar/riddle/surprise/) (رقم 3504، رابط مختصر https://enigmas.javaijafoi.dev/ar/3504)
+- [العاشرة في الأربعين](https://enigmas.javaijafoi.dev/ar/riddle/ten-at-forty/) (رقم 1834، رابط مختصر https://enigmas.javaijafoi.dev/ar/1834)
+- [علامة كاملة لورقة بيضاء](https://enigmas.javaijafoi.dev/ar/riddle/full-marks-for-a-blank-test/) (رقم 1185، رابط مختصر https://enigmas.javaijafoi.dev/ar/1185)
+- [انقطاع الكهرباء](https://enigmas.javaijafoi.dev/ar/riddle/the-blackout/) (رقم 5278، رابط مختصر https://enigmas.javaijafoi.dev/ar/5278)
+- [بلا ضوء في الغابة](https://enigmas.javaijafoi.dev/ar/riddle/no-light-in-the-forest/) (رقم 7340، رابط مختصر https://enigmas.javaijafoi.dev/ar/7340)
+- [بلا ظل](https://enigmas.javaijafoi.dev/ar/riddle/no-shadow/) (رقم 2576، رابط مختصر https://enigmas.javaijafoi.dev/ar/2576)
+- [عشرة طوابق وسبعة أزرار](https://enigmas.javaijafoi.dev/ar/riddle/ten-floors-seven-buttons/) (رقم 6318، رابط مختصر https://enigmas.javaijafoi.dev/ar/6318)
+- [الفُواق](https://enigmas.javaijafoi.dev/ar/riddle/the-hiccups/) (رقم 5063، رابط مختصر https://enigmas.javaijafoi.dev/ar/5063)
+- [أفلست!](https://enigmas.javaijafoi.dev/ar/riddle/i-m-bankrupt/) (رقم 8649، رابط مختصر https://enigmas.javaijafoi.dev/ar/8649)
+- [ثلاث انعطافات إلى اليسار](https://enigmas.javaijafoi.dev/ar/riddle/three-left-turns/) (رقم 8312، رابط مختصر https://enigmas.javaijafoi.dev/ar/8312)
+- [وزن الفيل](https://enigmas.javaijafoi.dev/ar/riddle/the-weight-of-the-elephant/) (رقم 4149، رابط مختصر https://enigmas.javaijafoi.dev/ar/4149)
+- [الجرّة المكسورة](https://enigmas.javaijafoi.dev/ar/riddle/the-broken-jar/) (رقم 3511، رابط مختصر https://enigmas.javaijafoi.dev/ar/3511)
+- [لون الدب](https://enigmas.javaijafoi.dev/ar/riddle/the-colour-of-the-bear/) (رقم 6582، رابط مختصر https://enigmas.javaijafoi.dev/ar/6582)
+- [ابنان لكن ليسا توأمين](https://enigmas.javaijafoi.dev/ar/riddle/two-sons-but-not-twins/) (رقم 7038، رابط مختصر https://enigmas.javaijafoi.dev/ar/7038)
+- [صلعان تحت المطر](https://enigmas.javaijafoi.dev/ar/riddle/bald-in-the-rain/) (رقم 7517، رابط مختصر https://enigmas.javaijafoi.dev/ar/7517)
+- [الجندي والمخلوق](https://enigmas.javaijafoi.dev/ar/riddle/the-soldier-and-the-creature/) (رقم 8043، رابط مختصر https://enigmas.javaijafoi.dev/ar/8043)
+- [البيت الخالي](https://enigmas.javaijafoi.dev/ar/riddle/the-house-with-nobody/) (رقم 4345، رابط مختصر https://enigmas.javaijafoi.dev/ar/4345)
+- [أسماء التسعة مليارات](https://enigmas.javaijafoi.dev/ar/riddle/the-nine-billion-names/) (رقم 5708، رابط مختصر https://enigmas.javaijafoi.dev/ar/5708)
+- [حين يأتي الليل](https://enigmas.javaijafoi.dev/ar/riddle/when-night-comes/) (رقم 8216، رابط مختصر https://enigmas.javaijafoi.dev/ar/8216)
+- [الإشارة على القمر](https://enigmas.javaijafoi.dev/ar/riddle/the-signal-on-the-moon/) (رقم 7616، رابط مختصر https://enigmas.javaijafoi.dev/ar/7616)
+- [الرسالة المسروقة](https://enigmas.javaijafoi.dev/ar/riddle/the-purloined-letter/) (رقم 2659، رابط مختصر https://enigmas.javaijafoi.dev/ar/2659)
+- [القلب النابض](https://enigmas.javaijafoi.dev/ar/riddle/the-beating-heart/) (رقم 3289، رابط مختصر https://enigmas.javaijafoi.dev/ar/3289)
+- [الصرخة في الجدار](https://enigmas.javaijafoi.dev/ar/riddle/the-cry-in-the-wall/) (رقم 5132، رابط مختصر https://enigmas.javaijafoi.dev/ar/5132)
+- [طرق على الباب](https://enigmas.javaijafoi.dev/ar/riddle/the-knock-on-the-door/) (رقم 3865، رابط مختصر https://enigmas.javaijafoi.dev/ar/3865)
+- [جواب الحاسوب](https://enigmas.javaijafoi.dev/ar/riddle/the-computer-s-answer/) (رقم 6460، رابط مختصر https://enigmas.javaijafoi.dev/ar/6460)
+- [الماشي](https://enigmas.javaijafoi.dev/ar/riddle/the-pedestrian/) (رقم 9582، رابط مختصر https://enigmas.javaijafoi.dev/ar/9582)
+- [ابن نفسه](https://enigmas.javaijafoi.dev/ar/riddle/his-own-son/) (رقم 2278، رابط مختصر https://enigmas.javaijafoi.dev/ar/2278)
+- [البركة على الأرض](https://enigmas.javaijafoi.dev/ar/riddle/the-puddle-on-the-floor/) (رقم 7914، رابط مختصر https://enigmas.javaijafoi.dev/ar/7914)
+- [الحليب الطازج](https://enigmas.javaijafoi.dev/ar/riddle/the-fresh-milk/) (رقم 7215، رابط مختصر https://enigmas.javaijafoi.dev/ar/7215)
+- [الطائرة على الحدود](https://enigmas.javaijafoi.dev/ar/riddle/the-plane-on-the-border/) (رقم 6668، رابط مختصر https://enigmas.javaijafoi.dev/ar/6668)
+- [المفاتيح الثلاثة](https://enigmas.javaijafoi.dev/ar/riddle/the-three-switches/) (رقم 4999، رابط مختصر https://enigmas.javaijafoi.dev/ar/4999)
+- [الصناديق الخاطئة](https://enigmas.javaijafoi.dev/ar/riddle/the-mislabelled-boxes/) (رقم 2626، رابط مختصر https://enigmas.javaijafoi.dev/ar/2626)
+- [الأعمى والفانوس](https://enigmas.javaijafoi.dev/ar/riddle/the-blind-man-s-lantern/) (رقم 5599، رابط مختصر https://enigmas.javaijafoi.dev/ar/5599)
+- [المفتاح تحت المصباح](https://enigmas.javaijafoi.dev/ar/riddle/the-key-under-the-streetlight/) (رقم 1447، رابط مختصر https://enigmas.javaijafoi.dev/ar/1447)
+- [حكم سليمان](https://enigmas.javaijafoi.dev/ar/riddle/the-judgement-of-solomon/) (رقم 8512، رابط مختصر https://enigmas.javaijafoi.dev/ar/8512)
+- [سلّم السفينة](https://enigmas.javaijafoi.dev/ar/riddle/the-ship-s-ladder/) (رقم 6196، رابط مختصر https://enigmas.javaijafoi.dev/ar/6196)
+- [الكلب الذي لم ينبح](https://enigmas.javaijafoi.dev/ar/riddle/the-dog-that-did-not-bark/) (رقم 3122، رابط مختصر https://enigmas.javaijafoi.dev/ar/3122)
+- [الرجل الخفي](https://enigmas.javaijafoi.dev/ar/riddle/the-invisible-man/) (رقم 2917، رابط مختصر https://enigmas.javaijafoi.dev/ar/2917)
+- [صورة الابن](https://enigmas.javaijafoi.dev/ar/riddle/the-photo-of-the-son/) (رقم 2055، رابط مختصر https://enigmas.javaijafoi.dev/ar/2055)
+- [الديك على السطح](https://enigmas.javaijafoi.dev/ar/riddle/the-rooster-on-the-roof/) (رقم 9620، رابط مختصر https://enigmas.javaijafoi.dev/ar/9620)
+- [القطار بلا دخان](https://enigmas.javaijafoi.dev/ar/riddle/the-train-with-no-smoke/) (رقم 1362، رابط مختصر https://enigmas.javaijafoi.dev/ar/1362)
+- [السفينة](https://enigmas.javaijafoi.dev/ar/riddle/the-ark/) (رقم 7029، رابط مختصر https://enigmas.javaijafoi.dev/ar/7029)
+- [القطعتان النقديتان](https://enigmas.javaijafoi.dev/ar/riddle/the-two-coins/) (رقم 7955، رابط مختصر https://enigmas.javaijafoi.dev/ar/7955)
+- [الشمعة التي انطفأت](https://enigmas.javaijafoi.dev/ar/riddle/the-candle-that-went-out/) (رقم 4384، رابط مختصر https://enigmas.javaijafoi.dev/ar/4384)
+- [الحارسان](https://enigmas.javaijafoi.dev/ar/riddle/the-two-guards/) (رقم 1425، رابط مختصر https://enigmas.javaijafoi.dev/ar/1425)
+- [لا مكسوّة ولا عارية](https://enigmas.javaijafoi.dev/ar/riddle/neither-dressed-nor-naked/) (رقم 8756، رابط مختصر https://enigmas.javaijafoi.dev/ar/8756)
+
+## روابط
+- [النص الكامل لوجوه البطاقات](https://enigmas.javaijafoi.dev/ar/llms-full.txt): كل المواقف حسب المجموعة، بلا حلول.
+- [الشيفرة](https://github.com/javaijafoi/enigmas): HTML وJavaScript خالصان، بلا بناء.
+- [أعمال المؤلف](https://javaijafoi.dev): مشاريع أخرى.
+
+## لغات أخرى
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> Карточная игра в данетки в браузере: на лицевой стороне странная ситуация, на обороте разгадка, а ведущий отвечает только «да» или «нет». 72 истории в четырёх колодах (36 классик интернета, пересказанных своими словами, 14 адаптаций рассказов, книг или фильмов и 22 оригинальные), с оценками, комментариями и отправкой историй, на десяти языках. Автор: Peter (@javaijafoi), Сан-Паулу, Бразилия.
+
+Без регистрации. Оценки и комментарии анонимны. У каждой карточки есть значок происхождения (классика интернета своими словами, адаптация рассказа, оригинальная или от сообщества). Имена, тексты и рисунки не взяты ни из какой коммерческой игры. Страницы загадок показывают только лицевую сторону; оборот остаётся в игре.
+
+## Как пользоваться
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/ru/): выберите колоду, вытяните карточку, покажите лицевую сторону на весь экран, а оборот оставьте себе.
+- [Как играть](https://enigmas.javaijafoi.dev/ru/how-to-play/): правила в четыре шага.
+
+## Колоды
+- [Мрак (Жёсткие)](https://enigmas.javaijafoi.dev/ru/deck/darkness/): Мрачные истории: странные смерти, преступления и трагедии. Компания супа из альбатроса. Для подростков и взрослых.
+- [Тайна (Лёгкие для взрослых)](https://enigmas.javaijafoi.dev/ru/deck/mystery/): Будничные ситуации, забавные или хитрые, без тяжёлых трагедий. Классика нестандартного мышления и притчи.
+- [Фантастика (Фантастика, фэнтези и мистика)](https://enigmas.javaijafoi.dev/ru/deck/fantastic/): Корабли, роботы, драконы, магия и привидения. На каждой карточке значок: научная фантастика, фэнтези или мистика.
+- [Игра (Детские)](https://enigmas.javaijafoi.dev/ru/deck/playtime/): Лёгкие и смешные загадки без страшилок, чтобы играть с детьми (и взрослыми, которые любят подумать).
+
+## Загадки (только ситуация, без разгадки)
+- [Утонул в песках](https://enigmas.javaijafoi.dev/ru/riddle/drowned-in-the-sand/) (№ 3333, короткая ссылка https://enigmas.javaijafoi.dev/ru/3333)
+- [Новая батарейка](https://enigmas.javaijafoi.dev/ru/riddle/a-new-battery/) (№ 2155, короткая ссылка https://enigmas.javaijafoi.dev/ru/2155)
+- [Уставшие кнопки](https://enigmas.javaijafoi.dev/ru/riddle/tired-keys/) (№ 2455, короткая ссылка https://enigmas.javaijafoi.dev/ru/2455)
+- [Есть ли здесь врач?](https://enigmas.javaijafoi.dev/ru/riddle/is-there-a-doctor/) (№ 2007, короткая ссылка https://enigmas.javaijafoi.dev/ru/2007)
+- [Спичка в пустыне](https://enigmas.javaijafoi.dev/ru/riddle/the-match-in-the-desert/) (№ 3485, короткая ссылка https://enigmas.javaijafoi.dev/ru/3485)
+- [Водолаз в лесу](https://enigmas.javaijafoi.dev/ru/riddle/the-diver-in-the-forest/) (№ 1187, короткая ссылка https://enigmas.javaijafoi.dev/ru/1187)
+- [Суп из альбатроса](https://enigmas.javaijafoi.dev/ru/riddle/albatross-soup/) (№ 8514, короткая ссылка https://enigmas.javaijafoi.dev/ru/8514)
+- [Нераскрытый рюкзак](https://enigmas.javaijafoi.dev/ru/riddle/the-unopened-pack/) (№ 7829, короткая ссылка https://enigmas.javaijafoi.dev/ru/7829)
+- [После похорон](https://enigmas.javaijafoi.dev/ru/riddle/after-the-funeral/) (№ 5431, короткая ссылка https://enigmas.javaijafoi.dev/ru/5431)
+- [Холодный сок](https://enigmas.javaijafoi.dev/ru/riddle/the-iced-juice/) (№ 3538, короткая ссылка https://enigmas.javaijafoi.dev/ru/3538)
+- [Хирург](https://enigmas.javaijafoi.dev/ru/riddle/the-surgeon/) (№ 3346, короткая ссылка https://enigmas.javaijafoi.dev/ru/3346)
+- [Выстрел перед ужином](https://enigmas.javaijafoi.dev/ru/riddle/the-shot-before-dinner/) (№ 9488, короткая ссылка https://enigmas.javaijafoi.dev/ru/9488)
+- [Моложе дочери](https://enigmas.javaijafoi.dev/ru/riddle/younger-than-his-daughter/) (№ 3563, короткая ссылка https://enigmas.javaijafoi.dev/ru/3563)
+- [Копия готова](https://enigmas.javaijafoi.dev/ru/riddle/copy-complete/) (№ 7952, короткая ссылка https://enigmas.javaijafoi.dev/ru/7952)
+- [Десять ночей без солнца](https://enigmas.javaijafoi.dev/ru/riddle/ten-nights-without-sun/) (№ 9505, короткая ссылка https://enigmas.javaijafoi.dev/ru/9505)
+- [Старая копия](https://enigmas.javaijafoi.dev/ru/riddle/old-backup/) (№ 6571, короткая ссылка https://enigmas.javaijafoi.dev/ru/6571)
+- [Полгода падения](https://enigmas.javaijafoi.dev/ru/riddle/six-months-of-falling/) (№ 9639, короткая ссылка https://enigmas.javaijafoi.dev/ru/9639)
+- [Возвращённая монета](https://enigmas.javaijafoi.dev/ru/riddle/the-returned-coin/) (№ 6561, короткая ссылка https://enigmas.javaijafoi.dev/ru/6561)
+- [Пустой свиток](https://enigmas.javaijafoi.dev/ru/riddle/the-blank-scroll/) (№ 5186, короткая ссылка https://enigmas.javaijafoi.dev/ru/5186)
+- [Деревня, которой нет](https://enigmas.javaijafoi.dev/ru/riddle/the-village-that-does-not-exist/) (№ 3642, короткая ссылка https://enigmas.javaijafoi.dev/ru/3642)
+- [Скачки наоборот](https://enigmas.javaijafoi.dev/ru/riddle/the-backwards-race/) (№ 3467, короткая ссылка https://enigmas.javaijafoi.dev/ru/3467)
+- [Проглоченная записка](https://enigmas.javaijafoi.dev/ru/riddle/the-swallowed-note/) (№ 1941, короткая ссылка https://enigmas.javaijafoi.dev/ru/1941)
+- [Линия покороче](https://enigmas.javaijafoi.dev/ru/riddle/the-shorter-line/) (№ 2366, короткая ссылка https://enigmas.javaijafoi.dev/ru/2366)
+- [Мост Иккю](https://enigmas.javaijafoi.dev/ru/riddle/ikkyu-s-bridge/) (№ 2320, короткая ссылка https://enigmas.javaijafoi.dev/ru/2320)
+- [Тигры Насреддина](https://enigmas.javaijafoi.dev/ru/riddle/nasreddin-s-tigers/) (№ 1603, короткая ссылка https://enigmas.javaijafoi.dev/ru/1603)
+- [Маляр и пол](https://enigmas.javaijafoi.dev/ru/riddle/the-painter-and-the-floor/) (№ 6475, короткая ссылка https://enigmas.javaijafoi.dev/ru/6475)
+- [Сюрприз!](https://enigmas.javaijafoi.dev/ru/riddle/surprise/) (№ 3504, короткая ссылка https://enigmas.javaijafoi.dev/ru/3504)
+- [Десять лет в сорок](https://enigmas.javaijafoi.dev/ru/riddle/ten-at-forty/) (№ 1834, короткая ссылка https://enigmas.javaijafoi.dev/ru/1834)
+- [Пятёрка за пустой лист](https://enigmas.javaijafoi.dev/ru/riddle/full-marks-for-a-blank-test/) (№ 1185, короткая ссылка https://enigmas.javaijafoi.dev/ru/1185)
+- [Когда погас свет](https://enigmas.javaijafoi.dev/ru/riddle/the-blackout/) (№ 5278, короткая ссылка https://enigmas.javaijafoi.dev/ru/5278)
+- [Без света в лесу](https://enigmas.javaijafoi.dev/ru/riddle/no-light-in-the-forest/) (№ 7340, короткая ссылка https://enigmas.javaijafoi.dev/ru/7340)
+- [Без тени](https://enigmas.javaijafoi.dev/ru/riddle/no-shadow/) (№ 2576, короткая ссылка https://enigmas.javaijafoi.dev/ru/2576)
+- [Десять этажей, семь кнопок](https://enigmas.javaijafoi.dev/ru/riddle/ten-floors-seven-buttons/) (№ 6318, короткая ссылка https://enigmas.javaijafoi.dev/ru/6318)
+- [Икота](https://enigmas.javaijafoi.dev/ru/riddle/the-hiccups/) (№ 5063, короткая ссылка https://enigmas.javaijafoi.dev/ru/5063)
+- [Я банкрот!](https://enigmas.javaijafoi.dev/ru/riddle/i-m-bankrupt/) (№ 8649, короткая ссылка https://enigmas.javaijafoi.dev/ru/8649)
+- [Три поворота налево](https://enigmas.javaijafoi.dev/ru/riddle/three-left-turns/) (№ 8312, короткая ссылка https://enigmas.javaijafoi.dev/ru/8312)
+- [Вес слона](https://enigmas.javaijafoi.dev/ru/riddle/the-weight-of-the-elephant/) (№ 4149, короткая ссылка https://enigmas.javaijafoi.dev/ru/4149)
+- [Разбитый кувшин](https://enigmas.javaijafoi.dev/ru/riddle/the-broken-jar/) (№ 3511, короткая ссылка https://enigmas.javaijafoi.dev/ru/3511)
+- [Цвет медведя](https://enigmas.javaijafoi.dev/ru/riddle/the-colour-of-the-bear/) (№ 6582, короткая ссылка https://enigmas.javaijafoi.dev/ru/6582)
+- [Два сына, но не близнецы](https://enigmas.javaijafoi.dev/ru/riddle/two-sons-but-not-twins/) (№ 7038, короткая ссылка https://enigmas.javaijafoi.dev/ru/7038)
+- [Лысые под дождём](https://enigmas.javaijafoi.dev/ru/riddle/bald-in-the-rain/) (№ 7517, короткая ссылка https://enigmas.javaijafoi.dev/ru/7517)
+- [Солдат и существо](https://enigmas.javaijafoi.dev/ru/riddle/the-soldier-and-the-creature/) (№ 8043, короткая ссылка https://enigmas.javaijafoi.dev/ru/8043)
+- [Дом без людей](https://enigmas.javaijafoi.dev/ru/riddle/the-house-with-nobody/) (№ 4345, короткая ссылка https://enigmas.javaijafoi.dev/ru/4345)
+- [Девять миллиардов имён](https://enigmas.javaijafoi.dev/ru/riddle/the-nine-billion-names/) (№ 5708, короткая ссылка https://enigmas.javaijafoi.dev/ru/5708)
+- [Когда приходит ночь](https://enigmas.javaijafoi.dev/ru/riddle/when-night-comes/) (№ 8216, короткая ссылка https://enigmas.javaijafoi.dev/ru/8216)
+- [Сигнал на Луне](https://enigmas.javaijafoi.dev/ru/riddle/the-signal-on-the-moon/) (№ 7616, короткая ссылка https://enigmas.javaijafoi.dev/ru/7616)
+- [Похищенное письмо](https://enigmas.javaijafoi.dev/ru/riddle/the-purloined-letter/) (№ 2659, короткая ссылка https://enigmas.javaijafoi.dev/ru/2659)
+- [Стучащее сердце](https://enigmas.javaijafoi.dev/ru/riddle/the-beating-heart/) (№ 3289, короткая ссылка https://enigmas.javaijafoi.dev/ru/3289)
+- [Крик в стене](https://enigmas.javaijafoi.dev/ru/riddle/the-cry-in-the-wall/) (№ 5132, короткая ссылка https://enigmas.javaijafoi.dev/ru/5132)
+- [Стук в дверь](https://enigmas.javaijafoi.dev/ru/riddle/the-knock-on-the-door/) (№ 3865, короткая ссылка https://enigmas.javaijafoi.dev/ru/3865)
+- [Ответ компьютера](https://enigmas.javaijafoi.dev/ru/riddle/the-computer-s-answer/) (№ 6460, короткая ссылка https://enigmas.javaijafoi.dev/ru/6460)
+- [Пешеход](https://enigmas.javaijafoi.dev/ru/riddle/the-pedestrian/) (№ 9582, короткая ссылка https://enigmas.javaijafoi.dev/ru/9582)
+- [Сын самого себя](https://enigmas.javaijafoi.dev/ru/riddle/his-own-son/) (№ 2278, короткая ссылка https://enigmas.javaijafoi.dev/ru/2278)
+- [Лужа на полу](https://enigmas.javaijafoi.dev/ru/riddle/the-puddle-on-the-floor/) (№ 7914, короткая ссылка https://enigmas.javaijafoi.dev/ru/7914)
+- [Свежее молоко](https://enigmas.javaijafoi.dev/ru/riddle/the-fresh-milk/) (№ 7215, короткая ссылка https://enigmas.javaijafoi.dev/ru/7215)
+- [Самолёт на границе](https://enigmas.javaijafoi.dev/ru/riddle/the-plane-on-the-border/) (№ 6668, короткая ссылка https://enigmas.javaijafoi.dev/ru/6668)
+- [Три выключателя](https://enigmas.javaijafoi.dev/ru/riddle/the-three-switches/) (№ 4999, короткая ссылка https://enigmas.javaijafoi.dev/ru/4999)
+- [Перепутанные ящики](https://enigmas.javaijafoi.dev/ru/riddle/the-mislabelled-boxes/) (№ 2626, короткая ссылка https://enigmas.javaijafoi.dev/ru/2626)
+- [Слепой с фонарём](https://enigmas.javaijafoi.dev/ru/riddle/the-blind-man-s-lantern/) (№ 5599, короткая ссылка https://enigmas.javaijafoi.dev/ru/5599)
+- [Ключ под фонарём](https://enigmas.javaijafoi.dev/ru/riddle/the-key-under-the-streetlight/) (№ 1447, короткая ссылка https://enigmas.javaijafoi.dev/ru/1447)
+- [Суд Соломона](https://enigmas.javaijafoi.dev/ru/riddle/the-judgement-of-solomon/) (№ 8512, короткая ссылка https://enigmas.javaijafoi.dev/ru/8512)
+- [Трап корабля](https://enigmas.javaijafoi.dev/ru/riddle/the-ship-s-ladder/) (№ 6196, короткая ссылка https://enigmas.javaijafoi.dev/ru/6196)
+- [Собака, которая не лаяла](https://enigmas.javaijafoi.dev/ru/riddle/the-dog-that-did-not-bark/) (№ 3122, короткая ссылка https://enigmas.javaijafoi.dev/ru/3122)
+- [Невидимка](https://enigmas.javaijafoi.dev/ru/riddle/the-invisible-man/) (№ 2917, короткая ссылка https://enigmas.javaijafoi.dev/ru/2917)
+- [Фото сына](https://enigmas.javaijafoi.dev/ru/riddle/the-photo-of-the-son/) (№ 2055, короткая ссылка https://enigmas.javaijafoi.dev/ru/2055)
+- [Петух на крыше](https://enigmas.javaijafoi.dev/ru/riddle/the-rooster-on-the-roof/) (№ 9620, короткая ссылка https://enigmas.javaijafoi.dev/ru/9620)
+- [Поезд без дыма](https://enigmas.javaijafoi.dev/ru/riddle/the-train-with-no-smoke/) (№ 1362, короткая ссылка https://enigmas.javaijafoi.dev/ru/1362)
+- [Ковчег](https://enigmas.javaijafoi.dev/ru/riddle/the-ark/) (№ 7029, короткая ссылка https://enigmas.javaijafoi.dev/ru/7029)
+- [Две монеты](https://enigmas.javaijafoi.dev/ru/riddle/the-two-coins/) (№ 7955, короткая ссылка https://enigmas.javaijafoi.dev/ru/7955)
+- [Погасшая свеча](https://enigmas.javaijafoi.dev/ru/riddle/the-candle-that-went-out/) (№ 4384, короткая ссылка https://enigmas.javaijafoi.dev/ru/4384)
+- [Два стража](https://enigmas.javaijafoi.dev/ru/riddle/the-two-guards/) (№ 1425, короткая ссылка https://enigmas.javaijafoi.dev/ru/1425)
+- [Ни одета, ни раздета](https://enigmas.javaijafoi.dev/ru/riddle/neither-dressed-nor-naked/) (№ 8756, короткая ссылка https://enigmas.javaijafoi.dev/ru/8756)
+
+## Ссылки
+- [Полный текст лицевых сторон](https://enigmas.javaijafoi.dev/ru/llms-full.txt): все ситуации по колодам, без разгадок.
+- [Код](https://github.com/javaijafoi/enigmas): чистые HTML и JavaScript, без сборки.
+- [Портфолио автора](https://javaijafoi.dev): другие проекты.
+
+## Другие языки
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

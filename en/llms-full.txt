@@ -1,0 +1,303 @@
+# Pico Enigmas: every situation
+
+> 72 lateral thinking puzzles (https://enigmas.javaijafoi.dev/en/). Only the front of each card appears here; the explanations stay in the game. The game master only answers yes, no or irrelevant.
+
+## Darkness deck (Grim)
+Grim stories: strange deaths, crimes and tragedies. The albatross soup crowd. For teens and adults.
+
+### Drowned in the sand (No. 3333, Original)
+On a day without a single cloud in the sky, a man drowned in the middle of the desert. How?
+https://enigmas.javaijafoi.dev/en/riddle/drowned-in-the-sand/
+
+### A new battery (No. 2155, Original)
+The room had been locked since 1994. No footprints and no marks on the door. Even so, Marlene knew someone had been inside last week. How?
+https://enigmas.javaijafoi.dev/en/riddle/a-new-battery/
+
+### Tired keys (No. 2455, Original)
+Without seeing anyone type, the thief found out the four digits of the safe code just by looking at the keypad. How?
+https://enigmas.javaijafoi.dev/en/riddle/tired-keys/
+
+### Is there a doctor? (No. 2007, Original)
+On a crowded train someone shouted: "Is there a doctor here?". The only doctor on board heard it, did not get up, and nobody blamed him. Why?
+https://enigmas.javaijafoi.dev/en/riddle/is-there-a-doctor/
+
+### Albatross soup (No. 8514, Internet classic)
+A man walks into a seaside restaurant and orders albatross soup. He tastes one spoonful, falls silent, pays the bill and walks to the end of the pier, where he throws himself into the sea. Why?
+https://enigmas.javaijafoi.dev/en/riddle/albatross-soup/
+
+### The unopened pack (No. 7829, Internet classic)
+A man is found dead in an open field. There is nobody nearby, no sign of a struggle, only a closed pack on his back. What happened?
+https://enigmas.javaijafoi.dev/en/riddle/the-unopened-pack/
+
+### After the funeral (No. 5431, Internet classic)
+At a funeral, a woman meets a charming man, but he leaves without giving any contact. A few days later, she kills her own sister. Why?
+https://enigmas.javaijafoi.dev/en/riddle/after-the-funeral/
+
+### The shot before dinner (No. 9488, Internet classic)
+A man shoots his wife, holds her under a liquid for a few minutes and then hangs her up on a line. Then the two of them go out to dinner arm in arm, smiling. Nobody was hurt. How?
+https://enigmas.javaijafoi.dev/en/riddle/the-shot-before-dinner/
+
+### The puddle on the floor (No. 7914, Internet classic)
+A man is found hanged in the middle of an empty warehouse. There is no chair, box, ladder or anything he could have climbed on. Only a puddle of water on the floor, right under his feet. How did he get up there?
+https://enigmas.javaijafoi.dev/en/riddle/the-puddle-on-the-floor/
+
+### The fresh milk (No. 7215, Original)
+Mrs Cida lives alone, and only she has the key to the house. Before travelling for a month, she emptied the fridge. When she came back, she opened it, saw a carton of milk with a use-by date of the following week and ran out to call the police. Why?
+https://enigmas.javaijafoi.dev/en/riddle/the-fresh-milk/
+
+## Mystery deck (Light adult)
+Everyday situations, silly or clever, with no heavy tragedy. Lateral thinking classics and wisdom tales.
+
+### The match in the desert (No. 3485, Internet classic)
+A man is found dead in the middle of the desert, completely naked, with half a matchstick in his closed hand. There are no footprints around the body. What happened?
+https://enigmas.javaijafoi.dev/en/riddle/the-match-in-the-desert/
+
+### The diver in the forest (No. 1187, Internet classic)
+After a huge wildfire, firefighters find a man dead in the middle of the burnt forest. He is wearing a wetsuit, flippers and an air tank. The nearest sea is miles away. How did he get there?
+https://enigmas.javaijafoi.dev/en/riddle/the-diver-in-the-forest/
+
+### The iced juice (No. 3538, Internet classic)
+At a picnic on a hot day, four friends drank juice from the same jug, one after another. The first was fine; the last ended up in hospital, poisoned. The juice, the jug and the glasses were clean. How?
+https://enigmas.javaijafoi.dev/en/riddle/the-iced-juice/
+
+### The surgeon (No. 3346, Internet classic)
+A father and his son are in a car crash. The father dies on the spot. The boy, badly hurt, is rushed to hospital, where the surgeon on duty looks at him and says: "I can't operate, this boy is my son." How is that possible?
+https://enigmas.javaijafoi.dev/en/riddle/the-surgeon/
+
+### The backwards race (No. 3467, Internet classic)
+An old king, to choose between his two sons, announced a horse race to the next town: whoever arrived last would inherit the throne. Both stood still; nobody wanted to get ahead. A wise man whispered two words and they galloped off. What were the words?
+https://enigmas.javaijafoi.dev/en/riddle/the-backwards-race/
+
+### The swallowed note (No. 1941, Internet classic)
+A king decided to condemn a prisoner he knew was innocent. To look fair, he let him draw one of two notes from a bag, "free" or "death". But he wrote "death" on both. The prisoner realised, drew a note, swallowed it and said: "Look at the one that is left." Why did that save him?
+https://enigmas.javaijafoi.dev/en/riddle/the-swallowed-note/
+
+### The shorter line (No. 2366, Internet classic)
+Emperor Akbar drew a line on the floor of his court and challenged his courtiers: "Make this line shorter without erasing it or touching it." Nobody knew how, until Birbal, his cleverest adviser, stood up. What did he do?
+https://enigmas.javaijafoi.dev/en/riddle/the-shorter-line/
+
+### Ikkyu's bridge (No. 2320, Internet classic)
+In a Japanese village, a rich man wanted to stop the little monk Ikkyu from using his bridge and put up a sign: "Kono hashi wataru bekarazu". Ikkyu crossed the whole bridge without disobeying the sign, and the rich man could not complain. How?
+https://enigmas.javaijafoi.dev/en/riddle/ikkyu-s-bridge/
+
+### Nasreddin's tigers (No. 1603, Internet classic)
+Wise Nasreddin, in a square where there had never been a single tiger, was throwing breadcrumbs on the ground all around him. A neighbour asked why, and the answer left the neighbour speechless. What was the answer?
+https://enigmas.javaijafoi.dev/en/riddle/nasreddin-s-tigers/
+
+### The purloined letter (No. 2659, Adapted from a story)
+A minister steals a compromising letter and hides it. The police search his flat for months: they open furniture, pierce cushions, examine every floorboard with a magnifying glass. Nothing. An amateur detective walks in, looks around and leaves with the letter. Where was it?
+https://enigmas.javaijafoi.dev/en/riddle/the-purloined-letter/
+
+### The plane on the border (No. 6668, Original)
+A plane crashes exactly on the border between Brazil and Uruguay. In which of the two countries do they bury the survivors?
+https://enigmas.javaijafoi.dev/en/riddle/the-plane-on-the-border/
+
+### The three switches (No. 4999, Internet classic)
+Outside a closed room there are three switches, and only one of them turns on the lamp inside. You cannot see anything through the door and you may enter the room only once. How do you find the right switch?
+https://enigmas.javaijafoi.dev/en/riddle/the-three-switches/
+
+### The mislabelled boxes (No. 2626, Internet classic)
+Three boxes are labelled "apples", "oranges" and "apples and oranges". All the labels are wrong. You may take one fruit from just one box, without looking inside, to work out what is in all three. Which box do you take it from?
+https://enigmas.javaijafoi.dev/en/riddle/the-mislabelled-boxes/
+
+### The blind man's lantern (No. 5599, Internet classic)
+Every night a blind man crosses the town carrying a lit lantern. He sees nothing with it. Why does he carry it?
+https://enigmas.javaijafoi.dev/en/riddle/the-blind-man-s-lantern/
+
+### The key under the streetlight (No. 1447, Internet classic)
+Nasreddin was crawling in the street under a streetlight, looking for something. A neighbour stopped to help: "What did you lose?" "My key." "Where?" "Inside my house." Even so, the two kept searching in the street. Why?
+https://enigmas.javaijafoi.dev/en/riddle/the-key-under-the-streetlight/
+
+### The judgement of Solomon (No. 8512, Internet classic)
+Two women were fighting over the same baby, and each swore she was the mother. The king called for a sword and announced he would cut the child in half, one half for each. That way he found out who the real mother was. How?
+https://enigmas.javaijafoi.dev/en/riddle/the-judgement-of-solomon/
+
+### The ship's ladder (No. 6196, Internet classic)
+A floating ship has a rope ladder hanging over its side, with 10 rungs, 4 of them under water. The tide rises 50 centimetres an hour and the rungs are 25 centimetres apart. After two hours, how many rungs will be under water?
+https://enigmas.javaijafoi.dev/en/riddle/the-ship-s-ladder/
+
+### The dog that did not bark (No. 3122, Adapted from a story)
+One night, a racehorse was stolen from a stable guarded by a dog that nobody heard bark. The detective said the dog's silence was the proof of who had done it. How?
+https://enigmas.javaijafoi.dev/en/riddle/the-dog-that-did-not-bark/
+
+### The invisible man (No. 2917, Adapted from a story)
+Four people were watching the only two entrances to a building and swore nobody went in. Even so, a man was killed inside, and the killer walked out in full view of everyone. How did nobody see him?
+https://enigmas.javaijafoi.dev/en/riddle/the-invisible-man/
+
+### The photo of the son (No. 2055, Internet classic)
+A man points at a photo and says: "I have no brothers or sisters, but this man's father is my father's son." Whose photo is it?
+https://enigmas.javaijafoi.dev/en/riddle/the-photo-of-the-son/
+
+## Fantastic deck (Sci-fi, fantasy and supernatural)
+Spaceships, robots, dragons, magic and hauntings. Each card has a badge saying whether it is sci-fi, fantasy or supernatural.
+
+### Younger than his daughter (No. 3563, Original)
+Astronaut Theo came back from a trip, and his daughter, whom he had left at age 5, was older than him. Nobody lied or used make-up. How?
+https://enigmas.javaijafoi.dev/en/riddle/younger-than-his-daughter/
+
+### Copy complete (No. 7952, Original)
+The screen said "Transport completed successfully". Julio, still in the departure booth, fell to his knees. Why?
+https://enigmas.javaijafoi.dev/en/riddle/copy-complete/
+
+### Ten nights without sun (No. 9505, Original)
+In the lunar colony, Aiko slept and woke up ten times in a row without seeing the sun rise, and everything was normal. Why?
+https://enigmas.javaijafoi.dev/en/riddle/ten-nights-without-sun/
+
+### Old backup (No. 6571, Original)
+After being restored from a memory backup, Marta woke up perfectly fine. Her husband hugged her in tears; she looked at him like a stranger. Nothing went wrong in the procedure. Why?
+https://enigmas.javaijafoi.dev/en/riddle/old-backup/
+
+### Six months of falling (No. 9639, Original)
+For six months an astronaut fell nonstop and never got hurt or hit the ground. How?
+https://enigmas.javaijafoi.dev/en/riddle/six-months-of-falling/
+
+### The returned coin (No. 6561, Original)
+To cross the river of the dead, the traveller paid a coin to the ferryman. The ferryman gave it back and sent him home. Why?
+https://enigmas.javaijafoi.dev/en/riddle/the-returned-coin/
+
+### The blank scroll (No. 5186, Original)
+The king received a blank scroll from the rival kingdom and, with it, saved his realm. How?
+https://enigmas.javaijafoi.dev/en/riddle/the-blank-scroll/
+
+### The village that does not exist (No. 3642, Original)
+The royal mapmaker drew a village that does not exist on his map. Years later he saw the same village on a rival's map and called the guards, smiling. Why?
+https://enigmas.javaijafoi.dev/en/riddle/the-village-that-does-not-exist/
+
+### The soldier and the creature (No. 8043, Adapted from a story)
+Alone on a hostile planet, a soldier from Earth guards a trench. When he sees a creature crawling towards him, he shoots. When he looks closer, what he feels at the sight of its body is disgust: pale skin, only two arms and two legs. Why does that break him?
+https://enigmas.javaijafoi.dev/en/riddle/the-soldier-and-the-creature/
+
+### The house with nobody (No. 4345, Adapted from a story)
+In a deserted city, a smart house goes on with its day: it wakes the family, serves breakfast, remembers a birthday, reads a poem aloud. On the outside wall, dark silhouettes appear in the paint, of a man, a woman and two children. Who are they, and why does the house keep going?
+https://enigmas.javaijafoi.dev/en/riddle/the-house-with-nobody/
+
+### The nine billion names (No. 5708, Adapted from a story)
+Monks on a mountain hire a computer to list every possible combination of letters in a sacred language. Two Western technicians, thinking it silly, try to leave before the end. On the way down, they look up at the sky and fall silent. What did they see?
+https://enigmas.javaijafoi.dev/en/riddle/the-nine-billion-names/
+
+### When night comes (No. 8216, Adapted from a story)
+On a world with six suns, it never gets dark. Scholars warn that a night is coming, and many people laugh. When it arrives, within hours crowds go mad, burn cities and scream in terror. What was the cause?
+https://enigmas.javaijafoi.dev/en/riddle/when-night-comes/
+
+### The signal on the Moon (No. 7616, Adapted from a story)
+Explorers find on the Moon a crystal pyramid millions of years old, surrounded by a force field nothing can cross. When they finally break it, they realise that was exactly what it was waiting for. What was it for?
+https://enigmas.javaijafoi.dev/en/riddle/the-signal-on-the-moon/
+
+### The beating heart (No. 3289, Adapted from a story)
+Three police officers go to a house after a noise complaint and find a calm man, who greets them with a smile and invites them to sit. They talk for an hour, and then the man stands up, trembling, and confesses to a crime. What was he hearing?
+https://enigmas.javaijafoi.dev/en/riddle/the-beating-heart/
+
+### The cry in the wall (No. 5132, Adapted from a story)
+A man hides a crime behind a brick wall and, when the police leave without finding anything, boasts by tapping the wall with his cane. In reply, a terrible scream is heard from inside, like a child crying. What was screaming?
+https://enigmas.javaijafoi.dev/en/riddle/the-cry-in-the-wall/
+
+### The knock on the door (No. 3865, Adapted from a story)
+The last human being on Earth sits alone in a room. Suddenly, there is a knock on the door. Why is that frightening?
+https://enigmas.javaijafoi.dev/en/riddle/the-knock-on-the-door/
+
+### The computer's answer (No. 6460, Adapted from a story)
+A civilisation links all its computers into one giant machine and asks the first question: "Is there a God?". The machine answers with a short sentence that makes the man who asked jump back and try to switch it off, without success. What was the answer?
+https://enigmas.javaijafoi.dev/en/riddle/the-computer-s-answer/
+
+### The pedestrian (No. 9582, Adapted from a story)
+In a city of the future, a man walks at night through empty streets. A driverless police car stops him and takes him to a treatment centre. What was his crime?
+https://enigmas.javaijafoi.dev/en/riddle/the-pedestrian/
+
+### His own son (No. 2278, Adapted from a story)
+A man claims he was his own father, his own mother, his own son and his own daughter. He is not mad and he is not lying. How can that be true?
+https://enigmas.javaijafoi.dev/en/riddle/his-own-son/
+
+### The candle that went out (No. 4384, Original)
+On the space station, an astronaut lit a candle with plenty of air around it. The flame turned round and bluish and went out by itself within moments. What happened?
+https://enigmas.javaijafoi.dev/en/riddle/the-candle-that-went-out/
+
+### The two guards (No. 1425, Internet classic)
+In a cave there are two doors: one leads to the treasure, the other to the dragon. Each has a guard. One always tells the truth and the other always lies, but you do not know which is which. You may ask only one question, to one of them. Which?
+https://enigmas.javaijafoi.dev/en/riddle/the-two-guards/
+
+### Neither dressed nor naked (No. 8756, Internet classic)
+A king summoned the miller's daughter and demanded that she come neither dressed nor naked, neither on foot nor on horseback, neither by day nor by night. She did it all. How?
+https://enigmas.javaijafoi.dev/en/riddle/neither-dressed-nor-naked/
+
+## Playtime deck (Kids)
+Light, funny riddles with no scares, to play with children (and adults who like to think).
+
+### The painter and the floor (No. 6475, Original)
+Tom painted the floor of the whole living room and, when he finished, had to climb out of the window. Why?
+https://enigmas.javaijafoi.dev/en/riddle/the-painter-and-the-floor/
+
+### Surprise! (No. 3504, Original)
+Leo heard voices inside his empty house and called the police. When the officers went in, everyone applauded. Why?
+https://enigmas.javaijafoi.dev/en/riddle/surprise/
+
+### Ten at forty (No. 1834, Original)
+Tom celebrated his tenth birthday, and he is 40 years old. Nobody lied. How?
+https://enigmas.javaijafoi.dev/en/riddle/ten-at-forty/
+
+### Full marks for a blank test (No. 1185, Original)
+Bea handed in a blank test and got full marks. How?
+https://enigmas.javaijafoi.dev/en/riddle/full-marks-for-a-blank-test/
+
+### The blackout (No. 5278, Original)
+When the power went out across the whole city, only Grandma kept reading her book, with no torch or candle. How?
+https://enigmas.javaijafoi.dev/en/riddle/the-blackout/
+
+### No light in the forest (No. 7340, Original)
+Lost in the forest at night, Nina switched off her torch on purpose, and that is how she was saved. How?
+https://enigmas.javaijafoi.dev/en/riddle/no-light-in-the-forest/
+
+### No shadow (No. 2576, Original)
+At noon, in full sun, the explorer looked at the ground and could not see his own shadow. He smiled. Why?
+https://enigmas.javaijafoi.dev/en/riddle/no-shadow/
+
+### Ten floors, seven buttons (No. 6318, Internet classic)
+A man lives on the tenth floor. Every day he takes the lift down to the street. On the way back, on rainy days he goes straight up to the tenth; on other days he goes up to the seventh and walks the rest of the way up the stairs. Why?
+https://enigmas.javaijafoi.dev/en/riddle/ten-floors-seven-buttons/
+
+### The hiccups (No. 5063, Internet classic)
+A man walks into a bar and asks for a glass of water. Instead of serving him, the bartender points a gun at him. The man says thank you and leaves. Why?
+https://enigmas.javaijafoi.dev/en/riddle/the-hiccups/
+
+### I'm bankrupt! (No. 8649, Internet classic)
+A man pushes his car up to a hotel and shouts: "I'm bankrupt!". He never had that much real money, but at that moment he lost everything. How?
+https://enigmas.javaijafoi.dev/en/riddle/i-m-bankrupt/
+
+### Three left turns (No. 8312, Internet classic)
+A man leaves home, makes three left turns and comes back home. There he finds two masked men waiting for him. Who are they?
+https://enigmas.javaijafoi.dev/en/riddle/three-left-turns/
+
+### The weight of the elephant (No. 4149, Internet classic)
+Almost 1,800 years ago, in China, someone gave the ruler a huge elephant as a gift, and everyone wanted to know how much it weighed. No scale could hold it. A six-year-old boy solved the problem without cutting up the animal. How?
+https://enigmas.javaijafoi.dev/en/riddle/the-weight-of-the-elephant/
+
+### The broken jar (No. 3511, Internet classic)
+Children were playing in a garden when a boy fell into a huge jar full of water. The others ran off to fetch the adults. One stayed, but he was not tall or strong enough to pull his friend out. What did he do to save him?
+https://enigmas.javaijafoi.dev/en/riddle/the-broken-jar/
+
+### The colour of the bear (No. 6582, Internet classic)
+An explorer walks 1 km south, turns and walks 1 km east, turns again and walks 1 km north. He arrives exactly where he started and sees a bear. What colour is the bear?
+https://enigmas.javaijafoi.dev/en/riddle/the-colour-of-the-bear/
+
+### Two sons, but not twins (No. 7038, Internet classic)
+A woman gave birth to two sons on the same day, with the same father and the same mother, but they are not twins. How?
+https://enigmas.javaijafoi.dev/en/riddle/two-sons-but-not-twins/
+
+### Bald in the rain (No. 7517, Internet classic)
+Two men cross a square in heavy rain, with no umbrella, no hat and no hood, and not a single hair on their heads gets wet. How?
+https://enigmas.javaijafoi.dev/en/riddle/bald-in-the-rain/
+
+### The rooster on the roof (No. 9620, Internet classic)
+A rooster laid an egg right on the peak of a roof that slopes down on both sides. Which way did the egg roll?
+https://enigmas.javaijafoi.dev/en/riddle/the-rooster-on-the-roof/
+
+### The train with no smoke (No. 1362, Internet classic)
+An electric train is heading north at 100 km an hour, with a strong wind blowing from the south. Which way does its smoke go?
+https://enigmas.javaijafoi.dev/en/riddle/the-train-with-no-smoke/
+
+### The ark (No. 7029, Internet classic)
+How many animals of each kind did Moses take on the ark?
+https://enigmas.javaijafoi.dev/en/riddle/the-ark/
+
+### The two coins (No. 7955, Internet classic)
+I have two coins that add up to 30 cents. One of them is not a 25-cent coin. What are the coins?
+https://enigmas.javaijafoi.dev/en/riddle/the-two-coins/

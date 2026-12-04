@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> A browser card game of lateral thinking puzzles: the front of the card tells a strange situation, the back holds the explanation, and the game master only answers yes or no. 72 stories in four decks (36 internet classics retold in our own words, 14 adapted from short stories, books or films and 22 originals), with ratings, comments and story submissions, in ten languages. Made by Peter (@javaijafoi), São Paulo, Brazil.
+
+No sign-up. Ratings and comments are anonymous. Each card has an origin badge (internet classic retold in our own words, adapted from a story, original or from the community). Names, texts and art do not come from any commercial game. Each riddle page shows only the front; the back stays inside the game.
+
+## How to use
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/en/): pick a deck, draw a card, show the front full screen and keep the back hidden.
+- [How to play](https://enigmas.javaijafoi.dev/en/how-to-play/): rules in four steps.
+
+## Decks
+- [Darkness (Grim)](https://enigmas.javaijafoi.dev/en/deck/darkness/): Grim stories: strange deaths, crimes and tragedies. The albatross soup crowd. For teens and adults.
+- [Mystery (Light adult)](https://enigmas.javaijafoi.dev/en/deck/mystery/): Everyday situations, silly or clever, with no heavy tragedy. Lateral thinking classics and wisdom tales.
+- [Fantastic (Sci-fi, fantasy and supernatural)](https://enigmas.javaijafoi.dev/en/deck/fantastic/): Spaceships, robots, dragons, magic and hauntings. Each card has a badge saying whether it is sci-fi, fantasy or supernatural.
+- [Playtime (Kids)](https://enigmas.javaijafoi.dev/en/deck/playtime/): Light, funny riddles with no scares, to play with children (and adults who like to think).
+
+## Riddles (situation only, no explanation)
+- [Drowned in the sand](https://enigmas.javaijafoi.dev/en/riddle/drowned-in-the-sand/) (no. 3333, short link https://enigmas.javaijafoi.dev/en/3333)
+- [A new battery](https://enigmas.javaijafoi.dev/en/riddle/a-new-battery/) (no. 2155, short link https://enigmas.javaijafoi.dev/en/2155)
+- [Tired keys](https://enigmas.javaijafoi.dev/en/riddle/tired-keys/) (no. 2455, short link https://enigmas.javaijafoi.dev/en/2455)
+- [Is there a doctor?](https://enigmas.javaijafoi.dev/en/riddle/is-there-a-doctor/) (no. 2007, short link https://enigmas.javaijafoi.dev/en/2007)
+- [The match in the desert](https://enigmas.javaijafoi.dev/en/riddle/the-match-in-the-desert/) (no. 3485, short link https://enigmas.javaijafoi.dev/en/3485)
+- [The diver in the forest](https://enigmas.javaijafoi.dev/en/riddle/the-diver-in-the-forest/) (no. 1187, short link https://enigmas.javaijafoi.dev/en/1187)
+- [Albatross soup](https://enigmas.javaijafoi.dev/en/riddle/albatross-soup/) (no. 8514, short link https://enigmas.javaijafoi.dev/en/8514)
+- [The unopened pack](https://enigmas.javaijafoi.dev/en/riddle/the-unopened-pack/) (no. 7829, short link https://enigmas.javaijafoi.dev/en/7829)
+- [After the funeral](https://enigmas.javaijafoi.dev/en/riddle/after-the-funeral/) (no. 5431, short link https://enigmas.javaijafoi.dev/en/5431)
+- [The iced juice](https://enigmas.javaijafoi.dev/en/riddle/the-iced-juice/) (no. 3538, short link https://enigmas.javaijafoi.dev/en/3538)
+- [The surgeon](https://enigmas.javaijafoi.dev/en/riddle/the-surgeon/) (no. 3346, short link https://enigmas.javaijafoi.dev/en/3346)
+- [The shot before dinner](https://enigmas.javaijafoi.dev/en/riddle/the-shot-before-dinner/) (no. 9488, short link https://enigmas.javaijafoi.dev/en/9488)
+- [Younger than his daughter](https://enigmas.javaijafoi.dev/en/riddle/younger-than-his-daughter/) (no. 3563, short link https://enigmas.javaijafoi.dev/en/3563)
+- [Copy complete](https://enigmas.javaijafoi.dev/en/riddle/copy-complete/) (no. 7952, short link https://enigmas.javaijafoi.dev/en/7952)
+- [Ten nights without sun](https://enigmas.javaijafoi.dev/en/riddle/ten-nights-without-sun/) (no. 9505, short link https://enigmas.javaijafoi.dev/en/9505)
+- [Old backup](https://enigmas.javaijafoi.dev/en/riddle/old-backup/) (no. 6571, short link https://enigmas.javaijafoi.dev/en/6571)
+- [Six months of falling](https://enigmas.javaijafoi.dev/en/riddle/six-months-of-falling/) (no. 9639, short link https://enigmas.javaijafoi.dev/en/9639)
+- [The returned coin](https://enigmas.javaijafoi.dev/en/riddle/the-returned-coin/) (no. 6561, short link https://enigmas.javaijafoi.dev/en/6561)
+- [The blank scroll](https://enigmas.javaijafoi.dev/en/riddle/the-blank-scroll/) (no. 5186, short link https://enigmas.javaijafoi.dev/en/5186)
+- [The village that does not exist](https://enigmas.javaijafoi.dev/en/riddle/the-village-that-does-not-exist/) (no. 3642, short link https://enigmas.javaijafoi.dev/en/3642)
+- [The backwards race](https://enigmas.javaijafoi.dev/en/riddle/the-backwards-race/) (no. 3467, short link https://enigmas.javaijafoi.dev/en/3467)
+- [The swallowed note](https://enigmas.javaijafoi.dev/en/riddle/the-swallowed-note/) (no. 1941, short link https://enigmas.javaijafoi.dev/en/1941)
+- [The shorter line](https://enigmas.javaijafoi.dev/en/riddle/the-shorter-line/) (no. 2366, short link https://enigmas.javaijafoi.dev/en/2366)
+- [Ikkyu's bridge](https://enigmas.javaijafoi.dev/en/riddle/ikkyu-s-bridge/) (no. 2320, short link https://enigmas.javaijafoi.dev/en/2320)
+- [Nasreddin's tigers](https://enigmas.javaijafoi.dev/en/riddle/nasreddin-s-tigers/) (no. 1603, short link https://enigmas.javaijafoi.dev/en/1603)
+- [The painter and the floor](https://enigmas.javaijafoi.dev/en/riddle/the-painter-and-the-floor/) (no. 6475, short link https://enigmas.javaijafoi.dev/en/6475)
+- [Surprise!](https://enigmas.javaijafoi.dev/en/riddle/surprise/) (no. 3504, short link https://enigmas.javaijafoi.dev/en/3504)
+- [Ten at forty](https://enigmas.javaijafoi.dev/en/riddle/ten-at-forty/) (no. 1834, short link https://enigmas.javaijafoi.dev/en/1834)
+- [Full marks for a blank test](https://enigmas.javaijafoi.dev/en/riddle/full-marks-for-a-blank-test/) (no. 1185, short link https://enigmas.javaijafoi.dev/en/1185)
+- [The blackout](https://enigmas.javaijafoi.dev/en/riddle/the-blackout/) (no. 5278, short link https://enigmas.javaijafoi.dev/en/5278)
+- [No light in the forest](https://enigmas.javaijafoi.dev/en/riddle/no-light-in-the-forest/) (no. 7340, short link https://enigmas.javaijafoi.dev/en/7340)
+- [No shadow](https://enigmas.javaijafoi.dev/en/riddle/no-shadow/) (no. 2576, short link https://enigmas.javaijafoi.dev/en/2576)
+- [Ten floors, seven buttons](https://enigmas.javaijafoi.dev/en/riddle/ten-floors-seven-buttons/) (no. 6318, short link https://enigmas.javaijafoi.dev/en/6318)
+- [The hiccups](https://enigmas.javaijafoi.dev/en/riddle/the-hiccups/) (no. 5063, short link https://enigmas.javaijafoi.dev/en/5063)
+- [I'm bankrupt!](https://enigmas.javaijafoi.dev/en/riddle/i-m-bankrupt/) (no. 8649, short link https://enigmas.javaijafoi.dev/en/8649)
+- [Three left turns](https://enigmas.javaijafoi.dev/en/riddle/three-left-turns/) (no. 8312, short link https://enigmas.javaijafoi.dev/en/8312)
+- [The weight of the elephant](https://enigmas.javaijafoi.dev/en/riddle/the-weight-of-the-elephant/) (no. 4149, short link https://enigmas.javaijafoi.dev/en/4149)
+- [The broken jar](https://enigmas.javaijafoi.dev/en/riddle/the-broken-jar/) (no. 3511, short link https://enigmas.javaijafoi.dev/en/3511)
+- [The colour of the bear](https://enigmas.javaijafoi.dev/en/riddle/the-colour-of-the-bear/) (no. 6582, short link https://enigmas.javaijafoi.dev/en/6582)
+- [Two sons, but not twins](https://enigmas.javaijafoi.dev/en/riddle/two-sons-but-not-twins/) (no. 7038, short link https://enigmas.javaijafoi.dev/en/7038)
+- [Bald in the rain](https://enigmas.javaijafoi.dev/en/riddle/bald-in-the-rain/) (no. 7517, short link https://enigmas.javaijafoi.dev/en/7517)
+- [The soldier and the creature](https://enigmas.javaijafoi.dev/en/riddle/the-soldier-and-the-creature/) (no. 8043, short link https://enigmas.javaijafoi.dev/en/8043)
+- [The house with nobody](https://enigmas.javaijafoi.dev/en/riddle/the-house-with-nobody/) (no. 4345, short link https://enigmas.javaijafoi.dev/en/4345)
+- [The nine billion names](https://enigmas.javaijafoi.dev/en/riddle/the-nine-billion-names/) (no. 5708, short link https://enigmas.javaijafoi.dev/en/5708)
+- [When night comes](https://enigmas.javaijafoi.dev/en/riddle/when-night-comes/) (no. 8216, short link https://enigmas.javaijafoi.dev/en/8216)
+- [The signal on the Moon](https://enigmas.javaijafoi.dev/en/riddle/the-signal-on-the-moon/) (no. 7616, short link https://enigmas.javaijafoi.dev/en/7616)
+- [The purloined letter](https://enigmas.javaijafoi.dev/en/riddle/the-purloined-letter/) (no. 2659, short link https://enigmas.javaijafoi.dev/en/2659)
+- [The beating heart](https://enigmas.javaijafoi.dev/en/riddle/the-beating-heart/) (no. 3289, short link https://enigmas.javaijafoi.dev/en/3289)
+- [The cry in the wall](https://enigmas.javaijafoi.dev/en/riddle/the-cry-in-the-wall/) (no. 5132, short link https://enigmas.javaijafoi.dev/en/5132)
+- [The knock on the door](https://enigmas.javaijafoi.dev/en/riddle/the-knock-on-the-door/) (no. 3865, short link https://enigmas.javaijafoi.dev/en/3865)
+- [The computer's answer](https://enigmas.javaijafoi.dev/en/riddle/the-computer-s-answer/) (no. 6460, short link https://enigmas.javaijafoi.dev/en/6460)
+- [The pedestrian](https://enigmas.javaijafoi.dev/en/riddle/the-pedestrian/) (no. 9582, short link https://enigmas.javaijafoi.dev/en/9582)
+- [His own son](https://enigmas.javaijafoi.dev/en/riddle/his-own-son/) (no. 2278, short link https://enigmas.javaijafoi.dev/en/2278)
+- [The puddle on the floor](https://enigmas.javaijafoi.dev/en/riddle/the-puddle-on-the-floor/) (no. 7914, short link https://enigmas.javaijafoi.dev/en/7914)
+- [The fresh milk](https://enigmas.javaijafoi.dev/en/riddle/the-fresh-milk/) (no. 7215, short link https://enigmas.javaijafoi.dev/en/7215)
+- [The plane on the border](https://enigmas.javaijafoi.dev/en/riddle/the-plane-on-the-border/) (no. 6668, short link https://enigmas.javaijafoi.dev/en/6668)
+- [The three switches](https://enigmas.javaijafoi.dev/en/riddle/the-three-switches/) (no. 4999, short link https://enigmas.javaijafoi.dev/en/4999)
+- [The mislabelled boxes](https://enigmas.javaijafoi.dev/en/riddle/the-mislabelled-boxes/) (no. 2626, short link https://enigmas.javaijafoi.dev/en/2626)
+- [The blind man's lantern](https://enigmas.javaijafoi.dev/en/riddle/the-blind-man-s-lantern/) (no. 5599, short link https://enigmas.javaijafoi.dev/en/5599)
+- [The key under the streetlight](https://enigmas.javaijafoi.dev/en/riddle/the-key-under-the-streetlight/) (no. 1447, short link https://enigmas.javaijafoi.dev/en/1447)
+- [The judgement of Solomon](https://enigmas.javaijafoi.dev/en/riddle/the-judgement-of-solomon/) (no. 8512, short link https://enigmas.javaijafoi.dev/en/8512)
+- [The ship's ladder](https://enigmas.javaijafoi.dev/en/riddle/the-ship-s-ladder/) (no. 6196, short link https://enigmas.javaijafoi.dev/en/6196)
+- [The dog that did not bark](https://enigmas.javaijafoi.dev/en/riddle/the-dog-that-did-not-bark/) (no. 3122, short link https://enigmas.javaijafoi.dev/en/3122)
+- [The invisible man](https://enigmas.javaijafoi.dev/en/riddle/the-invisible-man/) (no. 2917, short link https://enigmas.javaijafoi.dev/en/2917)
+- [The photo of the son](https://enigmas.javaijafoi.dev/en/riddle/the-photo-of-the-son/) (no. 2055, short link https://enigmas.javaijafoi.dev/en/2055)
+- [The rooster on the roof](https://enigmas.javaijafoi.dev/en/riddle/the-rooster-on-the-roof/) (no. 9620, short link https://enigmas.javaijafoi.dev/en/9620)
+- [The train with no smoke](https://enigmas.javaijafoi.dev/en/riddle/the-train-with-no-smoke/) (no. 1362, short link https://enigmas.javaijafoi.dev/en/1362)
+- [The ark](https://enigmas.javaijafoi.dev/en/riddle/the-ark/) (no. 7029, short link https://enigmas.javaijafoi.dev/en/7029)
+- [The two coins](https://enigmas.javaijafoi.dev/en/riddle/the-two-coins/) (no. 7955, short link https://enigmas.javaijafoi.dev/en/7955)
+- [The candle that went out](https://enigmas.javaijafoi.dev/en/riddle/the-candle-that-went-out/) (no. 4384, short link https://enigmas.javaijafoi.dev/en/4384)
+- [The two guards](https://enigmas.javaijafoi.dev/en/riddle/the-two-guards/) (no. 1425, short link https://enigmas.javaijafoi.dev/en/1425)
+- [Neither dressed nor naked](https://enigmas.javaijafoi.dev/en/riddle/neither-dressed-nor-naked/) (no. 8756, short link https://enigmas.javaijafoi.dev/en/8756)
+
+## Links
+- [Full text of the fronts](https://enigmas.javaijafoi.dev/en/llms-full.txt): every situation, by deck, without the explanations.
+- [Code](https://github.com/javaijafoi/enigmas): plain HTML and JavaScript, no build.
+- [Author portfolio](https://javaijafoi.dev): other projects.
+
+## Other languages
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [中文](https://enigmas.javaijafoi.dev/zh/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

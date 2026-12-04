@@ -1,0 +1,105 @@
+# Pico Enigmas
+
+> 一款在浏览器中运行的海龟汤（情境推理、水平思考）卡牌游戏：卡牌正面讲述离奇的情境，背面是真相，主持人只回答"是"或"不是"。四套牌组共 72 个故事（36 个用自己的话重述的网络经典、14 个改编自短篇小说、书籍或电影的故事和 22 个原创故事），支持评分、评论和投稿，提供十种语言。由 Peter（@javaijafoi，巴西圣保罗）制作。
+
+无需注册。评分和评论都是匿名的。每张卡都有来源标记（用自己的话重述的网络经典、改编自小说、原创或社区投稿）。名称、文字和美术均不来自任何商业游戏。每个谜题页面只显示正面，背面留在游戏里。
+
+## 使用方法
+- [Pico Enigmas](https://enigmas.javaijafoi.dev/zh/): 选牌组、抽卡、全屏展示正面并隐藏背面。
+- [玩法](https://enigmas.javaijafoi.dev/zh/how-to-play/): 四步规则。
+
+## 牌组
+- [黑暗 (重口)](https://enigmas.javaijafoi.dev/zh/deck/darkness/): 黑暗的故事：离奇的死亡、罪案和悲剧。经典海龟汤风格。适合青少年和成人。
+- [谜案 (轻松，成人向)](https://enigmas.javaijafoi.dev/zh/deck/mystery/): 日常情境，有的滑稽，有的巧妙，没有沉重的悲剧。水平思考经典和智慧故事。
+- [奇幻 (科幻、奇幻与超自然)](https://enigmas.javaijafoi.dev/zh/deck/fantastic/): 飞船、机器人、龙、魔法和鬼怪。每张卡都标明是科幻、奇幻还是超自然。
+- [游乐 (儿童)](https://enigmas.javaijafoi.dev/zh/deck/playtime/): 轻松有趣、不吓人的谜题，适合和孩子一起玩（也适合爱动脑的大人）。
+
+## 谜题（只有情境，没有真相）
+- [沙中溺亡](https://enigmas.javaijafoi.dev/zh/riddle/drowned-in-the-sand/) (第 3333 号，短链接 https://enigmas.javaijafoi.dev/zh/3333)
+- [新电池](https://enigmas.javaijafoi.dev/zh/riddle/a-new-battery/) (第 2155 号，短链接 https://enigmas.javaijafoi.dev/zh/2155)
+- [磨损的按键](https://enigmas.javaijafoi.dev/zh/riddle/tired-keys/) (第 2455 号，短链接 https://enigmas.javaijafoi.dev/zh/2455)
+- [有医生吗？](https://enigmas.javaijafoi.dev/zh/riddle/is-there-a-doctor/) (第 2007 号，短链接 https://enigmas.javaijafoi.dev/zh/2007)
+- [沙漠中的火柴](https://enigmas.javaijafoi.dev/zh/riddle/the-match-in-the-desert/) (第 3485 号，短链接 https://enigmas.javaijafoi.dev/zh/3485)
+- [森林里的潜水员](https://enigmas.javaijafoi.dev/zh/riddle/the-diver-in-the-forest/) (第 1187 号，短链接 https://enigmas.javaijafoi.dev/zh/1187)
+- [信天翁汤](https://enigmas.javaijafoi.dev/zh/riddle/albatross-soup/) (第 8514 号，短链接 https://enigmas.javaijafoi.dev/zh/8514)
+- [没打开的背包](https://enigmas.javaijafoi.dev/zh/riddle/the-unopened-pack/) (第 7829 号，短链接 https://enigmas.javaijafoi.dev/zh/7829)
+- [葬礼之后](https://enigmas.javaijafoi.dev/zh/riddle/after-the-funeral/) (第 5431 号，短链接 https://enigmas.javaijafoi.dev/zh/5431)
+- [冰果汁](https://enigmas.javaijafoi.dev/zh/riddle/the-iced-juice/) (第 3538 号，短链接 https://enigmas.javaijafoi.dev/zh/3538)
+- [外科医生](https://enigmas.javaijafoi.dev/zh/riddle/the-surgeon/) (第 3346 号，短链接 https://enigmas.javaijafoi.dev/zh/3346)
+- [晚饭前的一"拍"](https://enigmas.javaijafoi.dev/zh/riddle/the-shot-before-dinner/) (第 9488 号，短链接 https://enigmas.javaijafoi.dev/zh/9488)
+- [比女儿还年轻](https://enigmas.javaijafoi.dev/zh/riddle/younger-than-his-daughter/) (第 3563 号，短链接 https://enigmas.javaijafoi.dev/zh/3563)
+- [复制完成](https://enigmas.javaijafoi.dev/zh/riddle/copy-complete/) (第 7952 号，短链接 https://enigmas.javaijafoi.dev/zh/7952)
+- [十夜不见太阳](https://enigmas.javaijafoi.dev/zh/riddle/ten-nights-without-sun/) (第 9505 号，短链接 https://enigmas.javaijafoi.dev/zh/9505)
+- [旧备份](https://enigmas.javaijafoi.dev/zh/riddle/old-backup/) (第 6571 号，短链接 https://enigmas.javaijafoi.dev/zh/6571)
+- [坠落六个月](https://enigmas.javaijafoi.dev/zh/riddle/six-months-of-falling/) (第 9639 号，短链接 https://enigmas.javaijafoi.dev/zh/9639)
+- [被退回的硬币](https://enigmas.javaijafoi.dev/zh/riddle/the-returned-coin/) (第 6561 号，短链接 https://enigmas.javaijafoi.dev/zh/6561)
+- [空白的卷轴](https://enigmas.javaijafoi.dev/zh/riddle/the-blank-scroll/) (第 5186 号，短链接 https://enigmas.javaijafoi.dev/zh/5186)
+- [不存在的村庄](https://enigmas.javaijafoi.dev/zh/riddle/the-village-that-does-not-exist/) (第 3642 号，短链接 https://enigmas.javaijafoi.dev/zh/3642)
+- [倒着比的赛马](https://enigmas.javaijafoi.dev/zh/riddle/the-backwards-race/) (第 3467 号，短链接 https://enigmas.javaijafoi.dev/zh/3467)
+- [吞下的纸条](https://enigmas.javaijafoi.dev/zh/riddle/the-swallowed-note/) (第 1941 号，短链接 https://enigmas.javaijafoi.dev/zh/1941)
+- [变短的线](https://enigmas.javaijafoi.dev/zh/riddle/the-shorter-line/) (第 2366 号，短链接 https://enigmas.javaijafoi.dev/zh/2366)
+- [一休过桥](https://enigmas.javaijafoi.dev/zh/riddle/ikkyu-s-bridge/) (第 2320 号，短链接 https://enigmas.javaijafoi.dev/zh/2320)
+- [纳斯尔丁的老虎](https://enigmas.javaijafoi.dev/zh/riddle/nasreddin-s-tigers/) (第 1603 号，短链接 https://enigmas.javaijafoi.dev/zh/1603)
+- [油漆匠和地板](https://enigmas.javaijafoi.dev/zh/riddle/the-painter-and-the-floor/) (第 6475 号，短链接 https://enigmas.javaijafoi.dev/zh/6475)
+- [惊喜！](https://enigmas.javaijafoi.dev/zh/riddle/surprise/) (第 3504 号，短链接 https://enigmas.javaijafoi.dev/zh/3504)
+- [四十岁过十岁生日](https://enigmas.javaijafoi.dev/zh/riddle/ten-at-forty/) (第 1834 号，短链接 https://enigmas.javaijafoi.dev/zh/1834)
+- [白卷得满分](https://enigmas.javaijafoi.dev/zh/riddle/full-marks-for-a-blank-test/) (第 1185 号，短链接 https://enigmas.javaijafoi.dev/zh/1185)
+- [停电](https://enigmas.javaijafoi.dev/zh/riddle/the-blackout/) (第 5278 号，短链接 https://enigmas.javaijafoi.dev/zh/5278)
+- [森林里没有光](https://enigmas.javaijafoi.dev/zh/riddle/no-light-in-the-forest/) (第 7340 号，短链接 https://enigmas.javaijafoi.dev/zh/7340)
+- [没有影子](https://enigmas.javaijafoi.dev/zh/riddle/no-shadow/) (第 2576 号，短链接 https://enigmas.javaijafoi.dev/zh/2576)
+- [十楼和七楼的按钮](https://enigmas.javaijafoi.dev/zh/riddle/ten-floors-seven-buttons/) (第 6318 号，短链接 https://enigmas.javaijafoi.dev/zh/6318)
+- [打嗝](https://enigmas.javaijafoi.dev/zh/riddle/the-hiccups/) (第 5063 号，短链接 https://enigmas.javaijafoi.dev/zh/5063)
+- [我破产了！](https://enigmas.javaijafoi.dev/zh/riddle/i-m-bankrupt/) (第 8649 号，短链接 https://enigmas.javaijafoi.dev/zh/8649)
+- [三次左转](https://enigmas.javaijafoi.dev/zh/riddle/three-left-turns/) (第 8312 号，短链接 https://enigmas.javaijafoi.dev/zh/8312)
+- [曹冲称象](https://enigmas.javaijafoi.dev/zh/riddle/the-weight-of-the-elephant/) (第 4149 号，短链接 https://enigmas.javaijafoi.dev/zh/4149)
+- [司马光砸缸](https://enigmas.javaijafoi.dev/zh/riddle/the-broken-jar/) (第 3511 号，短链接 https://enigmas.javaijafoi.dev/zh/3511)
+- [熊的颜色](https://enigmas.javaijafoi.dev/zh/riddle/the-colour-of-the-bear/) (第 6582 号，短链接 https://enigmas.javaijafoi.dev/zh/6582)
+- [两个儿子，却不是双胞胎](https://enigmas.javaijafoi.dev/zh/riddle/two-sons-but-not-twins/) (第 7038 号，短链接 https://enigmas.javaijafoi.dev/zh/7038)
+- [雨中的光头](https://enigmas.javaijafoi.dev/zh/riddle/bald-in-the-rain/) (第 7517 号，短链接 https://enigmas.javaijafoi.dev/zh/7517)
+- [士兵与生物](https://enigmas.javaijafoi.dev/zh/riddle/the-soldier-and-the-creature/) (第 8043 号，短链接 https://enigmas.javaijafoi.dev/zh/8043)
+- [空无一人的房子](https://enigmas.javaijafoi.dev/zh/riddle/the-house-with-nobody/) (第 4345 号，短链接 https://enigmas.javaijafoi.dev/zh/4345)
+- [九十亿个名字](https://enigmas.javaijafoi.dev/zh/riddle/the-nine-billion-names/) (第 5708 号，短链接 https://enigmas.javaijafoi.dev/zh/5708)
+- [夜幕降临](https://enigmas.javaijafoi.dev/zh/riddle/when-night-comes/) (第 8216 号，短链接 https://enigmas.javaijafoi.dev/zh/8216)
+- [月球上的信号](https://enigmas.javaijafoi.dev/zh/riddle/the-signal-on-the-moon/) (第 7616 号，短链接 https://enigmas.javaijafoi.dev/zh/7616)
+- [失窃的信](https://enigmas.javaijafoi.dev/zh/riddle/the-purloined-letter/) (第 2659 号，短链接 https://enigmas.javaijafoi.dev/zh/2659)
+- [跳动的心](https://enigmas.javaijafoi.dev/zh/riddle/the-beating-heart/) (第 3289 号，短链接 https://enigmas.javaijafoi.dev/zh/3289)
+- [墙里的哭声](https://enigmas.javaijafoi.dev/zh/riddle/the-cry-in-the-wall/) (第 5132 号，短链接 https://enigmas.javaijafoi.dev/zh/5132)
+- [敲门声](https://enigmas.javaijafoi.dev/zh/riddle/the-knock-on-the-door/) (第 3865 号，短链接 https://enigmas.javaijafoi.dev/zh/3865)
+- [电脑的回答](https://enigmas.javaijafoi.dev/zh/riddle/the-computer-s-answer/) (第 6460 号，短链接 https://enigmas.javaijafoi.dev/zh/6460)
+- [行人](https://enigmas.javaijafoi.dev/zh/riddle/the-pedestrian/) (第 9582 号，短链接 https://enigmas.javaijafoi.dev/zh/9582)
+- [自己的儿子](https://enigmas.javaijafoi.dev/zh/riddle/his-own-son/) (第 2278 号，短链接 https://enigmas.javaijafoi.dev/zh/2278)
+- [地上的水洼](https://enigmas.javaijafoi.dev/zh/riddle/the-puddle-on-the-floor/) (第 7914 号，短链接 https://enigmas.javaijafoi.dev/zh/7914)
+- [新鲜的牛奶](https://enigmas.javaijafoi.dev/zh/riddle/the-fresh-milk/) (第 7215 号，短链接 https://enigmas.javaijafoi.dev/zh/7215)
+- [边境上的飞机](https://enigmas.javaijafoi.dev/zh/riddle/the-plane-on-the-border/) (第 6668 号，短链接 https://enigmas.javaijafoi.dev/zh/6668)
+- [三个开关](https://enigmas.javaijafoi.dev/zh/riddle/the-three-switches/) (第 4999 号，短链接 https://enigmas.javaijafoi.dev/zh/4999)
+- [贴错标签的盒子](https://enigmas.javaijafoi.dev/zh/riddle/the-mislabelled-boxes/) (第 2626 号，短链接 https://enigmas.javaijafoi.dev/zh/2626)
+- [盲人的灯笼](https://enigmas.javaijafoi.dev/zh/riddle/the-blind-man-s-lantern/) (第 5599 号，短链接 https://enigmas.javaijafoi.dev/zh/5599)
+- [路灯下的钥匙](https://enigmas.javaijafoi.dev/zh/riddle/the-key-under-the-streetlight/) (第 1447 号，短链接 https://enigmas.javaijafoi.dev/zh/1447)
+- [所罗门的审判](https://enigmas.javaijafoi.dev/zh/riddle/the-judgement-of-solomon/) (第 8512 号，短链接 https://enigmas.javaijafoi.dev/zh/8512)
+- [船上的绳梯](https://enigmas.javaijafoi.dev/zh/riddle/the-ship-s-ladder/) (第 6196 号，短链接 https://enigmas.javaijafoi.dev/zh/6196)
+- [没有叫的狗](https://enigmas.javaijafoi.dev/zh/riddle/the-dog-that-did-not-bark/) (第 3122 号，短链接 https://enigmas.javaijafoi.dev/zh/3122)
+- [隐身人](https://enigmas.javaijafoi.dev/zh/riddle/the-invisible-man/) (第 2917 号，短链接 https://enigmas.javaijafoi.dev/zh/2917)
+- [儿子的照片](https://enigmas.javaijafoi.dev/zh/riddle/the-photo-of-the-son/) (第 2055 号，短链接 https://enigmas.javaijafoi.dev/zh/2055)
+- [屋顶上的公鸡](https://enigmas.javaijafoi.dev/zh/riddle/the-rooster-on-the-roof/) (第 9620 号，短链接 https://enigmas.javaijafoi.dev/zh/9620)
+- [不冒烟的火车](https://enigmas.javaijafoi.dev/zh/riddle/the-train-with-no-smoke/) (第 1362 号，短链接 https://enigmas.javaijafoi.dev/zh/1362)
+- [方舟](https://enigmas.javaijafoi.dev/zh/riddle/the-ark/) (第 7029 号，短链接 https://enigmas.javaijafoi.dev/zh/7029)
+- [两枚硬币](https://enigmas.javaijafoi.dev/zh/riddle/the-two-coins/) (第 7955 号，短链接 https://enigmas.javaijafoi.dev/zh/7955)
+- [熄灭的蜡烛](https://enigmas.javaijafoi.dev/zh/riddle/the-candle-that-went-out/) (第 4384 号，短链接 https://enigmas.javaijafoi.dev/zh/4384)
+- [两个守卫](https://enigmas.javaijafoi.dev/zh/riddle/the-two-guards/) (第 1425 号，短链接 https://enigmas.javaijafoi.dev/zh/1425)
+- [不穿衣也不裸体](https://enigmas.javaijafoi.dev/zh/riddle/neither-dressed-nor-naked/) (第 8756 号，短链接 https://enigmas.javaijafoi.dev/zh/8756)
+
+## 链接
+- [全部正面的完整文本](https://enigmas.javaijafoi.dev/zh/llms-full.txt): 按牌组列出所有情境，不含真相。
+- [代码](https://github.com/javaijafoi/enigmas): 纯 HTML 和 JavaScript，无需构建。
+- [作者作品集](https://javaijafoi.dev): 其他项目。
+
+## 其他语言
+- [Português](https://enigmas.javaijafoi.dev/llms.txt)
+- [English](https://enigmas.javaijafoi.dev/en/llms.txt)
+- [Español](https://enigmas.javaijafoi.dev/es/llms.txt)
+- [Français](https://enigmas.javaijafoi.dev/fr/llms.txt)
+- [Deutsch](https://enigmas.javaijafoi.dev/de/llms.txt)
+- [Русский](https://enigmas.javaijafoi.dev/ru/llms.txt)
+- [العربية](https://enigmas.javaijafoi.dev/ar/llms.txt)
+- [हिन्दी](https://enigmas.javaijafoi.dev/hi/llms.txt)
+- [日本語](https://enigmas.javaijafoi.dev/ja/llms.txt)

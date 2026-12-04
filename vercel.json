@@ -2,6 +2,294 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "en"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "es"
+        }
+      ],
+      "destination": "/es/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "fr"
+        }
+      ],
+      "destination": "/fr/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "de"
+        }
+      ],
+      "destination": "/de/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "ru"
+        }
+      ],
+      "destination": "/ru/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "ar"
+        }
+      ],
+      "destination": "/ar/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "hi"
+        }
+      ],
+      "destination": "/hi/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "zh"
+        }
+      ],
+      "destination": "/zh/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "cookie",
+          "key": "lang",
+          "value": "ja"
+        }
+      ],
+      "destination": "/ja/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*en(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*es(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/es/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*fr(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/fr/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*de(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/de/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*ru(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/ru/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*ar(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/ar/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*hi(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/hi/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*zh(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/zh/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*ja(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/ja/",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "lang"
+        }
+      ],
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-language",
+          "value": "^\\s*(?!pt(?![a-zA-Z]))[a-zA-Z]{2,3}(?![a-zA-Z]).*"
+        }
+      ],
+      "destination": "/en/",
+      "permanent": false
+    },
+    {
       "source": "/baralho/orbita/",
       "destination": "/baralho/fantastico/",
       "permanent": true
@@ -1030,6 +1318,6486 @@
       "source": "/8756/",
       "destination": "/enigma/nem-vestida-nem-nua/",
       "permanent": false
+    },
+    {
+      "source": "/en/3333",
+      "destination": "/en/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3333/",
+      "destination": "/en/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2155",
+      "destination": "/en/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2155/",
+      "destination": "/en/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2455",
+      "destination": "/en/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2455/",
+      "destination": "/en/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2007",
+      "destination": "/en/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2007/",
+      "destination": "/en/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3485",
+      "destination": "/en/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3485/",
+      "destination": "/en/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1187",
+      "destination": "/en/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1187/",
+      "destination": "/en/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8514",
+      "destination": "/en/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8514/",
+      "destination": "/en/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7829",
+      "destination": "/en/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7829/",
+      "destination": "/en/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5431",
+      "destination": "/en/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5431/",
+      "destination": "/en/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3538",
+      "destination": "/en/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3538/",
+      "destination": "/en/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3346",
+      "destination": "/en/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3346/",
+      "destination": "/en/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9488",
+      "destination": "/en/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9488/",
+      "destination": "/en/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3563",
+      "destination": "/en/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3563/",
+      "destination": "/en/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7952",
+      "destination": "/en/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7952/",
+      "destination": "/en/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9505",
+      "destination": "/en/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9505/",
+      "destination": "/en/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6571",
+      "destination": "/en/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6571/",
+      "destination": "/en/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9639",
+      "destination": "/en/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9639/",
+      "destination": "/en/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6561",
+      "destination": "/en/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6561/",
+      "destination": "/en/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5186",
+      "destination": "/en/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5186/",
+      "destination": "/en/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3642",
+      "destination": "/en/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3642/",
+      "destination": "/en/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3467",
+      "destination": "/en/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3467/",
+      "destination": "/en/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1941",
+      "destination": "/en/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1941/",
+      "destination": "/en/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2366",
+      "destination": "/en/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2366/",
+      "destination": "/en/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2320",
+      "destination": "/en/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2320/",
+      "destination": "/en/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1603",
+      "destination": "/en/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1603/",
+      "destination": "/en/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6475",
+      "destination": "/en/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6475/",
+      "destination": "/en/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3504",
+      "destination": "/en/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3504/",
+      "destination": "/en/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1834",
+      "destination": "/en/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1834/",
+      "destination": "/en/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1185",
+      "destination": "/en/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1185/",
+      "destination": "/en/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5278",
+      "destination": "/en/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5278/",
+      "destination": "/en/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7340",
+      "destination": "/en/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7340/",
+      "destination": "/en/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2576",
+      "destination": "/en/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2576/",
+      "destination": "/en/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6318",
+      "destination": "/en/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6318/",
+      "destination": "/en/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5063",
+      "destination": "/en/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5063/",
+      "destination": "/en/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8649",
+      "destination": "/en/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8649/",
+      "destination": "/en/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8312",
+      "destination": "/en/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8312/",
+      "destination": "/en/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4149",
+      "destination": "/en/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4149/",
+      "destination": "/en/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3511",
+      "destination": "/en/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3511/",
+      "destination": "/en/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6582",
+      "destination": "/en/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6582/",
+      "destination": "/en/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7038",
+      "destination": "/en/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7038/",
+      "destination": "/en/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7517",
+      "destination": "/en/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7517/",
+      "destination": "/en/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8043",
+      "destination": "/en/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8043/",
+      "destination": "/en/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4345",
+      "destination": "/en/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4345/",
+      "destination": "/en/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5708",
+      "destination": "/en/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5708/",
+      "destination": "/en/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8216",
+      "destination": "/en/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8216/",
+      "destination": "/en/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7616",
+      "destination": "/en/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7616/",
+      "destination": "/en/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2659",
+      "destination": "/en/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2659/",
+      "destination": "/en/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3289",
+      "destination": "/en/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3289/",
+      "destination": "/en/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5132",
+      "destination": "/en/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5132/",
+      "destination": "/en/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3865",
+      "destination": "/en/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3865/",
+      "destination": "/en/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6460",
+      "destination": "/en/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6460/",
+      "destination": "/en/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9582",
+      "destination": "/en/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9582/",
+      "destination": "/en/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2278",
+      "destination": "/en/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2278/",
+      "destination": "/en/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7914",
+      "destination": "/en/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7914/",
+      "destination": "/en/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7215",
+      "destination": "/en/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7215/",
+      "destination": "/en/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6668",
+      "destination": "/en/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6668/",
+      "destination": "/en/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4999",
+      "destination": "/en/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4999/",
+      "destination": "/en/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2626",
+      "destination": "/en/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2626/",
+      "destination": "/en/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5599",
+      "destination": "/en/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/en/5599/",
+      "destination": "/en/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1447",
+      "destination": "/en/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1447/",
+      "destination": "/en/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8512",
+      "destination": "/en/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8512/",
+      "destination": "/en/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6196",
+      "destination": "/en/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/en/6196/",
+      "destination": "/en/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3122",
+      "destination": "/en/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/en/3122/",
+      "destination": "/en/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2917",
+      "destination": "/en/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2917/",
+      "destination": "/en/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2055",
+      "destination": "/en/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/en/2055/",
+      "destination": "/en/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9620",
+      "destination": "/en/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/en/9620/",
+      "destination": "/en/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1362",
+      "destination": "/en/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1362/",
+      "destination": "/en/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7029",
+      "destination": "/en/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7029/",
+      "destination": "/en/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7955",
+      "destination": "/en/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/en/7955/",
+      "destination": "/en/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4384",
+      "destination": "/en/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/en/4384/",
+      "destination": "/en/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1425",
+      "destination": "/en/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/en/1425/",
+      "destination": "/en/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8756",
+      "destination": "/en/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/en/8756/",
+      "destination": "/en/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3333",
+      "destination": "/es/acertijo/ahogado-en-la-arena/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3333/",
+      "destination": "/es/acertijo/ahogado-en-la-arena/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2155",
+      "destination": "/es/acertijo/pila-nueva/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2155/",
+      "destination": "/es/acertijo/pila-nueva/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2455",
+      "destination": "/es/acertijo/teclas-cansadas/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2455/",
+      "destination": "/es/acertijo/teclas-cansadas/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2007",
+      "destination": "/es/acertijo/hay-algun-medico/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2007/",
+      "destination": "/es/acertijo/hay-algun-medico/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3485",
+      "destination": "/es/acertijo/la-cerilla-en-el-desierto/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3485/",
+      "destination": "/es/acertijo/la-cerilla-en-el-desierto/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1187",
+      "destination": "/es/acertijo/el-buzo-en-el-bosque/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1187/",
+      "destination": "/es/acertijo/el-buzo-en-el-bosque/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8514",
+      "destination": "/es/acertijo/sopa-de-albatros/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8514/",
+      "destination": "/es/acertijo/sopa-de-albatros/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7829",
+      "destination": "/es/acertijo/la-mochila-cerrada/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7829/",
+      "destination": "/es/acertijo/la-mochila-cerrada/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5431",
+      "destination": "/es/acertijo/despues-del-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5431/",
+      "destination": "/es/acertijo/despues-del-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3538",
+      "destination": "/es/acertijo/el-zumo-helado/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3538/",
+      "destination": "/es/acertijo/el-zumo-helado/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3346",
+      "destination": "/es/acertijo/el-cirujano/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3346/",
+      "destination": "/es/acertijo/el-cirujano/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9488",
+      "destination": "/es/acertijo/el-disparo-antes-de-cenar/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9488/",
+      "destination": "/es/acertijo/el-disparo-antes-de-cenar/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3563",
+      "destination": "/es/acertijo/mas-joven-que-su-hija/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3563/",
+      "destination": "/es/acertijo/mas-joven-que-su-hija/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7952",
+      "destination": "/es/acertijo/copia-completada/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7952/",
+      "destination": "/es/acertijo/copia-completada/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9505",
+      "destination": "/es/acertijo/diez-noches-sin-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9505/",
+      "destination": "/es/acertijo/diez-noches-sin-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6571",
+      "destination": "/es/acertijo/copia-de-seguridad-antigua/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6571/",
+      "destination": "/es/acertijo/copia-de-seguridad-antigua/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9639",
+      "destination": "/es/acertijo/seis-meses-cayendo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9639/",
+      "destination": "/es/acertijo/seis-meses-cayendo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6561",
+      "destination": "/es/acertijo/la-moneda-devuelta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6561/",
+      "destination": "/es/acertijo/la-moneda-devuelta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5186",
+      "destination": "/es/acertijo/el-pergamino-en-blanco/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5186/",
+      "destination": "/es/acertijo/el-pergamino-en-blanco/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3642",
+      "destination": "/es/acertijo/el-pueblo-que-no-existe/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3642/",
+      "destination": "/es/acertijo/el-pueblo-que-no-existe/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3467",
+      "destination": "/es/acertijo/la-carrera-al-reves/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3467/",
+      "destination": "/es/acertijo/la-carrera-al-reves/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1941",
+      "destination": "/es/acertijo/el-papel-tragado/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1941/",
+      "destination": "/es/acertijo/el-papel-tragado/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2366",
+      "destination": "/es/acertijo/la-linea-mas-corta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2366/",
+      "destination": "/es/acertijo/la-linea-mas-corta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2320",
+      "destination": "/es/acertijo/el-puente-de-ikkyu/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2320/",
+      "destination": "/es/acertijo/el-puente-de-ikkyu/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1603",
+      "destination": "/es/acertijo/los-tigres-de-nasreddin/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1603/",
+      "destination": "/es/acertijo/los-tigres-de-nasreddin/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6475",
+      "destination": "/es/acertijo/el-pintor-y-el-suelo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6475/",
+      "destination": "/es/acertijo/el-pintor-y-el-suelo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3504",
+      "destination": "/es/acertijo/sorpresa/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3504/",
+      "destination": "/es/acertijo/sorpresa/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1834",
+      "destination": "/es/acertijo/diez-anos-a-los-cuarenta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1834/",
+      "destination": "/es/acertijo/diez-anos-a-los-cuarenta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1185",
+      "destination": "/es/acertijo/un-diez-en-blanco/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1185/",
+      "destination": "/es/acertijo/un-diez-en-blanco/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5278",
+      "destination": "/es/acertijo/el-apagon/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5278/",
+      "destination": "/es/acertijo/el-apagon/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7340",
+      "destination": "/es/acertijo/sin-luz-en-el-bosque/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7340/",
+      "destination": "/es/acertijo/sin-luz-en-el-bosque/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2576",
+      "destination": "/es/acertijo/sin-sombra/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2576/",
+      "destination": "/es/acertijo/sin-sombra/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6318",
+      "destination": "/es/acertijo/diez-pisos-siete-botones/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6318/",
+      "destination": "/es/acertijo/diez-pisos-siete-botones/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5063",
+      "destination": "/es/acertijo/el-hipo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5063/",
+      "destination": "/es/acertijo/el-hipo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8649",
+      "destination": "/es/acertijo/estoy-en-bancarrota/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8649/",
+      "destination": "/es/acertijo/estoy-en-bancarrota/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8312",
+      "destination": "/es/acertijo/tres-giros-a-la-izquierda/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8312/",
+      "destination": "/es/acertijo/tres-giros-a-la-izquierda/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4149",
+      "destination": "/es/acertijo/el-peso-del-elefante/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4149/",
+      "destination": "/es/acertijo/el-peso-del-elefante/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3511",
+      "destination": "/es/acertijo/la-tinaja-rota/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3511/",
+      "destination": "/es/acertijo/la-tinaja-rota/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6582",
+      "destination": "/es/acertijo/el-color-del-oso/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6582/",
+      "destination": "/es/acertijo/el-color-del-oso/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7038",
+      "destination": "/es/acertijo/dos-hijos-pero-no-gemelos/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7038/",
+      "destination": "/es/acertijo/dos-hijos-pero-no-gemelos/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7517",
+      "destination": "/es/acertijo/calvos-bajo-la-lluvia/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7517/",
+      "destination": "/es/acertijo/calvos-bajo-la-lluvia/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8043",
+      "destination": "/es/acertijo/el-soldado-y-la-criatura/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8043/",
+      "destination": "/es/acertijo/el-soldado-y-la-criatura/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4345",
+      "destination": "/es/acertijo/la-casa-sin-nadie/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4345/",
+      "destination": "/es/acertijo/la-casa-sin-nadie/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5708",
+      "destination": "/es/acertijo/los-nueve-mil-millones-de-nombres/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5708/",
+      "destination": "/es/acertijo/los-nueve-mil-millones-de-nombres/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8216",
+      "destination": "/es/acertijo/cuando-llega-la-noche/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8216/",
+      "destination": "/es/acertijo/cuando-llega-la-noche/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7616",
+      "destination": "/es/acertijo/la-senal-en-la-luna/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7616/",
+      "destination": "/es/acertijo/la-senal-en-la-luna/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2659",
+      "destination": "/es/acertijo/la-carta-robada/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2659/",
+      "destination": "/es/acertijo/la-carta-robada/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3289",
+      "destination": "/es/acertijo/el-corazon-que-late/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3289/",
+      "destination": "/es/acertijo/el-corazon-que-late/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5132",
+      "destination": "/es/acertijo/el-maullido-en-la-pared/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5132/",
+      "destination": "/es/acertijo/el-maullido-en-la-pared/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3865",
+      "destination": "/es/acertijo/llaman-a-la-puerta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3865/",
+      "destination": "/es/acertijo/llaman-a-la-puerta/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6460",
+      "destination": "/es/acertijo/la-respuesta-del-ordenador/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6460/",
+      "destination": "/es/acertijo/la-respuesta-del-ordenador/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9582",
+      "destination": "/es/acertijo/el-peaton/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9582/",
+      "destination": "/es/acertijo/el-peaton/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2278",
+      "destination": "/es/acertijo/hijo-de-si-mismo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2278/",
+      "destination": "/es/acertijo/hijo-de-si-mismo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7914",
+      "destination": "/es/acertijo/el-charco-en-el-suelo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7914/",
+      "destination": "/es/acertijo/el-charco-en-el-suelo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7215",
+      "destination": "/es/acertijo/la-leche-nueva/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7215/",
+      "destination": "/es/acertijo/la-leche-nueva/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6668",
+      "destination": "/es/acertijo/el-avion-en-la-frontera/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6668/",
+      "destination": "/es/acertijo/el-avion-en-la-frontera/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4999",
+      "destination": "/es/acertijo/los-tres-interruptores/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4999/",
+      "destination": "/es/acertijo/los-tres-interruptores/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2626",
+      "destination": "/es/acertijo/las-cajas-mal-etiquetadas/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2626/",
+      "destination": "/es/acertijo/las-cajas-mal-etiquetadas/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5599",
+      "destination": "/es/acertijo/el-ciego-del-farol/",
+      "permanent": false
+    },
+    {
+      "source": "/es/5599/",
+      "destination": "/es/acertijo/el-ciego-del-farol/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1447",
+      "destination": "/es/acertijo/la-llave-bajo-la-farola/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1447/",
+      "destination": "/es/acertijo/la-llave-bajo-la-farola/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8512",
+      "destination": "/es/acertijo/el-juicio-de-salomon/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8512/",
+      "destination": "/es/acertijo/el-juicio-de-salomon/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6196",
+      "destination": "/es/acertijo/la-escala-del-barco/",
+      "permanent": false
+    },
+    {
+      "source": "/es/6196/",
+      "destination": "/es/acertijo/la-escala-del-barco/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3122",
+      "destination": "/es/acertijo/el-perro-que-no-ladro/",
+      "permanent": false
+    },
+    {
+      "source": "/es/3122/",
+      "destination": "/es/acertijo/el-perro-que-no-ladro/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2917",
+      "destination": "/es/acertijo/el-hombre-invisible/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2917/",
+      "destination": "/es/acertijo/el-hombre-invisible/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2055",
+      "destination": "/es/acertijo/la-foto-del-hijo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/2055/",
+      "destination": "/es/acertijo/la-foto-del-hijo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9620",
+      "destination": "/es/acertijo/el-gallo-del-tejado/",
+      "permanent": false
+    },
+    {
+      "source": "/es/9620/",
+      "destination": "/es/acertijo/el-gallo-del-tejado/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1362",
+      "destination": "/es/acertijo/el-tren-sin-humo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1362/",
+      "destination": "/es/acertijo/el-tren-sin-humo/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7029",
+      "destination": "/es/acertijo/el-arca/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7029/",
+      "destination": "/es/acertijo/el-arca/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7955",
+      "destination": "/es/acertijo/las-dos-monedas/",
+      "permanent": false
+    },
+    {
+      "source": "/es/7955/",
+      "destination": "/es/acertijo/las-dos-monedas/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4384",
+      "destination": "/es/acertijo/la-vela-que-se-apago/",
+      "permanent": false
+    },
+    {
+      "source": "/es/4384/",
+      "destination": "/es/acertijo/la-vela-que-se-apago/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1425",
+      "destination": "/es/acertijo/los-dos-guardianes/",
+      "permanent": false
+    },
+    {
+      "source": "/es/1425/",
+      "destination": "/es/acertijo/los-dos-guardianes/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8756",
+      "destination": "/es/acertijo/ni-vestida-ni-desnuda/",
+      "permanent": false
+    },
+    {
+      "source": "/es/8756/",
+      "destination": "/es/acertijo/ni-vestida-ni-desnuda/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3333",
+      "destination": "/fr/enigme/noye-dans-le-sable/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3333/",
+      "destination": "/fr/enigme/noye-dans-le-sable/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2155",
+      "destination": "/fr/enigme/pile-neuve/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2155/",
+      "destination": "/fr/enigme/pile-neuve/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2455",
+      "destination": "/fr/enigme/touches-usees/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2455/",
+      "destination": "/fr/enigme/touches-usees/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2007",
+      "destination": "/fr/enigme/y-a-t-il-un-medecin/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2007/",
+      "destination": "/fr/enigme/y-a-t-il-un-medecin/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3485",
+      "destination": "/fr/enigme/l-allumette-dans-le-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3485/",
+      "destination": "/fr/enigme/l-allumette-dans-le-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1187",
+      "destination": "/fr/enigme/le-plongeur-dans-la-foret/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1187/",
+      "destination": "/fr/enigme/le-plongeur-dans-la-foret/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8514",
+      "destination": "/fr/enigme/la-soupe-d-albatros/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8514/",
+      "destination": "/fr/enigme/la-soupe-d-albatros/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7829",
+      "destination": "/fr/enigme/le-sac-ferme/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7829/",
+      "destination": "/fr/enigme/le-sac-ferme/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5431",
+      "destination": "/fr/enigme/apres-l-enterrement/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5431/",
+      "destination": "/fr/enigme/apres-l-enterrement/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3538",
+      "destination": "/fr/enigme/le-jus-glace/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3538/",
+      "destination": "/fr/enigme/le-jus-glace/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3346",
+      "destination": "/fr/enigme/le-chirurgien/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3346/",
+      "destination": "/fr/enigme/le-chirurgien/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9488",
+      "destination": "/fr/enigme/le-tir-avant-le-diner/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9488/",
+      "destination": "/fr/enigme/le-tir-avant-le-diner/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3563",
+      "destination": "/fr/enigme/plus-jeune-que-sa-fille/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3563/",
+      "destination": "/fr/enigme/plus-jeune-que-sa-fille/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7952",
+      "destination": "/fr/enigme/copie-terminee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7952/",
+      "destination": "/fr/enigme/copie-terminee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9505",
+      "destination": "/fr/enigme/dix-nuits-sans-soleil/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9505/",
+      "destination": "/fr/enigme/dix-nuits-sans-soleil/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6571",
+      "destination": "/fr/enigme/vieille-sauvegarde/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6571/",
+      "destination": "/fr/enigme/vieille-sauvegarde/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9639",
+      "destination": "/fr/enigme/six-mois-de-chute/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9639/",
+      "destination": "/fr/enigme/six-mois-de-chute/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6561",
+      "destination": "/fr/enigme/la-piece-rendue/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6561/",
+      "destination": "/fr/enigme/la-piece-rendue/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5186",
+      "destination": "/fr/enigme/le-parchemin-blanc/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5186/",
+      "destination": "/fr/enigme/le-parchemin-blanc/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3642",
+      "destination": "/fr/enigme/le-village-qui-n-existe-pas/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3642/",
+      "destination": "/fr/enigme/le-village-qui-n-existe-pas/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3467",
+      "destination": "/fr/enigme/la-course-a-l-envers/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3467/",
+      "destination": "/fr/enigme/la-course-a-l-envers/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1941",
+      "destination": "/fr/enigme/le-papier-avale/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1941/",
+      "destination": "/fr/enigme/le-papier-avale/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2366",
+      "destination": "/fr/enigme/la-ligne-plus-courte/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2366/",
+      "destination": "/fr/enigme/la-ligne-plus-courte/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2320",
+      "destination": "/fr/enigme/le-pont-d-ikkyu/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2320/",
+      "destination": "/fr/enigme/le-pont-d-ikkyu/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1603",
+      "destination": "/fr/enigme/les-tigres-de-nasreddin/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1603/",
+      "destination": "/fr/enigme/les-tigres-de-nasreddin/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6475",
+      "destination": "/fr/enigme/le-peintre-et-le-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6475/",
+      "destination": "/fr/enigme/le-peintre-et-le-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3504",
+      "destination": "/fr/enigme/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3504/",
+      "destination": "/fr/enigme/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1834",
+      "destination": "/fr/enigme/dix-ans-a-quarante-ans/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1834/",
+      "destination": "/fr/enigme/dix-ans-a-quarante-ans/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1185",
+      "destination": "/fr/enigme/copie-blanche-note-parfaite/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1185/",
+      "destination": "/fr/enigme/copie-blanche-note-parfaite/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5278",
+      "destination": "/fr/enigme/la-panne-de-courant/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5278/",
+      "destination": "/fr/enigme/la-panne-de-courant/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7340",
+      "destination": "/fr/enigme/sans-lumiere-dans-la-foret/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7340/",
+      "destination": "/fr/enigme/sans-lumiere-dans-la-foret/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2576",
+      "destination": "/fr/enigme/sans-ombre/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2576/",
+      "destination": "/fr/enigme/sans-ombre/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6318",
+      "destination": "/fr/enigme/dix-etages-sept-boutons/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6318/",
+      "destination": "/fr/enigme/dix-etages-sept-boutons/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5063",
+      "destination": "/fr/enigme/le-hoquet/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5063/",
+      "destination": "/fr/enigme/le-hoquet/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8649",
+      "destination": "/fr/enigme/je-suis-ruine/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8649/",
+      "destination": "/fr/enigme/je-suis-ruine/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8312",
+      "destination": "/fr/enigme/trois-virages-a-gauche/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8312/",
+      "destination": "/fr/enigme/trois-virages-a-gauche/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4149",
+      "destination": "/fr/enigme/le-poids-de-l-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4149/",
+      "destination": "/fr/enigme/le-poids-de-l-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3511",
+      "destination": "/fr/enigme/la-jarre-brisee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3511/",
+      "destination": "/fr/enigme/la-jarre-brisee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6582",
+      "destination": "/fr/enigme/la-couleur-de-l-ours/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6582/",
+      "destination": "/fr/enigme/la-couleur-de-l-ours/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7038",
+      "destination": "/fr/enigme/deux-fils-mais-pas-jumeaux/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7038/",
+      "destination": "/fr/enigme/deux-fils-mais-pas-jumeaux/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7517",
+      "destination": "/fr/enigme/chauves-sous-la-pluie/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7517/",
+      "destination": "/fr/enigme/chauves-sous-la-pluie/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8043",
+      "destination": "/fr/enigme/le-soldat-et-la-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8043/",
+      "destination": "/fr/enigme/le-soldat-et-la-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4345",
+      "destination": "/fr/enigme/la-maison-sans-personne/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4345/",
+      "destination": "/fr/enigme/la-maison-sans-personne/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5708",
+      "destination": "/fr/enigme/les-neuf-milliards-de-noms/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5708/",
+      "destination": "/fr/enigme/les-neuf-milliards-de-noms/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8216",
+      "destination": "/fr/enigme/quand-vient-la-nuit/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8216/",
+      "destination": "/fr/enigme/quand-vient-la-nuit/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7616",
+      "destination": "/fr/enigme/le-signal-sur-la-lune/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7616/",
+      "destination": "/fr/enigme/le-signal-sur-la-lune/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2659",
+      "destination": "/fr/enigme/la-lettre-volee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2659/",
+      "destination": "/fr/enigme/la-lettre-volee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3289",
+      "destination": "/fr/enigme/le-c-ur-qui-bat/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3289/",
+      "destination": "/fr/enigme/le-c-ur-qui-bat/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5132",
+      "destination": "/fr/enigme/le-cri-dans-le-mur/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5132/",
+      "destination": "/fr/enigme/le-cri-dans-le-mur/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3865",
+      "destination": "/fr/enigme/on-frappe-a-la-porte/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3865/",
+      "destination": "/fr/enigme/on-frappe-a-la-porte/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6460",
+      "destination": "/fr/enigme/la-reponse-de-l-ordinateur/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6460/",
+      "destination": "/fr/enigme/la-reponse-de-l-ordinateur/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9582",
+      "destination": "/fr/enigme/le-pieton/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9582/",
+      "destination": "/fr/enigme/le-pieton/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2278",
+      "destination": "/fr/enigme/fils-de-lui-meme/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2278/",
+      "destination": "/fr/enigme/fils-de-lui-meme/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7914",
+      "destination": "/fr/enigme/la-flaque-au-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7914/",
+      "destination": "/fr/enigme/la-flaque-au-sol/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7215",
+      "destination": "/fr/enigme/le-lait-frais/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7215/",
+      "destination": "/fr/enigme/le-lait-frais/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6668",
+      "destination": "/fr/enigme/l-avion-a-la-frontiere/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6668/",
+      "destination": "/fr/enigme/l-avion-a-la-frontiere/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4999",
+      "destination": "/fr/enigme/les-trois-interrupteurs/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4999/",
+      "destination": "/fr/enigme/les-trois-interrupteurs/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2626",
+      "destination": "/fr/enigme/les-boites-mal-etiquetees/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2626/",
+      "destination": "/fr/enigme/les-boites-mal-etiquetees/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5599",
+      "destination": "/fr/enigme/l-aveugle-a-la-lanterne/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/5599/",
+      "destination": "/fr/enigme/l-aveugle-a-la-lanterne/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1447",
+      "destination": "/fr/enigme/la-cle-sous-le-reverbere/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1447/",
+      "destination": "/fr/enigme/la-cle-sous-le-reverbere/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8512",
+      "destination": "/fr/enigme/le-jugement-de-salomon/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8512/",
+      "destination": "/fr/enigme/le-jugement-de-salomon/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6196",
+      "destination": "/fr/enigme/l-echelle-du-navire/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/6196/",
+      "destination": "/fr/enigme/l-echelle-du-navire/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3122",
+      "destination": "/fr/enigme/le-chien-qui-n-a-pas-aboye/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/3122/",
+      "destination": "/fr/enigme/le-chien-qui-n-a-pas-aboye/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2917",
+      "destination": "/fr/enigme/l-homme-invisible/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2917/",
+      "destination": "/fr/enigme/l-homme-invisible/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2055",
+      "destination": "/fr/enigme/la-photo-du-fils/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/2055/",
+      "destination": "/fr/enigme/la-photo-du-fils/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9620",
+      "destination": "/fr/enigme/le-coq-sur-le-toit/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/9620/",
+      "destination": "/fr/enigme/le-coq-sur-le-toit/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1362",
+      "destination": "/fr/enigme/le-train-sans-fumee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1362/",
+      "destination": "/fr/enigme/le-train-sans-fumee/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7029",
+      "destination": "/fr/enigme/l-arche/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7029/",
+      "destination": "/fr/enigme/l-arche/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7955",
+      "destination": "/fr/enigme/les-deux-pieces/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/7955/",
+      "destination": "/fr/enigme/les-deux-pieces/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4384",
+      "destination": "/fr/enigme/la-bougie-qui-s-est-eteinte/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/4384/",
+      "destination": "/fr/enigme/la-bougie-qui-s-est-eteinte/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1425",
+      "destination": "/fr/enigme/les-deux-gardiens/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/1425/",
+      "destination": "/fr/enigme/les-deux-gardiens/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8756",
+      "destination": "/fr/enigme/ni-habillee-ni-nue/",
+      "permanent": false
+    },
+    {
+      "source": "/fr/8756/",
+      "destination": "/fr/enigme/ni-habillee-ni-nue/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3333",
+      "destination": "/de/raetsel/ertrunken-im-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3333/",
+      "destination": "/de/raetsel/ertrunken-im-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2155",
+      "destination": "/de/raetsel/neue-batterie/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2155/",
+      "destination": "/de/raetsel/neue-batterie/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2455",
+      "destination": "/de/raetsel/mude-tasten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2455/",
+      "destination": "/de/raetsel/mude-tasten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2007",
+      "destination": "/de/raetsel/ist-ein-arzt-an-bord/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2007/",
+      "destination": "/de/raetsel/ist-ein-arzt-an-bord/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3485",
+      "destination": "/de/raetsel/das-streichholz-in-der-wuste/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3485/",
+      "destination": "/de/raetsel/das-streichholz-in-der-wuste/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1187",
+      "destination": "/de/raetsel/der-taucher-im-wald/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1187/",
+      "destination": "/de/raetsel/der-taucher-im-wald/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8514",
+      "destination": "/de/raetsel/albatros-suppe/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8514/",
+      "destination": "/de/raetsel/albatros-suppe/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7829",
+      "destination": "/de/raetsel/der-geschlossene-rucksack/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7829/",
+      "destination": "/de/raetsel/der-geschlossene-rucksack/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5431",
+      "destination": "/de/raetsel/nach-der-beerdigung/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5431/",
+      "destination": "/de/raetsel/nach-der-beerdigung/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3538",
+      "destination": "/de/raetsel/der-eisgekuhlte-saft/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3538/",
+      "destination": "/de/raetsel/der-eisgekuhlte-saft/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3346",
+      "destination": "/de/raetsel/der-chirurg/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3346/",
+      "destination": "/de/raetsel/der-chirurg/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9488",
+      "destination": "/de/raetsel/der-schuss-vor-dem-abendessen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9488/",
+      "destination": "/de/raetsel/der-schuss-vor-dem-abendessen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3563",
+      "destination": "/de/raetsel/junger-als-seine-tochter/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3563/",
+      "destination": "/de/raetsel/junger-als-seine-tochter/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7952",
+      "destination": "/de/raetsel/kopie-abgeschlossen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7952/",
+      "destination": "/de/raetsel/kopie-abgeschlossen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9505",
+      "destination": "/de/raetsel/zehn-nachte-ohne-sonne/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9505/",
+      "destination": "/de/raetsel/zehn-nachte-ohne-sonne/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6571",
+      "destination": "/de/raetsel/altes-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6571/",
+      "destination": "/de/raetsel/altes-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9639",
+      "destination": "/de/raetsel/sechs-monate-im-fall/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9639/",
+      "destination": "/de/raetsel/sechs-monate-im-fall/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6561",
+      "destination": "/de/raetsel/die-zuruckgegebene-munze/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6561/",
+      "destination": "/de/raetsel/die-zuruckgegebene-munze/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5186",
+      "destination": "/de/raetsel/die-leere-schriftrolle/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5186/",
+      "destination": "/de/raetsel/die-leere-schriftrolle/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3642",
+      "destination": "/de/raetsel/das-dorf-das-es-nicht-gibt/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3642/",
+      "destination": "/de/raetsel/das-dorf-das-es-nicht-gibt/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3467",
+      "destination": "/de/raetsel/das-umgekehrte-rennen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3467/",
+      "destination": "/de/raetsel/das-umgekehrte-rennen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1941",
+      "destination": "/de/raetsel/der-verschluckte-zettel/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1941/",
+      "destination": "/de/raetsel/der-verschluckte-zettel/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2366",
+      "destination": "/de/raetsel/die-kurzere-linie/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2366/",
+      "destination": "/de/raetsel/die-kurzere-linie/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2320",
+      "destination": "/de/raetsel/ikkyus-brucke/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2320/",
+      "destination": "/de/raetsel/ikkyus-brucke/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1603",
+      "destination": "/de/raetsel/nasreddins-tiger/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1603/",
+      "destination": "/de/raetsel/nasreddins-tiger/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6475",
+      "destination": "/de/raetsel/der-maler-und-der-boden/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6475/",
+      "destination": "/de/raetsel/der-maler-und-der-boden/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3504",
+      "destination": "/de/raetsel/uberraschung/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3504/",
+      "destination": "/de/raetsel/uberraschung/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1834",
+      "destination": "/de/raetsel/zehn-mit-vierzig/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1834/",
+      "destination": "/de/raetsel/zehn-mit-vierzig/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1185",
+      "destination": "/de/raetsel/bestnote-fur-ein-leeres-blatt/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1185/",
+      "destination": "/de/raetsel/bestnote-fur-ein-leeres-blatt/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5278",
+      "destination": "/de/raetsel/der-stromausfall/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5278/",
+      "destination": "/de/raetsel/der-stromausfall/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7340",
+      "destination": "/de/raetsel/kein-licht-im-wald/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7340/",
+      "destination": "/de/raetsel/kein-licht-im-wald/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2576",
+      "destination": "/de/raetsel/ohne-schatten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2576/",
+      "destination": "/de/raetsel/ohne-schatten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6318",
+      "destination": "/de/raetsel/zehn-stockwerke-sieben-knopfe/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6318/",
+      "destination": "/de/raetsel/zehn-stockwerke-sieben-knopfe/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5063",
+      "destination": "/de/raetsel/der-schluckauf/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5063/",
+      "destination": "/de/raetsel/der-schluckauf/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8649",
+      "destination": "/de/raetsel/ich-bin-pleite/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8649/",
+      "destination": "/de/raetsel/ich-bin-pleite/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8312",
+      "destination": "/de/raetsel/dreimal-links-abbiegen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8312/",
+      "destination": "/de/raetsel/dreimal-links-abbiegen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4149",
+      "destination": "/de/raetsel/das-gewicht-des-elefanten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4149/",
+      "destination": "/de/raetsel/das-gewicht-des-elefanten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3511",
+      "destination": "/de/raetsel/der-zerbrochene-krug/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3511/",
+      "destination": "/de/raetsel/der-zerbrochene-krug/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6582",
+      "destination": "/de/raetsel/die-farbe-des-baren/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6582/",
+      "destination": "/de/raetsel/die-farbe-des-baren/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7038",
+      "destination": "/de/raetsel/zwei-sohne-aber-keine-zwillinge/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7038/",
+      "destination": "/de/raetsel/zwei-sohne-aber-keine-zwillinge/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7517",
+      "destination": "/de/raetsel/glatzen-im-regen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7517/",
+      "destination": "/de/raetsel/glatzen-im-regen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8043",
+      "destination": "/de/raetsel/der-soldat-und-die-kreatur/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8043/",
+      "destination": "/de/raetsel/der-soldat-und-die-kreatur/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4345",
+      "destination": "/de/raetsel/das-haus-ohne-menschen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4345/",
+      "destination": "/de/raetsel/das-haus-ohne-menschen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5708",
+      "destination": "/de/raetsel/die-neun-milliarden-namen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5708/",
+      "destination": "/de/raetsel/die-neun-milliarden-namen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8216",
+      "destination": "/de/raetsel/wenn-die-nacht-kommt/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8216/",
+      "destination": "/de/raetsel/wenn-die-nacht-kommt/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7616",
+      "destination": "/de/raetsel/das-signal-auf-dem-mond/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7616/",
+      "destination": "/de/raetsel/das-signal-auf-dem-mond/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2659",
+      "destination": "/de/raetsel/der-entwendete-brief/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2659/",
+      "destination": "/de/raetsel/der-entwendete-brief/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3289",
+      "destination": "/de/raetsel/das-schlagende-herz/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3289/",
+      "destination": "/de/raetsel/das-schlagende-herz/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5132",
+      "destination": "/de/raetsel/der-schrei-in-der-wand/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5132/",
+      "destination": "/de/raetsel/der-schrei-in-der-wand/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3865",
+      "destination": "/de/raetsel/es-klopft-an-der-tur/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3865/",
+      "destination": "/de/raetsel/es-klopft-an-der-tur/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6460",
+      "destination": "/de/raetsel/die-antwort-des-computers/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6460/",
+      "destination": "/de/raetsel/die-antwort-des-computers/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9582",
+      "destination": "/de/raetsel/der-fussganger/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9582/",
+      "destination": "/de/raetsel/der-fussganger/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2278",
+      "destination": "/de/raetsel/sein-eigener-sohn/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2278/",
+      "destination": "/de/raetsel/sein-eigener-sohn/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7914",
+      "destination": "/de/raetsel/die-pfutze-auf-dem-boden/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7914/",
+      "destination": "/de/raetsel/die-pfutze-auf-dem-boden/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7215",
+      "destination": "/de/raetsel/die-frische-milch/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7215/",
+      "destination": "/de/raetsel/die-frische-milch/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6668",
+      "destination": "/de/raetsel/das-flugzeug-an-der-grenze/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6668/",
+      "destination": "/de/raetsel/das-flugzeug-an-der-grenze/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4999",
+      "destination": "/de/raetsel/die-drei-schalter/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4999/",
+      "destination": "/de/raetsel/die-drei-schalter/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2626",
+      "destination": "/de/raetsel/die-falsch-beschrifteten-kisten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2626/",
+      "destination": "/de/raetsel/die-falsch-beschrifteten-kisten/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5599",
+      "destination": "/de/raetsel/der-blinde-mit-der-laterne/",
+      "permanent": false
+    },
+    {
+      "source": "/de/5599/",
+      "destination": "/de/raetsel/der-blinde-mit-der-laterne/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1447",
+      "destination": "/de/raetsel/der-schlussel-unter-der-laterne/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1447/",
+      "destination": "/de/raetsel/der-schlussel-unter-der-laterne/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8512",
+      "destination": "/de/raetsel/das-urteil-salomos/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8512/",
+      "destination": "/de/raetsel/das-urteil-salomos/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6196",
+      "destination": "/de/raetsel/die-strickleiter-am-schiff/",
+      "permanent": false
+    },
+    {
+      "source": "/de/6196/",
+      "destination": "/de/raetsel/die-strickleiter-am-schiff/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3122",
+      "destination": "/de/raetsel/der-hund-der-nicht-bellte/",
+      "permanent": false
+    },
+    {
+      "source": "/de/3122/",
+      "destination": "/de/raetsel/der-hund-der-nicht-bellte/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2917",
+      "destination": "/de/raetsel/der-unsichtbare-mann/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2917/",
+      "destination": "/de/raetsel/der-unsichtbare-mann/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2055",
+      "destination": "/de/raetsel/das-foto-des-sohnes/",
+      "permanent": false
+    },
+    {
+      "source": "/de/2055/",
+      "destination": "/de/raetsel/das-foto-des-sohnes/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9620",
+      "destination": "/de/raetsel/der-hahn-auf-dem-dach/",
+      "permanent": false
+    },
+    {
+      "source": "/de/9620/",
+      "destination": "/de/raetsel/der-hahn-auf-dem-dach/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1362",
+      "destination": "/de/raetsel/der-zug-ohne-rauch/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1362/",
+      "destination": "/de/raetsel/der-zug-ohne-rauch/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7029",
+      "destination": "/de/raetsel/die-arche/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7029/",
+      "destination": "/de/raetsel/die-arche/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7955",
+      "destination": "/de/raetsel/die-zwei-munzen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/7955/",
+      "destination": "/de/raetsel/die-zwei-munzen/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4384",
+      "destination": "/de/raetsel/die-kerze-die-ausging/",
+      "permanent": false
+    },
+    {
+      "source": "/de/4384/",
+      "destination": "/de/raetsel/die-kerze-die-ausging/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1425",
+      "destination": "/de/raetsel/die-zwei-wachter/",
+      "permanent": false
+    },
+    {
+      "source": "/de/1425/",
+      "destination": "/de/raetsel/die-zwei-wachter/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8756",
+      "destination": "/de/raetsel/weder-bekleidet-noch-nackt/",
+      "permanent": false
+    },
+    {
+      "source": "/de/8756/",
+      "destination": "/de/raetsel/weder-bekleidet-noch-nackt/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3333",
+      "destination": "/ru/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3333/",
+      "destination": "/ru/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2155",
+      "destination": "/ru/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2155/",
+      "destination": "/ru/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2455",
+      "destination": "/ru/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2455/",
+      "destination": "/ru/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2007",
+      "destination": "/ru/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2007/",
+      "destination": "/ru/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3485",
+      "destination": "/ru/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3485/",
+      "destination": "/ru/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1187",
+      "destination": "/ru/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1187/",
+      "destination": "/ru/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8514",
+      "destination": "/ru/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8514/",
+      "destination": "/ru/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7829",
+      "destination": "/ru/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7829/",
+      "destination": "/ru/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5431",
+      "destination": "/ru/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5431/",
+      "destination": "/ru/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3538",
+      "destination": "/ru/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3538/",
+      "destination": "/ru/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3346",
+      "destination": "/ru/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3346/",
+      "destination": "/ru/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9488",
+      "destination": "/ru/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9488/",
+      "destination": "/ru/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3563",
+      "destination": "/ru/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3563/",
+      "destination": "/ru/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7952",
+      "destination": "/ru/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7952/",
+      "destination": "/ru/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9505",
+      "destination": "/ru/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9505/",
+      "destination": "/ru/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6571",
+      "destination": "/ru/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6571/",
+      "destination": "/ru/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9639",
+      "destination": "/ru/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9639/",
+      "destination": "/ru/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6561",
+      "destination": "/ru/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6561/",
+      "destination": "/ru/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5186",
+      "destination": "/ru/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5186/",
+      "destination": "/ru/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3642",
+      "destination": "/ru/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3642/",
+      "destination": "/ru/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3467",
+      "destination": "/ru/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3467/",
+      "destination": "/ru/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1941",
+      "destination": "/ru/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1941/",
+      "destination": "/ru/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2366",
+      "destination": "/ru/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2366/",
+      "destination": "/ru/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2320",
+      "destination": "/ru/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2320/",
+      "destination": "/ru/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1603",
+      "destination": "/ru/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1603/",
+      "destination": "/ru/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6475",
+      "destination": "/ru/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6475/",
+      "destination": "/ru/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3504",
+      "destination": "/ru/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3504/",
+      "destination": "/ru/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1834",
+      "destination": "/ru/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1834/",
+      "destination": "/ru/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1185",
+      "destination": "/ru/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1185/",
+      "destination": "/ru/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5278",
+      "destination": "/ru/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5278/",
+      "destination": "/ru/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7340",
+      "destination": "/ru/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7340/",
+      "destination": "/ru/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2576",
+      "destination": "/ru/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2576/",
+      "destination": "/ru/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6318",
+      "destination": "/ru/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6318/",
+      "destination": "/ru/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5063",
+      "destination": "/ru/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5063/",
+      "destination": "/ru/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8649",
+      "destination": "/ru/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8649/",
+      "destination": "/ru/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8312",
+      "destination": "/ru/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8312/",
+      "destination": "/ru/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4149",
+      "destination": "/ru/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4149/",
+      "destination": "/ru/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3511",
+      "destination": "/ru/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3511/",
+      "destination": "/ru/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6582",
+      "destination": "/ru/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6582/",
+      "destination": "/ru/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7038",
+      "destination": "/ru/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7038/",
+      "destination": "/ru/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7517",
+      "destination": "/ru/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7517/",
+      "destination": "/ru/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8043",
+      "destination": "/ru/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8043/",
+      "destination": "/ru/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4345",
+      "destination": "/ru/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4345/",
+      "destination": "/ru/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5708",
+      "destination": "/ru/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5708/",
+      "destination": "/ru/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8216",
+      "destination": "/ru/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8216/",
+      "destination": "/ru/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7616",
+      "destination": "/ru/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7616/",
+      "destination": "/ru/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2659",
+      "destination": "/ru/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2659/",
+      "destination": "/ru/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3289",
+      "destination": "/ru/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3289/",
+      "destination": "/ru/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5132",
+      "destination": "/ru/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5132/",
+      "destination": "/ru/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3865",
+      "destination": "/ru/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3865/",
+      "destination": "/ru/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6460",
+      "destination": "/ru/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6460/",
+      "destination": "/ru/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9582",
+      "destination": "/ru/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9582/",
+      "destination": "/ru/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2278",
+      "destination": "/ru/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2278/",
+      "destination": "/ru/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7914",
+      "destination": "/ru/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7914/",
+      "destination": "/ru/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7215",
+      "destination": "/ru/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7215/",
+      "destination": "/ru/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6668",
+      "destination": "/ru/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6668/",
+      "destination": "/ru/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4999",
+      "destination": "/ru/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4999/",
+      "destination": "/ru/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2626",
+      "destination": "/ru/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2626/",
+      "destination": "/ru/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5599",
+      "destination": "/ru/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/5599/",
+      "destination": "/ru/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1447",
+      "destination": "/ru/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1447/",
+      "destination": "/ru/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8512",
+      "destination": "/ru/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8512/",
+      "destination": "/ru/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6196",
+      "destination": "/ru/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/6196/",
+      "destination": "/ru/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3122",
+      "destination": "/ru/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/3122/",
+      "destination": "/ru/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2917",
+      "destination": "/ru/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2917/",
+      "destination": "/ru/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2055",
+      "destination": "/ru/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/2055/",
+      "destination": "/ru/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9620",
+      "destination": "/ru/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/9620/",
+      "destination": "/ru/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1362",
+      "destination": "/ru/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1362/",
+      "destination": "/ru/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7029",
+      "destination": "/ru/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7029/",
+      "destination": "/ru/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7955",
+      "destination": "/ru/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/7955/",
+      "destination": "/ru/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4384",
+      "destination": "/ru/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/4384/",
+      "destination": "/ru/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1425",
+      "destination": "/ru/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/1425/",
+      "destination": "/ru/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8756",
+      "destination": "/ru/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/ru/8756/",
+      "destination": "/ru/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3333",
+      "destination": "/ar/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3333/",
+      "destination": "/ar/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2155",
+      "destination": "/ar/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2155/",
+      "destination": "/ar/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2455",
+      "destination": "/ar/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2455/",
+      "destination": "/ar/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2007",
+      "destination": "/ar/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2007/",
+      "destination": "/ar/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3485",
+      "destination": "/ar/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3485/",
+      "destination": "/ar/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1187",
+      "destination": "/ar/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1187/",
+      "destination": "/ar/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8514",
+      "destination": "/ar/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8514/",
+      "destination": "/ar/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7829",
+      "destination": "/ar/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7829/",
+      "destination": "/ar/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5431",
+      "destination": "/ar/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5431/",
+      "destination": "/ar/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3538",
+      "destination": "/ar/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3538/",
+      "destination": "/ar/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3346",
+      "destination": "/ar/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3346/",
+      "destination": "/ar/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9488",
+      "destination": "/ar/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9488/",
+      "destination": "/ar/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3563",
+      "destination": "/ar/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3563/",
+      "destination": "/ar/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7952",
+      "destination": "/ar/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7952/",
+      "destination": "/ar/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9505",
+      "destination": "/ar/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9505/",
+      "destination": "/ar/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6571",
+      "destination": "/ar/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6571/",
+      "destination": "/ar/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9639",
+      "destination": "/ar/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9639/",
+      "destination": "/ar/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6561",
+      "destination": "/ar/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6561/",
+      "destination": "/ar/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5186",
+      "destination": "/ar/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5186/",
+      "destination": "/ar/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3642",
+      "destination": "/ar/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3642/",
+      "destination": "/ar/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3467",
+      "destination": "/ar/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3467/",
+      "destination": "/ar/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1941",
+      "destination": "/ar/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1941/",
+      "destination": "/ar/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2366",
+      "destination": "/ar/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2366/",
+      "destination": "/ar/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2320",
+      "destination": "/ar/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2320/",
+      "destination": "/ar/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1603",
+      "destination": "/ar/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1603/",
+      "destination": "/ar/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6475",
+      "destination": "/ar/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6475/",
+      "destination": "/ar/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3504",
+      "destination": "/ar/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3504/",
+      "destination": "/ar/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1834",
+      "destination": "/ar/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1834/",
+      "destination": "/ar/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1185",
+      "destination": "/ar/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1185/",
+      "destination": "/ar/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5278",
+      "destination": "/ar/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5278/",
+      "destination": "/ar/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7340",
+      "destination": "/ar/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7340/",
+      "destination": "/ar/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2576",
+      "destination": "/ar/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2576/",
+      "destination": "/ar/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6318",
+      "destination": "/ar/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6318/",
+      "destination": "/ar/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5063",
+      "destination": "/ar/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5063/",
+      "destination": "/ar/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8649",
+      "destination": "/ar/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8649/",
+      "destination": "/ar/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8312",
+      "destination": "/ar/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8312/",
+      "destination": "/ar/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4149",
+      "destination": "/ar/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4149/",
+      "destination": "/ar/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3511",
+      "destination": "/ar/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3511/",
+      "destination": "/ar/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6582",
+      "destination": "/ar/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6582/",
+      "destination": "/ar/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7038",
+      "destination": "/ar/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7038/",
+      "destination": "/ar/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7517",
+      "destination": "/ar/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7517/",
+      "destination": "/ar/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8043",
+      "destination": "/ar/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8043/",
+      "destination": "/ar/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4345",
+      "destination": "/ar/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4345/",
+      "destination": "/ar/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5708",
+      "destination": "/ar/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5708/",
+      "destination": "/ar/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8216",
+      "destination": "/ar/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8216/",
+      "destination": "/ar/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7616",
+      "destination": "/ar/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7616/",
+      "destination": "/ar/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2659",
+      "destination": "/ar/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2659/",
+      "destination": "/ar/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3289",
+      "destination": "/ar/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3289/",
+      "destination": "/ar/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5132",
+      "destination": "/ar/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5132/",
+      "destination": "/ar/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3865",
+      "destination": "/ar/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3865/",
+      "destination": "/ar/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6460",
+      "destination": "/ar/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6460/",
+      "destination": "/ar/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9582",
+      "destination": "/ar/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9582/",
+      "destination": "/ar/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2278",
+      "destination": "/ar/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2278/",
+      "destination": "/ar/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7914",
+      "destination": "/ar/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7914/",
+      "destination": "/ar/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7215",
+      "destination": "/ar/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7215/",
+      "destination": "/ar/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6668",
+      "destination": "/ar/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6668/",
+      "destination": "/ar/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4999",
+      "destination": "/ar/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4999/",
+      "destination": "/ar/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2626",
+      "destination": "/ar/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2626/",
+      "destination": "/ar/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5599",
+      "destination": "/ar/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/5599/",
+      "destination": "/ar/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1447",
+      "destination": "/ar/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1447/",
+      "destination": "/ar/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8512",
+      "destination": "/ar/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8512/",
+      "destination": "/ar/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6196",
+      "destination": "/ar/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/6196/",
+      "destination": "/ar/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3122",
+      "destination": "/ar/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/3122/",
+      "destination": "/ar/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2917",
+      "destination": "/ar/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2917/",
+      "destination": "/ar/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2055",
+      "destination": "/ar/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/2055/",
+      "destination": "/ar/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9620",
+      "destination": "/ar/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/9620/",
+      "destination": "/ar/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1362",
+      "destination": "/ar/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1362/",
+      "destination": "/ar/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7029",
+      "destination": "/ar/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7029/",
+      "destination": "/ar/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7955",
+      "destination": "/ar/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/7955/",
+      "destination": "/ar/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4384",
+      "destination": "/ar/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/4384/",
+      "destination": "/ar/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1425",
+      "destination": "/ar/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/1425/",
+      "destination": "/ar/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8756",
+      "destination": "/ar/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/ar/8756/",
+      "destination": "/ar/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3333",
+      "destination": "/hi/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3333/",
+      "destination": "/hi/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2155",
+      "destination": "/hi/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2155/",
+      "destination": "/hi/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2455",
+      "destination": "/hi/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2455/",
+      "destination": "/hi/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2007",
+      "destination": "/hi/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2007/",
+      "destination": "/hi/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3485",
+      "destination": "/hi/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3485/",
+      "destination": "/hi/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1187",
+      "destination": "/hi/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1187/",
+      "destination": "/hi/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8514",
+      "destination": "/hi/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8514/",
+      "destination": "/hi/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7829",
+      "destination": "/hi/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7829/",
+      "destination": "/hi/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5431",
+      "destination": "/hi/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5431/",
+      "destination": "/hi/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3538",
+      "destination": "/hi/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3538/",
+      "destination": "/hi/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3346",
+      "destination": "/hi/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3346/",
+      "destination": "/hi/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9488",
+      "destination": "/hi/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9488/",
+      "destination": "/hi/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3563",
+      "destination": "/hi/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3563/",
+      "destination": "/hi/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7952",
+      "destination": "/hi/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7952/",
+      "destination": "/hi/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9505",
+      "destination": "/hi/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9505/",
+      "destination": "/hi/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6571",
+      "destination": "/hi/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6571/",
+      "destination": "/hi/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9639",
+      "destination": "/hi/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9639/",
+      "destination": "/hi/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6561",
+      "destination": "/hi/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6561/",
+      "destination": "/hi/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5186",
+      "destination": "/hi/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5186/",
+      "destination": "/hi/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3642",
+      "destination": "/hi/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3642/",
+      "destination": "/hi/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3467",
+      "destination": "/hi/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3467/",
+      "destination": "/hi/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1941",
+      "destination": "/hi/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1941/",
+      "destination": "/hi/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2366",
+      "destination": "/hi/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2366/",
+      "destination": "/hi/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2320",
+      "destination": "/hi/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2320/",
+      "destination": "/hi/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1603",
+      "destination": "/hi/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1603/",
+      "destination": "/hi/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6475",
+      "destination": "/hi/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6475/",
+      "destination": "/hi/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3504",
+      "destination": "/hi/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3504/",
+      "destination": "/hi/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1834",
+      "destination": "/hi/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1834/",
+      "destination": "/hi/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1185",
+      "destination": "/hi/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1185/",
+      "destination": "/hi/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5278",
+      "destination": "/hi/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5278/",
+      "destination": "/hi/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7340",
+      "destination": "/hi/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7340/",
+      "destination": "/hi/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2576",
+      "destination": "/hi/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2576/",
+      "destination": "/hi/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6318",
+      "destination": "/hi/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6318/",
+      "destination": "/hi/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5063",
+      "destination": "/hi/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5063/",
+      "destination": "/hi/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8649",
+      "destination": "/hi/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8649/",
+      "destination": "/hi/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8312",
+      "destination": "/hi/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8312/",
+      "destination": "/hi/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4149",
+      "destination": "/hi/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4149/",
+      "destination": "/hi/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3511",
+      "destination": "/hi/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3511/",
+      "destination": "/hi/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6582",
+      "destination": "/hi/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6582/",
+      "destination": "/hi/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7038",
+      "destination": "/hi/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7038/",
+      "destination": "/hi/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7517",
+      "destination": "/hi/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7517/",
+      "destination": "/hi/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8043",
+      "destination": "/hi/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8043/",
+      "destination": "/hi/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4345",
+      "destination": "/hi/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4345/",
+      "destination": "/hi/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5708",
+      "destination": "/hi/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5708/",
+      "destination": "/hi/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8216",
+      "destination": "/hi/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8216/",
+      "destination": "/hi/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7616",
+      "destination": "/hi/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7616/",
+      "destination": "/hi/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2659",
+      "destination": "/hi/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2659/",
+      "destination": "/hi/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3289",
+      "destination": "/hi/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3289/",
+      "destination": "/hi/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5132",
+      "destination": "/hi/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5132/",
+      "destination": "/hi/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3865",
+      "destination": "/hi/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3865/",
+      "destination": "/hi/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6460",
+      "destination": "/hi/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6460/",
+      "destination": "/hi/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9582",
+      "destination": "/hi/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9582/",
+      "destination": "/hi/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2278",
+      "destination": "/hi/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2278/",
+      "destination": "/hi/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7914",
+      "destination": "/hi/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7914/",
+      "destination": "/hi/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7215",
+      "destination": "/hi/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7215/",
+      "destination": "/hi/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6668",
+      "destination": "/hi/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6668/",
+      "destination": "/hi/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4999",
+      "destination": "/hi/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4999/",
+      "destination": "/hi/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2626",
+      "destination": "/hi/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2626/",
+      "destination": "/hi/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5599",
+      "destination": "/hi/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/5599/",
+      "destination": "/hi/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1447",
+      "destination": "/hi/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1447/",
+      "destination": "/hi/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8512",
+      "destination": "/hi/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8512/",
+      "destination": "/hi/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6196",
+      "destination": "/hi/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/6196/",
+      "destination": "/hi/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3122",
+      "destination": "/hi/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/3122/",
+      "destination": "/hi/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2917",
+      "destination": "/hi/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2917/",
+      "destination": "/hi/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2055",
+      "destination": "/hi/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/2055/",
+      "destination": "/hi/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9620",
+      "destination": "/hi/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/9620/",
+      "destination": "/hi/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1362",
+      "destination": "/hi/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1362/",
+      "destination": "/hi/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7029",
+      "destination": "/hi/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7029/",
+      "destination": "/hi/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7955",
+      "destination": "/hi/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/7955/",
+      "destination": "/hi/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4384",
+      "destination": "/hi/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/4384/",
+      "destination": "/hi/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1425",
+      "destination": "/hi/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/1425/",
+      "destination": "/hi/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8756",
+      "destination": "/hi/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/hi/8756/",
+      "destination": "/hi/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3333",
+      "destination": "/zh/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3333/",
+      "destination": "/zh/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2155",
+      "destination": "/zh/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2155/",
+      "destination": "/zh/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2455",
+      "destination": "/zh/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2455/",
+      "destination": "/zh/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2007",
+      "destination": "/zh/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2007/",
+      "destination": "/zh/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3485",
+      "destination": "/zh/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3485/",
+      "destination": "/zh/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1187",
+      "destination": "/zh/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1187/",
+      "destination": "/zh/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8514",
+      "destination": "/zh/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8514/",
+      "destination": "/zh/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7829",
+      "destination": "/zh/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7829/",
+      "destination": "/zh/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5431",
+      "destination": "/zh/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5431/",
+      "destination": "/zh/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3538",
+      "destination": "/zh/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3538/",
+      "destination": "/zh/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3346",
+      "destination": "/zh/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3346/",
+      "destination": "/zh/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9488",
+      "destination": "/zh/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9488/",
+      "destination": "/zh/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3563",
+      "destination": "/zh/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3563/",
+      "destination": "/zh/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7952",
+      "destination": "/zh/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7952/",
+      "destination": "/zh/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9505",
+      "destination": "/zh/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9505/",
+      "destination": "/zh/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6571",
+      "destination": "/zh/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6571/",
+      "destination": "/zh/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9639",
+      "destination": "/zh/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9639/",
+      "destination": "/zh/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6561",
+      "destination": "/zh/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6561/",
+      "destination": "/zh/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5186",
+      "destination": "/zh/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5186/",
+      "destination": "/zh/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3642",
+      "destination": "/zh/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3642/",
+      "destination": "/zh/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3467",
+      "destination": "/zh/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3467/",
+      "destination": "/zh/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1941",
+      "destination": "/zh/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1941/",
+      "destination": "/zh/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2366",
+      "destination": "/zh/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2366/",
+      "destination": "/zh/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2320",
+      "destination": "/zh/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2320/",
+      "destination": "/zh/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1603",
+      "destination": "/zh/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1603/",
+      "destination": "/zh/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6475",
+      "destination": "/zh/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6475/",
+      "destination": "/zh/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3504",
+      "destination": "/zh/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3504/",
+      "destination": "/zh/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1834",
+      "destination": "/zh/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1834/",
+      "destination": "/zh/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1185",
+      "destination": "/zh/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1185/",
+      "destination": "/zh/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5278",
+      "destination": "/zh/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5278/",
+      "destination": "/zh/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7340",
+      "destination": "/zh/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7340/",
+      "destination": "/zh/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2576",
+      "destination": "/zh/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2576/",
+      "destination": "/zh/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6318",
+      "destination": "/zh/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6318/",
+      "destination": "/zh/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5063",
+      "destination": "/zh/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5063/",
+      "destination": "/zh/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8649",
+      "destination": "/zh/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8649/",
+      "destination": "/zh/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8312",
+      "destination": "/zh/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8312/",
+      "destination": "/zh/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4149",
+      "destination": "/zh/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4149/",
+      "destination": "/zh/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3511",
+      "destination": "/zh/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3511/",
+      "destination": "/zh/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6582",
+      "destination": "/zh/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6582/",
+      "destination": "/zh/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7038",
+      "destination": "/zh/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7038/",
+      "destination": "/zh/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7517",
+      "destination": "/zh/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7517/",
+      "destination": "/zh/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8043",
+      "destination": "/zh/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8043/",
+      "destination": "/zh/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4345",
+      "destination": "/zh/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4345/",
+      "destination": "/zh/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5708",
+      "destination": "/zh/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5708/",
+      "destination": "/zh/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8216",
+      "destination": "/zh/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8216/",
+      "destination": "/zh/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7616",
+      "destination": "/zh/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7616/",
+      "destination": "/zh/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2659",
+      "destination": "/zh/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2659/",
+      "destination": "/zh/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3289",
+      "destination": "/zh/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3289/",
+      "destination": "/zh/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5132",
+      "destination": "/zh/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5132/",
+      "destination": "/zh/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3865",
+      "destination": "/zh/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3865/",
+      "destination": "/zh/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6460",
+      "destination": "/zh/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6460/",
+      "destination": "/zh/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9582",
+      "destination": "/zh/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9582/",
+      "destination": "/zh/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2278",
+      "destination": "/zh/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2278/",
+      "destination": "/zh/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7914",
+      "destination": "/zh/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7914/",
+      "destination": "/zh/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7215",
+      "destination": "/zh/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7215/",
+      "destination": "/zh/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6668",
+      "destination": "/zh/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6668/",
+      "destination": "/zh/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4999",
+      "destination": "/zh/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4999/",
+      "destination": "/zh/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2626",
+      "destination": "/zh/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2626/",
+      "destination": "/zh/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5599",
+      "destination": "/zh/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/5599/",
+      "destination": "/zh/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1447",
+      "destination": "/zh/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1447/",
+      "destination": "/zh/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8512",
+      "destination": "/zh/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8512/",
+      "destination": "/zh/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6196",
+      "destination": "/zh/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/6196/",
+      "destination": "/zh/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3122",
+      "destination": "/zh/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/3122/",
+      "destination": "/zh/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2917",
+      "destination": "/zh/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2917/",
+      "destination": "/zh/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2055",
+      "destination": "/zh/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/2055/",
+      "destination": "/zh/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9620",
+      "destination": "/zh/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/9620/",
+      "destination": "/zh/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1362",
+      "destination": "/zh/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1362/",
+      "destination": "/zh/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7029",
+      "destination": "/zh/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7029/",
+      "destination": "/zh/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7955",
+      "destination": "/zh/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/7955/",
+      "destination": "/zh/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4384",
+      "destination": "/zh/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/4384/",
+      "destination": "/zh/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1425",
+      "destination": "/zh/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/1425/",
+      "destination": "/zh/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8756",
+      "destination": "/zh/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/zh/8756/",
+      "destination": "/zh/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3333",
+      "destination": "/ja/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3333/",
+      "destination": "/ja/riddle/drowned-in-the-sand/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2155",
+      "destination": "/ja/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2155/",
+      "destination": "/ja/riddle/a-new-battery/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2455",
+      "destination": "/ja/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2455/",
+      "destination": "/ja/riddle/tired-keys/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2007",
+      "destination": "/ja/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2007/",
+      "destination": "/ja/riddle/is-there-a-doctor/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3485",
+      "destination": "/ja/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3485/",
+      "destination": "/ja/riddle/the-match-in-the-desert/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1187",
+      "destination": "/ja/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1187/",
+      "destination": "/ja/riddle/the-diver-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8514",
+      "destination": "/ja/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8514/",
+      "destination": "/ja/riddle/albatross-soup/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7829",
+      "destination": "/ja/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7829/",
+      "destination": "/ja/riddle/the-unopened-pack/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5431",
+      "destination": "/ja/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5431/",
+      "destination": "/ja/riddle/after-the-funeral/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3538",
+      "destination": "/ja/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3538/",
+      "destination": "/ja/riddle/the-iced-juice/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3346",
+      "destination": "/ja/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3346/",
+      "destination": "/ja/riddle/the-surgeon/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9488",
+      "destination": "/ja/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9488/",
+      "destination": "/ja/riddle/the-shot-before-dinner/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3563",
+      "destination": "/ja/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3563/",
+      "destination": "/ja/riddle/younger-than-his-daughter/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7952",
+      "destination": "/ja/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7952/",
+      "destination": "/ja/riddle/copy-complete/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9505",
+      "destination": "/ja/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9505/",
+      "destination": "/ja/riddle/ten-nights-without-sun/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6571",
+      "destination": "/ja/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6571/",
+      "destination": "/ja/riddle/old-backup/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9639",
+      "destination": "/ja/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9639/",
+      "destination": "/ja/riddle/six-months-of-falling/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6561",
+      "destination": "/ja/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6561/",
+      "destination": "/ja/riddle/the-returned-coin/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5186",
+      "destination": "/ja/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5186/",
+      "destination": "/ja/riddle/the-blank-scroll/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3642",
+      "destination": "/ja/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3642/",
+      "destination": "/ja/riddle/the-village-that-does-not-exist/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3467",
+      "destination": "/ja/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3467/",
+      "destination": "/ja/riddle/the-backwards-race/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1941",
+      "destination": "/ja/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1941/",
+      "destination": "/ja/riddle/the-swallowed-note/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2366",
+      "destination": "/ja/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2366/",
+      "destination": "/ja/riddle/the-shorter-line/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2320",
+      "destination": "/ja/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2320/",
+      "destination": "/ja/riddle/ikkyu-s-bridge/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1603",
+      "destination": "/ja/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1603/",
+      "destination": "/ja/riddle/nasreddin-s-tigers/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6475",
+      "destination": "/ja/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6475/",
+      "destination": "/ja/riddle/the-painter-and-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3504",
+      "destination": "/ja/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3504/",
+      "destination": "/ja/riddle/surprise/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1834",
+      "destination": "/ja/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1834/",
+      "destination": "/ja/riddle/ten-at-forty/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1185",
+      "destination": "/ja/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1185/",
+      "destination": "/ja/riddle/full-marks-for-a-blank-test/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5278",
+      "destination": "/ja/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5278/",
+      "destination": "/ja/riddle/the-blackout/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7340",
+      "destination": "/ja/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7340/",
+      "destination": "/ja/riddle/no-light-in-the-forest/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2576",
+      "destination": "/ja/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2576/",
+      "destination": "/ja/riddle/no-shadow/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6318",
+      "destination": "/ja/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6318/",
+      "destination": "/ja/riddle/ten-floors-seven-buttons/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5063",
+      "destination": "/ja/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5063/",
+      "destination": "/ja/riddle/the-hiccups/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8649",
+      "destination": "/ja/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8649/",
+      "destination": "/ja/riddle/i-m-bankrupt/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8312",
+      "destination": "/ja/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8312/",
+      "destination": "/ja/riddle/three-left-turns/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4149",
+      "destination": "/ja/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4149/",
+      "destination": "/ja/riddle/the-weight-of-the-elephant/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3511",
+      "destination": "/ja/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3511/",
+      "destination": "/ja/riddle/the-broken-jar/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6582",
+      "destination": "/ja/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6582/",
+      "destination": "/ja/riddle/the-colour-of-the-bear/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7038",
+      "destination": "/ja/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7038/",
+      "destination": "/ja/riddle/two-sons-but-not-twins/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7517",
+      "destination": "/ja/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7517/",
+      "destination": "/ja/riddle/bald-in-the-rain/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8043",
+      "destination": "/ja/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8043/",
+      "destination": "/ja/riddle/the-soldier-and-the-creature/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4345",
+      "destination": "/ja/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4345/",
+      "destination": "/ja/riddle/the-house-with-nobody/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5708",
+      "destination": "/ja/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5708/",
+      "destination": "/ja/riddle/the-nine-billion-names/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8216",
+      "destination": "/ja/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8216/",
+      "destination": "/ja/riddle/when-night-comes/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7616",
+      "destination": "/ja/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7616/",
+      "destination": "/ja/riddle/the-signal-on-the-moon/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2659",
+      "destination": "/ja/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2659/",
+      "destination": "/ja/riddle/the-purloined-letter/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3289",
+      "destination": "/ja/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3289/",
+      "destination": "/ja/riddle/the-beating-heart/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5132",
+      "destination": "/ja/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5132/",
+      "destination": "/ja/riddle/the-cry-in-the-wall/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3865",
+      "destination": "/ja/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3865/",
+      "destination": "/ja/riddle/the-knock-on-the-door/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6460",
+      "destination": "/ja/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6460/",
+      "destination": "/ja/riddle/the-computer-s-answer/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9582",
+      "destination": "/ja/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9582/",
+      "destination": "/ja/riddle/the-pedestrian/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2278",
+      "destination": "/ja/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2278/",
+      "destination": "/ja/riddle/his-own-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7914",
+      "destination": "/ja/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7914/",
+      "destination": "/ja/riddle/the-puddle-on-the-floor/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7215",
+      "destination": "/ja/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7215/",
+      "destination": "/ja/riddle/the-fresh-milk/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6668",
+      "destination": "/ja/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6668/",
+      "destination": "/ja/riddle/the-plane-on-the-border/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4999",
+      "destination": "/ja/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4999/",
+      "destination": "/ja/riddle/the-three-switches/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2626",
+      "destination": "/ja/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2626/",
+      "destination": "/ja/riddle/the-mislabelled-boxes/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5599",
+      "destination": "/ja/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/5599/",
+      "destination": "/ja/riddle/the-blind-man-s-lantern/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1447",
+      "destination": "/ja/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1447/",
+      "destination": "/ja/riddle/the-key-under-the-streetlight/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8512",
+      "destination": "/ja/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8512/",
+      "destination": "/ja/riddle/the-judgement-of-solomon/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6196",
+      "destination": "/ja/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/6196/",
+      "destination": "/ja/riddle/the-ship-s-ladder/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3122",
+      "destination": "/ja/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/3122/",
+      "destination": "/ja/riddle/the-dog-that-did-not-bark/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2917",
+      "destination": "/ja/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2917/",
+      "destination": "/ja/riddle/the-invisible-man/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2055",
+      "destination": "/ja/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/2055/",
+      "destination": "/ja/riddle/the-photo-of-the-son/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9620",
+      "destination": "/ja/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/9620/",
+      "destination": "/ja/riddle/the-rooster-on-the-roof/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1362",
+      "destination": "/ja/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1362/",
+      "destination": "/ja/riddle/the-train-with-no-smoke/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7029",
+      "destination": "/ja/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7029/",
+      "destination": "/ja/riddle/the-ark/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7955",
+      "destination": "/ja/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/7955/",
+      "destination": "/ja/riddle/the-two-coins/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4384",
+      "destination": "/ja/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/4384/",
+      "destination": "/ja/riddle/the-candle-that-went-out/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1425",
+      "destination": "/ja/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/1425/",
+      "destination": "/ja/riddle/the-two-guards/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8756",
+      "destination": "/ja/riddle/neither-dressed-nor-naked/",
+      "permanent": false
+    },
+    {
+      "source": "/ja/8756/",
+      "destination": "/ja/riddle/neither-dressed-nor-naked/",
+      "permanent": false
     }
   ],
   "headers": [
@@ -1043,11 +7811,29 @@
       ]
     },
     {
+      "source": "/:lang/versos.json",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
+    },
+    {
       "source": "/fonts/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept-Language, Cookie"
         }
       ]
     }
